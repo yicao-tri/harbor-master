@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "audit_type": "independent agent-assisted in-progress completeness/provenance review",
+  "at": "2026-11-30T20:57:03.348284+00:00",
+  "classification": "PENDING_RUNNING_NOT_COMPLETE",
+  "scientific_success_assigned": false,
+  "original_rmse_claim_status": "HOLD",
+  "formal_curation_eligible": false,
+  "github_login": "yicao-elina",
+  "pr": {
+    "html_url": "https://github.com/Open-SSI/index/pull/1",
+    "title": "Propose AutoMat adapters and scientific qualification evidence for curation",
+    "draft": true,
+    "state": "open",
+    "updated_at": "2026-11-30T17:46:39Z",
+    "head": "50f8939e1181ad974facdf4a7fdae9e9d6a70491",
+    "base": "48ad66c980411305e6163dc699b9a970239df574",
+    "live_main": "48ad66c980411305e6163dc699b9a970239df574",
+    "review_count": 0,
+    "issue_comment_count": 0,
+    "check_run_count": 0
+  },
+  "source_job_id": "2392017",
+  "terminal_job_id": "2392018",
+  "contract_sha256": "3a5f573b4b54a76f91d257acb4dd3cda58bb8e0c6f44a1ff73c01532129fb153",
+  "contract_matches_submission": true,
+  "source_producer_commit": "3dab1bd205b98d244b622c1d434328cb426248ad",
+  "committed_producer_files_match": {
+    "automat_phase3_longrun.py": true,
+    "automat_longrun.py": true,
+    "automat_phase3_metrics.py": true,
+    "automat_longrun_full.py": true
+  },
+  "frozen_small_file_checks": {
+    "code/automat_phase3_longrun.py": {
+      "expected": "7d720924214ce6686e89bcfe858b69b8069267f679f96ae75773700a1908864a",
+      "local": "7d720924214ce6686e89bcfe858b69b8069267f679f96ae75773700a1908864a",
+      "remote": "7d720924214ce6686e89bcfe858b69b8069267f679f96ae75773700a1908864a",
+      "matches": true
+    },
+    "code/automat_longrun.py": {
+      "expected": "b4512f24d2b86c29677a1a61538d6aff16d6966c61945f99bd4642fcb27d0d2a",
+      "local": "b4512f24d2b86c29677a1a61538d6aff16d6966c61945f99bd4642fcb27d0d2a",
+      "remote": "b4512f24d2b86c29677a1a61538d6aff16d6966c61945f99bd4642fcb27d0d2a",
+      "matches": true
+    },
+    "code/automat_phase3_metrics.py": {
+      "expected": "87842f9ab54fd965d9b5db44e50bd71d394c1a5b7bc04e6344ddbdd7cc77054d",
+      "local": "87842f9ab54fd965d9b5db44e50bd71d394c1a5b7bc04e6344ddbdd7cc77054d",
+      "remote": "87842f9ab54fd965d9b5db44e50bd71d394c1a5b7bc04e6344ddbdd7cc77054d",
+      "matches": true
+    },
+    "code/automat_longrun_full.py": {
+      "expected": "d2769c6392984bfbe1eea72dbac6f9ed4658f0a52e77707dc7e93bb72b1c2e9d",
+      "local": "d2769c6392984bfbe1eea72dbac6f9ed4658f0a52e77707dc7e93bb72b1c2e9d",
+      "remote": "d2769c6392984bfbe1eea72dbac6f9ed4658f0a52e77707dc7e93bb72b1c2e9d",
+      "matches": true
+    },
+    "code/Eval.ipynb": {
+      "expected": "ab8d54118f3cbff7845dfabcd516ac9187b0556d0ec05e55b0087929edaec02a",
+      "local": "ab8d54118f3cbff7845dfabcd516ac9187b0556d0ec05e55b0087929edaec02a",
+      "remote": "ab8d54118f3cbff7845dfabcd516ac9187b0556d0ec05e55b0087929edaec02a",
+      "matches": true
+    },
+    "code/METRIC_DECISION.md": {
+      "expected": "7b3aa48c79ad112170026604547477d8ed4401e08b0784945167a53f4c9a4603",
+      "local": "7b3aa48c79ad112170026604547477d8ed4401e08b0784945167a53f4c9a4603",
+      "remote": "7b3aa48c79ad112170026604547477d8ed4401e08b0784945167a53f4c9a4603",
+      "matches": true
+    },
+    "code/metric-audit.json": {
+      "expected": "b18bf8f417dcc14b82c4a82dcca0a0ba9b7d64fde17b06478585ef07b485c127",
+      "local": "b18bf8f417dcc14b82c4a82dcca0a0ba9b7d64fde17b06478585ef07b485c127",
+      "remote": "b18bf8f417dcc14b82c4a82dcca0a0ba9b7d64fde17b06478585ef07b485c127",
+      "matches": true
+    },
+    "science.slurm": {
+      "expected": "5f968e8138605b3ff9d47138eefd12b6ddb80626332c911279665345dc2f53a6",
+      "local": "5f968e8138605b3ff9d47138eefd12b6ddb80626332c911279665345dc2f53a6",
+      "remote": "5f968e8138605b3ff9d47138eefd12b6ddb80626332c911279665345dc2f53a6",
+      "matches": true
+    },
+    "finalize.slurm": {
+      "expected": "43a861d794e2655f7e175194af2c0476312a64d6ac8a173039d63837e7a2ed2b",
+      "local": "43a861d794e2655f7e175194af2c0476312a64d6ac8a173039d63837e7a2ed2b",
+      "remote": "43a861d794e2655f7e175194af2c0476312a64d6ac8a173039d63837e7a2ed2b",
+      "matches": true
+    }
+  },
+  "remote_health": {
+    "observed_at": "2026-11-30T20:56:55.120657+00:00",
+    "logged_epochs": 3662,
+    "log_sequence_is_prefix": true,
+    "last_logged_epoch": 661,
+    "checkpoint_count": 1500,
+    "checkpoint_names_exact_0_1499": true,
+    "small_file_sha256": {
+      "contract.json": "3a5f573b4b54a76f91d257acb4dd3cda58bb8e0c6f44a1ff73c01532129fb153",
+      "science.slurm": "5f968e8138605b3ff9d47138eefd12b6ddb80626332c911279665345dc2f53a6",
+      "finalize.slurm": "43a861d794e2655f7e175194af2c0476312a64d6ac8a173039d63837e7a2ed2b",
+      "code/automat_phase3_longrun.py": "7d720924214ce6686e89bcfe858b69b8069267f679f96ae75773700a1908864a",
+      "code/automat_longrun.py": "b4512f24d2b86c29677a1a61538d6aff16d6966c61945f99bd4642fcb27d0d2a",
+      "code/automat_phase3_metrics.py": "87842f9ab54fd965d9b5db44e50bd71d394c1a5b7bc04e6344ddbdd7cc77054d",
+      "code/automat_longrun_full.py": "d2769c6392984bfbe1eea72dbac6f9ed4658f0a52e77707dc7e93bb72b1c2e9d",
+      "code/Eval.ipynb": "ab8d54118f3cbff7845dfabcd516ac9187b0556d0ec05e55b0087929edaec02a",
+      "code/METRIC_DECISION.md": "7b3aa48c79ad112170026604547477d8ed4401e08b0784945167a53f4c9a4603",
+      "code/metric-audit.json": "b18bf8f417dcc14b82c4a82dcca0a0ba9b7d64fde17b06478585ef07b485c127"
+    },
+    "stderr_bytes": 0,
+    "source_target": "/weka/scratch/jhu/pclancy3/yi/automat-harbor/20261129-0005-longrun-v1/source",
+    "latest_progress": {
+      "at": "2026-11-30T20:56:42.922352+00:00",
+      "elapsed_seconds": 11619.235518439906,
+      "logical_output_bytes": 1780584858,
+      "output_files": 1505
+    },
+    "terminal_files_present": {
+      "training-state.json": false,
+      "final-receipt.json": false,
+      "terminal-followup-receipt.json": false,
+      "terminal-accounting.txt": false
+    },
+    "outputs_metadata": [
+      {
+        "name": "Post_analysis_test_fold1.npy",
+        "bytes": 22053248
+      },
+      {
+        "name": "ylo_fold1.npy",
+        "bytes": 17863296
+      },
+      {
+        "name": "Post_analysis_train_fold1.npy",
+        "bytes": 198480128
+      },
+      {
+        "name": "CNN_Accuracy_fold1.npy",
+        "bytes": 360128
+      },
+      {
+        "name": "xlo_fold1.npy",
+        "bytes": 78151488
+      }
+    ]
+  },
+  "local_collector": {
+    "pid": 31239,
+    "process": "31239     1 03:13:37 /Users/yicao/Documents/JHU/harbor-master/.venv/bin/python /Users/yicao/Documents/JHU/harbor-master/.work/phase3-fullrun-launch/code/automat_phase3_longrun.py watch --host skipjack --remote-root /home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261130-0005-code-mse-v1 --output-dir /Users/yicao/Documents/JHU/harbor-master/.work/phase3-fullrun-watch-v1 --seconds 259200 --poll-seconds 60",
+    "alive": true,
+    "collected_exists": false,
+    "watch_terminal_exists": false,
+    "bounded_seconds": 259200,
+    "restart_needed": false
+  },
+  "scheduler_snapshot": "2392018|PENDING|0:00|10:00|2|4G|(Dependency)\n2392017|RUNNING|3:13:54|1-00:00:00|4|8G|csr059\nJobId=2392017 JobName=automat-0005-code-mse-v1 UserId=ycao73(10659) GroupId=users(10000) MCS_label=N/A Priority=9441 Nice=0 Account=pclancy3_dualx QOS=jhu JobState=RUNNING Reason=None Dependency=(null) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=03:13:54 TimeLimit=1-00:00:00 TimeMin=N/A SubmitTime=2026-11-30T12:42:34 EligibleTime=2026-11-30T12:42:47 AccrueTime=2026-11-30T12:42:47 StartTime=2026-11-30T12:43:02 EndTime=2026-12-01T12:43:02 Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T12:43:02 Scheduler=Backfill Partition=med AllocNode:Sid=login05:3009574 ReqNodeList=(null) ExcNodeList=(null) NodeList=csr059 BatchHost=csr059 NumNodes=1 NumCPUs=4 NumTasks=1 CPUs/Task=4 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=4,mem=8G,node=1,billing=24 AllocTRES=cpu=4,mem=8G,node=1,billing=24 Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=4 MinMemoryNode=8G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261130-0005-code-mse-v1/science.slurm SubmitLine=sbatch --hold --parsable /home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261130-0005-code-mse-v1/science.slurm WorkDir=/home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261130-0005-code-mse-v1 Comment=accept_cost StdErr=/home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261130-0005-code-mse-v1/slurm_2392017.stderr StdIn=/dev/null StdOut=/home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261130-0005-code-mse-v1/slurm_2392017.stdout TresPerTask=cpu=4\nJobId=2392018 JobName=automat-0005-terminal-v1 UserId=ycao73(10659) GroupId=users(10000) MCS_label=N/A Priority=9346 Nice=0 Account=pclancy3_dualx QOS=jhu JobState=PENDING Reason=Dependency Dependency=afterany:2392017(unfulfilled) Requeue=0 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0 RunTime=00:00:00 TimeLimit=00:10:00 TimeMin=N/A SubmitTime=2026-11-30T12:42:35 EligibleTime=Unknown AccrueTime=Unknown StartTime=Unknown EndTime=Unknown Deadline=N/A SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-11-30T12:42:35 Scheduler=Main Partition=med AllocNode:Sid=login05:3009640 ReqNodeList=(null) ExcNodeList=(null) NodeList= NumNodes=1-1 NumCPUs=2 NumTasks=1 CPUs/Task=2 ReqB:S:C:T=0:0:*:* ReqTRES=cpu=1,mem=4G,node=1,billing=6 AllocTRES=(null) Socks/Node=* NtasksPerN:B:S:C=0:0:*:* CoreSpec=* MinCPUsNode=2 MinMemoryNode=4G MinTmpDiskNode=0 Features=(null) DelayBoot=00:00:00 OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null) Command=/home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261130-0005-code-mse-v1/finalize.slurm SubmitLine=sbatch --parsable --dependency=afterany:2392017 /home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261130-0005-code-mse-v1/finalize.slurm 2392017 WorkDir=/home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261130-0005-code-mse-v1 Comment=accept_cost StdErr=/home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261130-0005-code-mse-v1/finalize_2392018.stderr StdIn=/dev/null StdOut=/home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261130-0005-code-mse-v1/finalize_2392018.stdout TresPerTask=cpu=1\n",
+  "resource_assessment": {
+    "source_request_matches_observed_allocation": true,
+    "science_watchdog_seconds": 85800,
+    "source_allocation_seconds": 86400,
+    "source_allocated_cpus": 4,
+    "source_memory_gib": 8,
+    "output_watchdog_bytes": 4294967296,
+    "terminal_requested_cpus": 1,
+    "terminal_scontrol_numcpus_pending": 2,
+    "terminal_alloc_tres": "not allocated yet",
+    "requested_total_core_hour_bound": 96.16666666666667,
+    "possible_scheduler_total_bound_if_terminal_allocates_two_cpus": 96.33333333333333,
+    "classification": "terminal CPU normalization discrepancy must be disclosed; actual terminal allocation pending",
+    "normalization_evidence": {
+      "partition_med_MaxMemPerCPU_MiB": 4000,
+      "partition_med_DefMemPerCPU_MiB": 4000,
+      "terminal_requested_memory_MiB": 4096,
+      "source_node_ThreadsPerCore": 1,
+      "SelectType": "select/cons_tres",
+      "SelectTypeParameters": "CR_CORE_MEMORY",
+      "inference": "4G exceeds one CPU 4000MiB memory maximum, consistent with pending CPU minimum raised to2; final terminal node/allocation not yet known"
+    }
+  },
+  "input_integrity": {
+    "launch_preflight_recorded": true,
+    "current_raw_arrays_rehashed_on_login": false,
+    "after_run_integrity": "PENDING finalizer; do not equate frozen small-code hashes with terminal raw-input rehash"
+  },
+  "terminal_validation_checklist": [
+    "Source job terminal with zero source exit for code-completion claim; retain censored/failed states without scientific-failure imputation",
+    "Exactly15000 source EPOCH lines in 0..1499 repeated10times",
+    "Finite nonnegative1500x30 loss matrix, all30 column traces examined independently",
+    "1500 first-fold checkpoints0..1499 plus0/final/selected readable and changed parameters; not10fold checkpoint coverage",
+    "Final source-shaped finite/nonzero post arrays; declared limit: per-fold padding/population not independently verified",
+    "Unchanged source/input/code/decision hashes and matching contract/driver/source-job identity",
+    "Actual unchanged author evaluator: first validation argmin and allsix mean/SD scalars agree within frozen numerical tolerance",
+    "Primary displays and nonlinear sqrt diagnostics remain separate, original RMSE HOLD stays in place",
+    "Final receipt+followup+accounting hashes agree and terminal artifact rehash passes; allsuccess artifacts locally collected and checked",
+    "Actual Slurm source/terminal CPU,memory,elapsed/cost accounted, including terminal CPU normalization discrepancy"
+  ],
+  "limits": [
+    "No scientific computation, source mutation, scheduler mutation, Git mutation or remote messages performed.",
+    "Remote only small code/contract hashes, log read, filenames/sizes, scheduler metadata; no raw arrays/checkpoint hashing on login.",
+    "Intermediate checkpoint names do not establish full15000epoch completion.",
+    "Current stdout may be buffered, so logged epochs are a lower-bound progress observation.",
+    "No final loss matrix, code-MSE diagnostics, author parity or original RMSE verdict is available yet."
+  ]
+}

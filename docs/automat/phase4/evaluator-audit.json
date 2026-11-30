@@ -1,0 +1,35 @@
+{
+  "author_eval_sha256": "ab8d54118f3cbff7845dfabcd516ac9187b0556d0ec05e55b0087929edaec02a",
+  "checks": [
+    "float64 (1500,30), finite and nonnegative",
+    "exact author/independent first validation-minimum index",
+    "six MSE Avg/SD within rtol1e-12 atol1e-15",
+    "stored metrics and every square-root aggregation statistic",
+    "secondary formatted precision from primary author values",
+    "collection/submission/contract/source+followup jobs/final+followup+accounting+metric receipts and matrix SHA binding"
+  ],
+  "collection_dir": ".work/phase3-fullrun-watch-v1/collected",
+  "dedicated_environment": {
+    "numpy": "2.4.2",
+    "path": ".work/phase4-evaluator-env",
+    "python": "3.12.14",
+    "shared_environment_mutated": false
+  },
+  "formal_curation_eligible": false,
+  "method": "Exact hash-pinned recovered-author scientific AST prefix; no plotting/printing; independent math.fsum cross-check",
+  "original_rmse_claim_status": "HOLD",
+  "reason": "No atomic terminal collection exists at audit readiness; no final matrix or scores evaluated",
+  "required_terminal_state": "source_complete_author_parity_verified",
+  "schema_version": 1,
+  "scientific_result_imputed": false,
+  "source_job_id": "2392017",
+  "status": "PENDING",
+  "submission_sha256": "c1d87384435d4f83b70b9f2700018c0583c6fbf543fab9610fcf599b69156a55",
+  "synthetic_tests_passed": 9,
+  "terminal_job_id": "2392018",
+  "tests": "tests/test_automat_phase4_evaluator_audit.py",
+  "tests_sha256": "72e7249d9004ed5b7fe0f1eec5dd36ca47f2359efa9007ceb63be0a6aa7547b6",
+  "training_or_model_inference_executed": false,
+  "validator": "tools/automat_phase4_evaluator_audit.py",
+  "validator_sha256": "6a085d334020562503d6a19446b9a3906fea589e7824064563b4b5dfa7178921"
+}

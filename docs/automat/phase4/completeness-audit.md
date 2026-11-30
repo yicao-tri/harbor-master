@@ -1,0 +1,33 @@
+# Independent completeness audit — running, not complete
+
+Observation: **2026-11-30 20:56:55 UTC**. Classification: `PENDING_RUNNING_NOT_COMPLETE`. This is an agent-assisted provenance/health audit, not scientific acceptance or a human sign-off. No training, scheduler change, source mutation, Git mutation, remote message or raw-array/checkpoint hashing on the login node was performed. Machine observations and the terminal checklist are in `completeness-audit.json`.
+
+Source job **2392017** is running on `csr059`; terminal job **2392018** remains pending on `afterany:2392017`. The local bounded collector, PID **31239**, is alive with the expected frozen driver, remote root, 72-hour deadline and 60-second polling arguments. Its `collected/` directory and terminal marker do not yet exist, matching the still-running source job. **No restart is needed.** If a later check finds the collector dead, first inspect its terminal/error files and scheduler state; only a new bounded collection process with a new output directory is appropriate. Never resubmit or resume scientific training to repair collection.
+
+The source log currently contains **3,662 epochs**, an exact prefix of `0..1499` repeated ten times: two complete folds and logged epochs `0..661` of the third. Logs may be buffered, so this is an observed lower bound, not an exact live epoch counter. There are already **1,500 checkpoint filenames `model-0.pt` through `model-1499.pt`** because the source saves first-fold checkpoints. That count does **not** prove ten-fold completion. No final `CNN_Accuracy.npy`, final post-analysis arrays, training-state, final receipt, followup receipt or terminal accounting file is present. Existing arrays are first-fold intermediates. All 30 final loss traces, selected epoch, author-evaluator parity and numerical reproduction remain **pending**.
+
+The latest progress record, at 20:56:42 UTC, reports elapsed 11,619 seconds and **1,780,584,858 logical output bytes** across 1,505 files, below the 4GiB output watchdog. Source stderr is empty at observation time. Running status, zero current stderr and a first-fold checkpoint set establish current health only; none assigns a successful scientific outcome.
+
+## Provenance verified now
+
+The remote contract SHA256 is `3a5f573b4b54a76f91d257acb4dd3cda58bb8e0c6f44a1ff73c01532129fb153`, matching the local launch contract and submission receipt. All nine small frozen code/decision/script hashes match both the local launch snapshot and the contract. The four producer Python files also match committed snapshot `3dab1bd205b98d244b622c1d434328cb426248ad`. The frozen controller SHA256 is `7d720924214ce6686e89bcfe858b69b8069267f679f96ae75773700a1908864a`.
+
+The source path resolves to the retained prior campaign's `source/` tree, as declared in the launch design. No pilot checkpoint is resumed. Launch preflight was recorded; source arrays were not independently rehashed by this login-node audit. Terminal source/input integrity must still pass the compute-side finalizer. Matching small code hashes cannot substitute for that final raw-input integrity gate.
+
+Source allocation is currently **4 CPUs / 8GiB / 24 hours**, matching the frozen request; the science watchdog is 85,800 seconds. The terminal script requests one CPU, 4GiB and ten minutes. Scheduler pending metadata normalizes it to `NumCPUs=2`, `CPUs/Task=2`, while `ReqTRES=cpu=1` and `AllocTRES` is not yet assigned. Preserve the frozen request contract: do not alter the queued job. The contract's **96.1667 requested CPU-core-hour** bound must not be described as an already verified allocated-resource bound. If the terminal job receives two CPUs, the corresponding maximum becomes **96.3333 allocated CPU-core-hours**. Confirm actual allocation and elapsed usage from terminal accounting before final resource claims. A further read-only configuration probe shows `med` has `MaxMemPerCPU=4000` and `DefMemPerCPU=4000`; requested `4G` is 4096MiB, consistent with a two-CPU minimum imposed by memory policy. This is an inference; the terminal node/allocation remains pending. Source node `csr059` reports `ThreadsPerCore=1`, so its topology does not support explaining this as SMT rounding. This discrepancy is a reporting caveat, not evidence of training failure.
+
+## Terminal review still required
+
+Use the existing collector's completed output and frozen controller bindings; do not duplicate scientific computation. Before reporting code-run completion, independently establish:
+
+1. The source job is terminal, its training state and driver match the frozen contract and source job ID, and the source exit is zero. Preserve timeout, storage censoring and infrastructure errors as their own outcomes.
+2. Exactly **15,000** logged epoch entries form the full ten-fold schedule. Checkpoint count alone is insufficient.
+3. The final loss matrix is finite/nonnegative with shape `(1500,30)`; inspect all 30 traces. Validate all 1,500 first-fold checkpoint manifest entries and the required readable/changed checkpoint controls without calling them all-fold checkpoints.
+4. Final post-analysis arrays have the declared source shape, dtype, finite values and global nonzero content. Preserve the contract's explicit limitation: per-fold population and padding were not independently verified.
+5. Terminal input/code hashes remain unchanged. Actual unchanged author NumPy evaluation and fresh independent metrics select the same first validation minimum and agree on all six mean/SD scalars within the frozen numerical tolerance.
+6. Final receipt, followup, accounting and locally collected success artifacts are present, hash-bound and internally consistent. Recompute local artifact hashes; use compute-side manifest evidence for retained large remote outputs rather than bulk hashing them on the login node.
+7. Account for actual source and terminal allocations, wall time and CPU usage. Keep primary display diagnostics and nonlinear square-root transformations separate; original scientific RMSE remains **HOLD**, and formal curation eligibility remains false.
+
+## Live private-index status
+
+Identity was verified through `/Users/yicao/.local/bin/gh-rsi` as **yicao-elina**. [PR #1](https://github.com/Open-SSI/index/pull/1) remains open and **draft**, with the accurate proposal title “Propose AutoMat adapters and scientific qualification evidence for curation”. Its head is now `50f8939e1181ad974facdf4a7fdae9e9d6a70491`, changed from the earlier audit's `9df9cf...`; main is unchanged at `48ad66c980411305e6163dc699b9a970239df574`. Updated time remains 2026-11-30 17:46:39 UTC. No reviews, issue comments or check runs were observed. This read-only audit does not constitute a PR update or native benchmark admission.

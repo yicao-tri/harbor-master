@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "scope": "Synthetic/fail-closed validator tests only; no actual full-run numerical verdict",
+  "command": "uv run --with numpy==2.4.2 pytest -q tests/test_automat_phase4_followup.py tests/test_automat_phase4_evaluator_audit.py docs/automat/phase4/checkpoint-report-audit-test.py --junitxml=.work/phase4-targeted-tests.xml",
+  "numpy": "2.4.2 via ephemeral uv environment",
+  "tests": 20,
+  "failures": 0,
+  "errors": 0,
+  "junit_sha256": "a3061fd53978916a68e122709e78cacc2adfdd7d67ae2b07e0d6cce05510c13b",
+  "log_sha256": "aa36f7203a240bd54026d347e09ca79547c6f42f6393dbd846bb30f1e611ad11",
+  "initial_environment_issue": "First parent invocation omitted optional NumPy and raised ModuleNotFoundError; corrected with explicitly pinned ephemeral NumPy, no shared venv mutation",
+  "producer_sha256": {
+    "tools/automat_phase4_evaluator_audit.py": "6a085d334020562503d6a19446b9a3906fea589e7824064563b4b5dfa7178921",
+    "tools/automat_phase4_followup.py": "f66ffbc539869f83d6d1b82f48d803f5a104a16c7006c6763932367aa19411db",
+    "docs/automat/phase4/checkpoint-report-audit.py": "04ae03a8f6bbb2a76a5a04708fac065cfa5844bea4bd15cd8f7475a3e2f6d3b5"
+  },
+  "original_rmse_claim_status": "HOLD",
+  "independent_review": "Checkpoint auditor reviewed by multi_family; evaluator reviewed by original_judge; post-terminal chain freeze/deadline/plan binding feedback addressed, synthetic orchestration success/review/timeout tests included."
+}
