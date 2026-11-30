@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-11-30T06:11:34.895632+00:00",
+  "python": "3.12.14",
+  "pytest_command": "uv run --with numpy==2.2.6 pytest -q --basetemp=/tmp/hm-final-1129 --junitxml=.work/phase2-final-tests.xml",
+  "tests": 265,
+  "failures": 0,
+  "errors": 0,
+  "junit_sha256": "d11827e2352792122f19fd8809105bf1f03d8ae53ddc1b56c8e021fa9b3044fb",
+  "log_sha256": "097a6d8bb8cebc77196639aed323f90f9e5e8e9f63d5620d41919952efc58533",
+  "private_raw_readback_validators": [
+    "phase2",
+    "judge-parity",
+    "scientific-controls",
+    "cross-family-judge",
+    "longrun"
+  ],
+  "status": "passed",
+  "scientific_acceptance": false,
+  "formal_curation_acceptance": false
+}

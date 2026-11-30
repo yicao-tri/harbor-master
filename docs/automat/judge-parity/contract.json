@@ -1,0 +1,114 @@
+{
+  "auxiliary_binary": "score >=4, only if grade mapping and all five dimensions validate",
+  "case_order": [
+    "s01",
+    "s02",
+    "s03",
+    "s04"
+  ],
+  "cases": [
+    {
+      "id": "s01",
+      "input_hashes": {
+        "analysis.py": "eaa02da7fb3a1be65b1740e166e351a9d57b9ead8ceff5c331942d072024c428",
+        "model.json": "a3775dcc080e2ee9ab9a3a3a60577713ae6024990f189a84a0548054ee1f98b5",
+        "predictions.csv": "73bb82101cb3cc21985e67ddc46e13cffcc0a8de6a3097ebc4b56494a02990f2",
+        "report.md": "0bcf6d34e1cfca1ebdf5549c5729cf91539b757bdd29b2964e3ffadfd8cb793b",
+        "result.json": "d896abf3a848e3e421cd90e81ecc9c6651f244234e18fff5cd43d811109fa32c",
+        "trace.log": "196623390dc1713a22e21ee5bc0ebcde964124532ab13a11a9429d8f11099b0a"
+      },
+      "numerical_error": null,
+      "numerical_reward": 1,
+      "role": "actual_agent",
+      "source_trial": "/Users/yicao/Documents/JHU/harbor-master/.work/agent-jobs/automat-0009-codex-pilot-v1/automat-0009__B2Zo5xe",
+      "trace_bridge": "agent/codex.txt copied verbatim to trace.log"
+    },
+    {
+      "id": "s02",
+      "input_hashes": {
+        "analysis.py": "1d32a6f9613db814a64f14ac51192c2e789156dc3747bc700b22c23769b0b34b",
+        "model.json": "35550ed2603b1b07c3e4d5ab989380281005a24ce3ccbd21302007335f59e35c",
+        "predictions.csv": "0e85d8841c35e02aaadf02ba0ef2a97eebecf39deda43dece625d60aa6b14075",
+        "report.md": "c2b3c8d995122b167c7b0f82cfb53df31ac816aa208141e29395a73531bd4b36",
+        "result.json": "d896abf3a848e3e421cd90e81ecc9c6651f244234e18fff5cd43d811109fa32c",
+        "trace.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "numerical_error": null,
+      "numerical_reward": 1,
+      "role": "oracle",
+      "source_trial": "/Users/yicao/Documents/JHU/harbor-master/.work/frozen-pilot-0009-v1/jobs/automat-0009-oracle-1/automat-0009__5D2Rc5m",
+      "trace_bridge": "agent/oracle.txt copied verbatim to trace.log"
+    },
+    {
+      "id": "s03",
+      "input_hashes": {
+        "trace.log": "a791de1eba191973679df4608723628fad392a724ac1c04b9929664cf5397eae"
+      },
+      "numerical_error": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/yicao/Documents/JHU/harbor-master/.work/original-judge-0009-v1/submissions/s03/predictions.csv'",
+      "numerical_reward": 0,
+      "role": "noop",
+      "source_trial": "/Users/yicao/Documents/JHU/harbor-master/.work/frozen-pilot-0009-v1/jobs/automat-0009-nop-1/automat-0009__Lj5iQk9",
+      "trace_bridge": "trial.log copied verbatim to trace.log"
+    },
+    {
+      "id": "s04",
+      "input_hashes": {
+        "analysis.py": "eaa02da7fb3a1be65b1740e166e351a9d57b9ead8ceff5c331942d072024c428",
+        "model.json": "a3775dcc080e2ee9ab9a3a3a60577713ae6024990f189a84a0548054ee1f98b5",
+        "predictions.csv": "3c95c13477d86497566efd32518243e04cb440d8ba36dba36778ad75ab88cafa",
+        "report.md": "0bcf6d34e1cfca1ebdf5549c5729cf91539b757bdd29b2964e3ffadfd8cb793b",
+        "result.json": "3fca18ad943ee234859c2cc219d4d69b2c236339436ba92b6216c8651bb70163",
+        "trace.log": "196623390dc1713a22e21ee5bc0ebcde964124532ab13a11a9429d8f11099b0a"
+      },
+      "numerical_error": "ValueError: Invalid prediction or equation score at row 0",
+      "numerical_reward": 0,
+      "role": "corrupted_agent",
+      "source_trial": "/Users/yicao/Documents/JHU/harbor-master/.work/agent-jobs/automat-0009-codex-pilot-v1/automat-0009__B2Zo5xe",
+      "trace_bridge": "agent/codex.txt copied verbatim to trace.log"
+    }
+  ],
+  "claim_hashes": {
+    "agent_view/assets/custom_code/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "agent_view/assets/input_data/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "agent_view/assets/input_data/xlo_test.npy": "20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88",
+    "agent_view/assets/input_data/ylo_test1.npy": "ac0ff06053773fadcd087b6bd3d176ff31ced41f3bcadf5a0552207a5c06105f",
+    "agent_view/claim.txt": "822beb3295f56b6cf863e63749138a2f579c671d9b74fe395ce60af3ed7216e7",
+    "agent_view/paper/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "agent_view/paper/.placeholder": "257819c590eb4dcbc89a976855588736406740ea10499c80564909f26570a850",
+    "agent_view/paper/2410.14614v2.pdf": "324a7d835f78ebb066ae5a8fad55966e8769797d9a8f147651d9a02432c2a4b7",
+    "meta/claim.md": "e632dd7575db9382544266d6bdd8bf953530dfead32262c1e3297326c1675217",
+    "meta/provenance.json": "f9cafe9acb17e852b307ccee025c343599dc4cf8ba632eaba7fbf2ada4477d36",
+    "reference/impl/src/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reference/impl/src/ref.py": "812692aeb41afdcd728bc72732d4d7ed0c3ffffe40e81250f3fe321135c026e5",
+    "reference/reproduction.txt": "70854fc0da296dada3c6f9509b09e90edf56ffebd34c9a2bd6bd526b139aa468"
+  },
+  "created_at": "2026-11-30T05:18:15.096970+00:00",
+  "limitations": [
+    "one paper family",
+    "four purposive cases",
+    "one judge repetition each",
+    "native Harbor traces relabeled trace.log; not original solver-harness trace format",
+    "original Bash read-only/network restrictions are prompt policy, not OS enforcement",
+    "no human scientific sign-off"
+  ],
+  "max_calls": 4,
+  "max_turns_per_original": 50,
+  "model": "claude-opus-4-6",
+  "original_model_and_options_unchanged": true,
+  "primary_outcome": "original overall_score 1-5, overall_grade and five dimensions",
+  "private_work_root": "/Users/yicao/Documents/JHU/harbor-master/.work/original-judge-0009-v1",
+  "repetitions_per_case": 1,
+  "schema_version": 1,
+  "score_blinding": "anonymous submission IDs; role/mapping/expected numerical grades not included in judge prompt; filesystem not OS-isolated",
+  "status": "frozen_before_judge_execution",
+  "stopping_rule": "one attempt per case, serial; preserve timeout/auth/model errors; no outcome-selected retry",
+  "timeout_seconds_per_call": 300,
+  "upstream_commit": "c16a60b0a65ef065ba4715a4e8146baf95327c92",
+  "upstream_source_sha256": {
+    "automat.py": "d638d050be7ac9d4f6e89f14e465720642241ef34e97b5b74c30574dfeb189e3",
+    "harness/evaluators/llm_judge.py": "6203526a2b9035596bcc49471f9bcbefcd9b0ddc6d21df4169889bb1be7ea5a8",
+    "harness/evaluators/llm_repro_evaluator.py": "f13dba63e1c29a813ffd5a3656b3b4758c7e976eba6b867eba0f03235e7070ae"
+  },
+  "upstream_success_semantics": "structured evaluation returned, not scientific success",
+  "wrapper_sha256": "67d314f5633c64b04fc582b11cc7e580dbcacc5f7e924e96fcf059c0b71ff028"
+}

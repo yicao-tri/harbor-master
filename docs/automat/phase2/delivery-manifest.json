@@ -1,0 +1,819 @@
+{
+  "schema_version": 1,
+  "scope": "Final phase2 delivery snapshot of changed files; not a launch-time attestation or scientific acceptance",
+  "file_count": 201,
+  "files": {
+    "adapters/automat-phase2/AUTOMAT-0053/environment/Dockerfile": {
+      "sha256": "958fb41c6aaa3b62e8bf797d4dab0a37e0bbea48f2fa43ff7ad9efc20f968229",
+      "bytes": 295
+    },
+    "adapters/automat-phase2/AUTOMAT-0053/instruction.md": {
+      "sha256": "cb0bc772bb11ab3afeef12a3c959dbb73fee746a99d2f6cf5d4c7ae2abc98d1f",
+      "bytes": 2370
+    },
+    "adapters/automat-phase2/AUTOMAT-0053/pilot.json": {
+      "sha256": "c61da68907aa9d560dd472171e0203d1dac6eb207713f8192367ee47f3294fdf",
+      "bytes": 647
+    },
+    "adapters/automat-phase2/AUTOMAT-0053/solution/runtime.py": {
+      "sha256": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+      "bytes": 8376
+    },
+    "adapters/automat-phase2/AUTOMAT-0053/solution/solve.sh": {
+      "sha256": "f8ffa59243dd7fe3769e103428fc333c64612ce638d44f08cd72f9af99321061",
+      "bytes": 202
+    },
+    "adapters/automat-phase2/AUTOMAT-0053/task.toml": {
+      "sha256": "4131d44e1b6a7364547589fc3490bab35b5d8f9ee0b36617b763a61bade8b263",
+      "bytes": 362
+    },
+    "adapters/automat-phase2/AUTOMAT-0053/tests/runtime.py": {
+      "sha256": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+      "bytes": 8376
+    },
+    "adapters/automat-phase2/AUTOMAT-0053/tests/test.sh": {
+      "sha256": "7bb8eba864ba3845ddda5411325f6909bc705c75aab1ab8f80f80885fa948850",
+      "bytes": 280
+    },
+    "adapters/automat-phase2/AUTOMAT-0069/environment/Dockerfile": {
+      "sha256": "958fb41c6aaa3b62e8bf797d4dab0a37e0bbea48f2fa43ff7ad9efc20f968229",
+      "bytes": 295
+    },
+    "adapters/automat-phase2/AUTOMAT-0069/instruction.md": {
+      "sha256": "d4b89819c65bef8cb775e35036c48f3d461783e047171ac26d49cdf6f1576dff",
+      "bytes": 1992
+    },
+    "adapters/automat-phase2/AUTOMAT-0069/pilot.json": {
+      "sha256": "6031734c9ebb710922d47d0d6d1018143ecf82998b6ebcc308fce293af28d78f",
+      "bytes": 549
+    },
+    "adapters/automat-phase2/AUTOMAT-0069/solution/runtime.py": {
+      "sha256": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+      "bytes": 8376
+    },
+    "adapters/automat-phase2/AUTOMAT-0069/solution/solve.sh": {
+      "sha256": "ea140dcda6f11bfc91655c71caed5bcfa87559dbc6f2f43021529741265cc102",
+      "bytes": 202
+    },
+    "adapters/automat-phase2/AUTOMAT-0069/task.toml": {
+      "sha256": "4131d44e1b6a7364547589fc3490bab35b5d8f9ee0b36617b763a61bade8b263",
+      "bytes": 362
+    },
+    "adapters/automat-phase2/AUTOMAT-0069/tests/runtime.py": {
+      "sha256": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+      "bytes": 8376
+    },
+    "adapters/automat-phase2/AUTOMAT-0069/tests/test.sh": {
+      "sha256": "b80ee8c18fc395b6a6cdf5b31c5b3d8c6f923f3d7295a81f7ec4744a5944775d",
+      "bytes": 280
+    },
+    "adapters/automat-phase2/README.md": {
+      "sha256": "986e812ccc2c581861a26d719e993cca8ee4ea99186d5bbd996e0bd40251e8a8",
+      "bytes": 1172
+    },
+    "adapters/automat-phase2/runtime.py": {
+      "sha256": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+      "bytes": 8376
+    },
+    "adapters/automat-public-source-preview/README.md": {
+      "sha256": "e4dd297b68a7e8d401c088dda9266ef80ac8a41f4091fbed4789c4cbe2b2d55d",
+      "bytes": 4727
+    },
+    "adapters/automat-public-source-preview/adapter_metadata.json": {
+      "sha256": "ddbad9c8de9464fddab5fe7400db6a2c65edf634d61d317ab335e260e00a2003",
+      "bytes": 896
+    },
+    "adapters/automat-public-source-preview/parity_experiment.json": {
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    "adapters/automat-public-source-preview/pyproject.toml": {
+      "sha256": "a82f713f1055c7a9c9e356a2683b4a4f32c6e980cace5c6972ea68fd18fb07c2",
+      "bytes": 120
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/__init__.py": {
+      "sha256": "5129e3a8ca4f2644ae2d7cd10529dd6bee9e4343bc3227b7dd650a198640eb45",
+      "bytes": 50
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/adapter.py": {
+      "sha256": "fd1903ce04b8de3a93467cefca21a79e2a995a4afd6b9e152b6618da760260bc",
+      "bytes": 6104
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/main.py": {
+      "sha256": "c02ef9c2ae177f33902a50e3994953b082c8a2334b13d34e955905e5a03df2ce",
+      "bytes": 1060
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/source-manifest.json": {
+      "sha256": "2bc397df2a747816f81e04bfba2b51102adbcccc79738dd61343b40c8fda3f7b",
+      "bytes": 11391
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/environment/Dockerfile": {
+      "sha256": "7a1581f75f2264eb4b39f9bcbf7d75b00c237b4f8af4cf887d9eacbfe186e112",
+      "bytes": 282
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/instruction.md": {
+      "sha256": "72d03c864a27cb83f55af023024d9a8a07fb5703a6fcaadd8f4bc3dd5599cb08",
+      "bytes": 2873
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/solution/solve.sh": {
+      "sha256": "48c86210772b9df4b2a01ac9a302af75cf147e6d802e06976b6623270bf5643d",
+      "bytes": 189
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/task.toml": {
+      "sha256": "113e0d401990c5ac11d0623abae6d079802b6a639176414563f1f4b703684e7a",
+      "bytes": 407
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/tests/test.sh": {
+      "sha256": "6a7f935c77ccc43460a08481314dd25988dce303b453154fe65c9531b3084a2a",
+      "bytes": 344
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0009/environment/Dockerfile": {
+      "sha256": "7a1581f75f2264eb4b39f9bcbf7d75b00c237b4f8af4cf887d9eacbfe186e112",
+      "bytes": 282
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0009/environment/fetch_public.py": {
+      "sha256": "2822ce41d9c1bed40dc2f5f25cd864a5c76519d183ef33fb6e5c7bdeb7fa3914",
+      "bytes": 1390
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0009/environment/source-manifest.json": {
+      "sha256": "e5c6d97dc1ecbedc6e64c80b46997b6e40d7561c526e5401161b69804fb86fb5",
+      "bytes": 1373
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0009/instruction.md": {
+      "sha256": "72d03c864a27cb83f55af023024d9a8a07fb5703a6fcaadd8f4bc3dd5599cb08",
+      "bytes": 2873
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0009/solution/analyze.py": {
+      "sha256": "4d16bb280c80dfd8bbb64765d0235ec8d25f14f47f45ba34cc9b387309b60072",
+      "bytes": 3480
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0009/solution/solve.sh": {
+      "sha256": "48c86210772b9df4b2a01ac9a302af75cf147e6d802e06976b6623270bf5643d",
+      "bytes": 189
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0009/task.toml": {
+      "sha256": "113e0d401990c5ac11d0623abae6d079802b6a639176414563f1f4b703684e7a",
+      "bytes": 407
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0009/tests/source-manifest.json": {
+      "sha256": "e5c6d97dc1ecbedc6e64c80b46997b6e40d7561c526e5401161b69804fb86fb5",
+      "bytes": 1373
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0009/tests/test.sh": {
+      "sha256": "6a7f935c77ccc43460a08481314dd25988dce303b453154fe65c9531b3084a2a",
+      "bytes": 344
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0009/tests/verify.py": {
+      "sha256": "d510a00f7280382c87d713de84647bce2c878de9808b22f48ea23924803def2a",
+      "bytes": 4944
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0009/tests/verify_sources.py": {
+      "sha256": "2d4e03e38ad0a91e7188719ad404786794c5bae2c3f0d5753fb2be32a493bdd9",
+      "bytes": 669
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0053/environment/Dockerfile": {
+      "sha256": "b612e5a689d7d8101117daa37b6758ee3e3617065bdd05348a567155ff66c0ae",
+      "bytes": 438
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0053/environment/fetch_public.py": {
+      "sha256": "2822ce41d9c1bed40dc2f5f25cd864a5c76519d183ef33fb6e5c7bdeb7fa3914",
+      "bytes": 1390
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0053/environment/source-manifest.json": {
+      "sha256": "7b03ff42475feb1cd5d2f5982ed0c36c4e9e1ede462085b1206453a447ebb19f",
+      "bytes": 1981
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0053/instruction.md": {
+      "sha256": "b2e207f901608bd6de4287f2eea3417668e42909598300c4f30969bf3e0fd83f",
+      "bytes": 2443
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0053/solution/runtime.py": {
+      "sha256": "e3bcb6438bdd9bee00d72dfea16bfa6dc2ebb94eff4a913018c52c583a8573ad",
+      "bytes": 8418
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0053/solution/solve.sh": {
+      "sha256": "f8ffa59243dd7fe3769e103428fc333c64612ce638d44f08cd72f9af99321061",
+      "bytes": 202
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0053/task.toml": {
+      "sha256": "916251c6bf60e7a954d44cb531b56e6ada288ceb2be7882639ce48770bc9141e",
+      "bytes": 407
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0053/tests/runtime.py": {
+      "sha256": "e3bcb6438bdd9bee00d72dfea16bfa6dc2ebb94eff4a913018c52c583a8573ad",
+      "bytes": 8418
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0053/tests/source-manifest.json": {
+      "sha256": "7b03ff42475feb1cd5d2f5982ed0c36c4e9e1ede462085b1206453a447ebb19f",
+      "bytes": 1981
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0053/tests/test.sh": {
+      "sha256": "286e985db06c9255785682019b8a8eb2e6bb5481f2c0e5ef7bbc6178808c9adb",
+      "bytes": 355
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0053/tests/verify_sources.py": {
+      "sha256": "2d4e03e38ad0a91e7188719ad404786794c5bae2c3f0d5753fb2be32a493bdd9",
+      "bytes": 669
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0069/environment/Dockerfile": {
+      "sha256": "b612e5a689d7d8101117daa37b6758ee3e3617065bdd05348a567155ff66c0ae",
+      "bytes": 438
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0069/environment/fetch_public.py": {
+      "sha256": "2822ce41d9c1bed40dc2f5f25cd864a5c76519d183ef33fb6e5c7bdeb7fa3914",
+      "bytes": 1390
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0069/environment/source-manifest.json": {
+      "sha256": "c6def088f8504742daadb448e93b43dcb58f46b8986b168c9e6a6a6c1647d3e8",
+      "bytes": 1676
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0069/instruction.md": {
+      "sha256": "2a06a151911a656a57e34e5d9472bede0e629226f96690e1f7843f9f83292449",
+      "bytes": 2385
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0069/solution/runtime.py": {
+      "sha256": "e3bcb6438bdd9bee00d72dfea16bfa6dc2ebb94eff4a913018c52c583a8573ad",
+      "bytes": 8418
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0069/solution/solve.sh": {
+      "sha256": "ea140dcda6f11bfc91655c71caed5bcfa87559dbc6f2f43021529741265cc102",
+      "bytes": 202
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0069/task.toml": {
+      "sha256": "69cbb09bf03c5496c0f1cfa2c6083c6fafdb2111e0fb6fd802510d221754a732",
+      "bytes": 407
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0069/tests/runtime.py": {
+      "sha256": "e3bcb6438bdd9bee00d72dfea16bfa6dc2ebb94eff4a913018c52c583a8573ad",
+      "bytes": 8418
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0069/tests/source-manifest.json": {
+      "sha256": "c6def088f8504742daadb448e93b43dcb58f46b8986b168c9e6a6a6c1647d3e8",
+      "bytes": 1676
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0069/tests/test.sh": {
+      "sha256": "ef6cf4f199f0839405f6762befccb76a970246565c1d44e7af26c833569eb0df",
+      "bytes": 355
+    },
+    "adapters/automat-public-source-preview/src/automat_public_source_preview/task-template/variants/automat-public-source-0069/tests/verify_sources.py": {
+      "sha256": "2d4e03e38ad0a91e7188719ad404786794c5bae2c3f0d5753fb2be32a493bdd9",
+      "bytes": 669
+    },
+    "adapters/automat-public-source/README.md": {
+      "sha256": "4a81b3ceba7a66b1c1c6dd9f4da58becf608aa9fe0e99fec0dba9aa6eec5782a",
+      "bytes": 2586
+    },
+    "adapters/automat-public-source/fetch_public.py": {
+      "sha256": "2822ce41d9c1bed40dc2f5f25cd864a5c76519d183ef33fb6e5c7bdeb7fa3914",
+      "bytes": 1390
+    },
+    "adapters/automat-public-source/verify_sources.py": {
+      "sha256": "2d4e03e38ad0a91e7188719ad404786794c5bae2c3f0d5753fb2be32a493bdd9",
+      "bytes": 669
+    },
+    "docs/automat/CURRENT_STATE.md": {
+      "sha256": "21b73c05844e419cd64bf3ec75d05aa7943d33d36466e55a0c4cee2b0ac0c3aa",
+      "bytes": 6019
+    },
+    "docs/automat/README.md": {
+      "sha256": "a41e84d2696a3f54ed5a6e2afae6e40bbb114174145f4aa36f3f422112b8a3ca",
+      "bytes": 5881
+    },
+    "docs/automat/RESULTS.md": {
+      "sha256": "fe3b4084f54cee60b58ed4efba9bb6d0277a490f1fc25aa91949dedf03c9a262",
+      "bytes": 9282
+    },
+    "docs/automat/cross-family-judge/Dockerfile": {
+      "sha256": "c4e1d5366eb234c3b28009a66cf08701bbb471ead8d54584ddda922693eac4bf",
+      "bytes": 225
+    },
+    "docs/automat/cross-family-judge/README.md": {
+      "sha256": "dfcb7ceba006248829893217989c464866d0cec522a265ae68df8f4186bb8eb1",
+      "bytes": 5380
+    },
+    "docs/automat/cross-family-judge/RESULTS.md": {
+      "sha256": "3b7f41b53795d6e7428a2ad492ad65dd53d4b8b9f93f48a8a541e0aad299bb33",
+      "bytes": 3570
+    },
+    "docs/automat/cross-family-judge/contract.json": {
+      "sha256": "b33a2b9d18506a70e8817a5fb409f7f3ced4aaaa5b8fe7f237727a476baceccb",
+      "bytes": 9133
+    },
+    "docs/automat/cross-family-judge/preflight.json": {
+      "sha256": "d5d929a127f7faa75441a6bcfc36e069c1dd655bab190e82469350caf7f110fe",
+      "bytes": 2276
+    },
+    "docs/automat/cross-family-judge/results.json": {
+      "sha256": "875857c1cbf00bcd46385205d14e09d5e4d2f462ffb0a83750a1a350215609f2",
+      "bytes": 11364
+    },
+    "docs/automat/cross-family-judge/validate.py": {
+      "sha256": "93b3dde12e0b3126a62302dff4a6dbbc449775e53a862912f33df24e84ae5ba7",
+      "bytes": 5775
+    },
+    "docs/automat/cross-family-judge/validation.json": {
+      "sha256": "90169424f9d3b477855df34cfba5437ddc633143f4c23f9a5ff18c4020b8e18a",
+      "bytes": 2093
+    },
+    "docs/automat/judge-parity/HARDENED_PROTOCOL.md": {
+      "sha256": "6f36319081884c48cd3050189c8111464600ba7e0ae9902136a8f8d8914df5b2",
+      "bytes": 5020
+    },
+    "docs/automat/judge-parity/README.md": {
+      "sha256": "674773744e6c24a41e0904030f3e97efa9d98dd2d79b19e19e8009854c29fb31",
+      "bytes": 4286
+    },
+    "docs/automat/judge-parity/RESULTS.md": {
+      "sha256": "a9464b185d14c5e483467cd0bda3da67efc81e7716f42f2de8d475b298552f25",
+      "bytes": 7748
+    },
+    "docs/automat/judge-parity/audit_runtime.py": {
+      "sha256": "a939668dc03dd58b8c1dc1a765142811acf2c46350e53ba07aced39cdec527ee",
+      "bytes": 4052
+    },
+    "docs/automat/judge-parity/cleanup-receipt.json": {
+      "sha256": "8aa12b24d6c4ba95ae45efe297aa7026ee2a070207d5b464c24db0356e1f758c",
+      "bytes": 263
+    },
+    "docs/automat/judge-parity/contract.json": {
+      "sha256": "99b2d3d16bf998e8f4b2500e1f1274ca3c73e3c865e92b1e7d2be7f1e994b31e",
+      "bytes": 6588
+    },
+    "docs/automat/judge-parity/hardened-contract-draft.json": {
+      "sha256": "d129d61d0f539f463ca23d7d995bc9e970607fd4f166e65b7f3aea3ee1c1fd5d",
+      "bytes": 1586
+    },
+    "docs/automat/judge-parity/hardened-contract-preflight-v1.json": {
+      "sha256": "19d569ada563598dfc37b596b9f6a26b6a4aa1836cf923e3b5554b13afdad751",
+      "bytes": 8381
+    },
+    "docs/automat/judge-parity/hardened-contract-preflight-v2.json": {
+      "sha256": "94c648e3622289d7b61b81519a291b8022d2452a561f6808c6a2dc3763e5b5ad",
+      "bytes": 8381
+    },
+    "docs/automat/judge-parity/hardened-contract.json": {
+      "sha256": "1bdaaa1ff3ed56aaeac1901964e56fd711eb512129c53bef1af2f2d699bd053d",
+      "bytes": 8381
+    },
+    "docs/automat/judge-parity/hardened-positive-read-preflight.json": {
+      "sha256": "46c887cdb06cedaa5610594df6b88b7eeec4183b2a746e23aeb5af9b0e0ec357",
+      "bytes": 474
+    },
+    "docs/automat/judge-parity/hardened-preflight-v1.json": {
+      "sha256": "7f63e249cd7b57be0407a730bbdf2276e4487cafebfbbff90ac9a9cc287261b9",
+      "bytes": 550
+    },
+    "docs/automat/judge-parity/hardened-preflight-v2.json": {
+      "sha256": "3e9cc90bd8a16140dd1873aca349bbb619795df71c23651fa1a53f9ef3297e21",
+      "bytes": 1337
+    },
+    "docs/automat/judge-parity/hardened-preflight.json": {
+      "sha256": "8654c0e481c0ec1ec2689676ea4b8ab64d64a5a952749ddce1136d8a957217c4",
+      "bytes": 1337
+    },
+    "docs/automat/judge-parity/hardened-results.json": {
+      "sha256": "c6c1bcaef3f579d1b14b35bf2d84fbaa64124dc67539efc4687f251e28c5e8e5",
+      "bytes": 19312
+    },
+    "docs/automat/judge-parity/hardened-runtime-audit.json": {
+      "sha256": "ee07d26b42e9769c1dd500378933e9bafdf61d907a9d6355a82790b3c1beca68",
+      "bytes": 5083
+    },
+    "docs/automat/judge-parity/hardened_runtime.py": {
+      "sha256": "414d7ce1a8ef4d40315175cb936e86a13c2d67ae9c0df4f79adbeef4dd4f5096",
+      "bytes": 4662
+    },
+    "docs/automat/judge-parity/results.json": {
+      "sha256": "3d49ca313fa1da2b7110cc29eab1a565b29a403384fb52d0252879a2dcbb49fe",
+      "bytes": 13522
+    },
+    "docs/automat/judge-parity/runtime-audit.json": {
+      "sha256": "8c9780d84e9f81c3a59e25e9c674679bd765fa44e74d4f9da55913541f7025be",
+      "bytes": 7709
+    },
+    "docs/automat/judge-parity/validate_replay.py": {
+      "sha256": "28e0752eb3289918fa97668b978ce19ae8fb43000cb45972b4ab946d1e95da84",
+      "bytes": 7824
+    },
+    "docs/automat/judge-parity/validation.json": {
+      "sha256": "91abe163039b66c61f5986bfa79991da9482123242660bbf3d17221f854f01ac",
+      "bytes": 1089
+    },
+    "docs/automat/longrun/README.md": {
+      "sha256": "1276f670148ff1a1cf0567ac44855ba7599c16100b0e635f304e22b312f68e77",
+      "bytes": 8522
+    },
+    "docs/automat/longrun/contract.json": {
+      "sha256": "1a91dec869b4ba7510cf8056e1ca8e33273da51c5904be41360537fbe2c6686d",
+      "bytes": 2692
+    },
+    "docs/automat/longrun/full-run-contract.json": {
+      "sha256": "b4ca84280b8048b8980c90f33f5274ce180d014fa0ca1c859346f57f57a71453",
+      "bytes": 4602
+    },
+    "docs/automat/longrun/full-run.slurm": {
+      "sha256": "150db5f87f95c67adc40e48d0b6a3e4d5d4d2bd742e0a878b536392a9dd03a30",
+      "bytes": 1361
+    },
+    "docs/automat/longrun/public-source-byte-parity.json": {
+      "sha256": "f614a1cb9f8458a8e9e5711bac049d9a98b3a65413b887e54a3149aef263ae3a",
+      "bytes": 3247
+    },
+    "docs/automat/longrun/recovery-accounting.txt": {
+      "sha256": "28e9656412b1ecc4a95a7576d876a19e8a5d39edf1801a39ef1c10b7053b9df5",
+      "bytes": 176
+    },
+    "docs/automat/longrun/recovery-receipt.json": {
+      "sha256": "5c431031983a6a018f14d90fd558c7727c424787ef5b764f8abc58898189a4cb",
+      "bytes": 19362
+    },
+    "docs/automat/longrun/recovery-transfer-receipt.json": {
+      "sha256": "3dd0b23835c794f6df44f0b5b49d5c9d0727ebfd5994bc654467c8bda9af7c22",
+      "bytes": 563
+    },
+    "docs/automat/longrun/recovery.slurm": {
+      "sha256": "95e2840b614034b652dbb4b2efb3ebb351fca0b5dec258d219ed89a97072bb0c",
+      "bytes": 858
+    },
+    "docs/automat/longrun/recovery_check.py": {
+      "sha256": "ae5cd82ff5ca392174ab82d03a2d95d44affa91bbdded3a90258fa98de3d9617",
+      "bytes": 3861
+    },
+    "docs/automat/longrun/science-accounting.txt": {
+      "sha256": "9df2e9f0664daf474fbbb9509c770c2eef008e27bf630d653fc8a606a580d4d5",
+      "bytes": 178
+    },
+    "docs/automat/longrun/science.slurm": {
+      "sha256": "a0376ae11eb009988c361ac544c298723faabcd5c10086ff99d2c9f728fa9959",
+      "bytes": 1000
+    },
+    "docs/automat/longrun/setup-accounting.txt": {
+      "sha256": "45254b21e5d3aea248440c617ef183510e036e7e590ef7fcf69370f528e2adf7",
+      "bytes": 171
+    },
+    "docs/automat/longrun/setup-executed.sh": {
+      "sha256": "84e88f50a03988b48d6791ce65f7109d8e718fe0b5011a115d0c59ffc7bbfd5d",
+      "bytes": 1312
+    },
+    "docs/automat/longrun/setup-receipt.json": {
+      "sha256": "f12c25e5e11373f9a2113e89c97891b80b76df8e80736b927e73ede5cb94e9df",
+      "bytes": 224
+    },
+    "docs/automat/longrun/setup.sh": {
+      "sha256": "ff2266de268691deb282c45c7ca6db6b25cde91709a1c991b9c0f7d0d1e3f101",
+      "bytes": 1426
+    },
+    "docs/automat/longrun/source-evaluation-audit.json": {
+      "sha256": "b4b3bc79589aecd305403d2111a9aa0816b22ca85261d1155814661f4a28bf78",
+      "bytes": 2197
+    },
+    "docs/automat/longrun/submission.json": {
+      "sha256": "ae69e20edb2a568a591e0e46008a3b189289ffdf4bf304b4cca25e5ed14e2faf",
+      "bytes": 242
+    },
+    "docs/automat/longrun/throughput.json": {
+      "sha256": "cbbebe5be4d341ed53ad899ef706a9748bc887bed41e95e01599faaf464a8ede",
+      "bytes": 691
+    },
+    "docs/automat/longrun/upstream-public-manifest.json": {
+      "sha256": "ad921f91fbde24fdbf42b0f1d10071f08bf4b00cc9e09b62625ae9c05cd8bb9e",
+      "bytes": 2866
+    },
+    "docs/automat/longrun/validate.py": {
+      "sha256": "7bd3ce36f6a72c3a164fb7526eee6bcd290b4ba45fc9007308f5f233f7eff259",
+      "bytes": 3728
+    },
+    "docs/automat/longrun/validation.json": {
+      "sha256": "d2bf4100c90eb7ae1bace1cecb6e6822e0db00de51c881fa74aa1eb65a296288",
+      "bytes": 391
+    },
+    "docs/automat/longrun/worker-receipt.json": {
+      "sha256": "f5905e3a37e7e5a244331981d5773203e79ea3f81bf2a047a5ebc7ad515c8e42",
+      "bytes": 31192
+    },
+    "docs/automat/multifamily/README.md": {
+      "sha256": "b77b3498a1d67e389edc2ded719148d815baa346ae10baf404ac61840919c59d",
+      "bytes": 7054
+    },
+    "docs/automat/multifamily/determinism.json": {
+      "sha256": "95ee5e2d7cf0426d38893b0bfdf89e748f9ea30ea446693ac424923dde2625db",
+      "bytes": 1069
+    },
+    "docs/automat/multifamily/local-verification-0053.json": {
+      "sha256": "dacfa8ad647c2f603a2c8b93b8bc524c538f31fc43eb0da45689634121060b44",
+      "bytes": 436
+    },
+    "docs/automat/multifamily/local-verification-0069.json": {
+      "sha256": "6b6dbe541e0b1a421f7968218bbd053cde201ffea35607c0cd11c140b7aaa41f",
+      "bytes": 469
+    },
+    "docs/automat/multifamily/original-reference-0053.json": {
+      "sha256": "e2541d835619f39659242ad46d52b2de8bea0f50b484b96392de8fe507a442be",
+      "bytes": 1342
+    },
+    "docs/automat/multifamily/original-reference-0069.json": {
+      "sha256": "019bcee72e2d8155a13c338d711e6195f2d215973ab69b1b46051afeb05d613d",
+      "bytes": 1232
+    },
+    "docs/automat/multifamily/selection-contract.json": {
+      "sha256": "4a20f5ddbdfc4a176daba0c7191d4065d4a64aade9fca83c907be86e7342076b",
+      "bytes": 1571
+    },
+    "docs/automat/multifamily/source-identities.json": {
+      "sha256": "8eb42d7679014d30d6be30efc4393619be6f2f6bbf9de9354f9c28551e1d5f57",
+      "bytes": 1690
+    },
+    "docs/automat/multifamily/threshold-stability-0069.json": {
+      "sha256": "0542e25b9a447253bed81a5032934a2d2583a6929bf4fc97848d036a6bff97fe",
+      "bytes": 217
+    },
+    "docs/automat/paper-review/README.md": {
+      "sha256": "4eb740f00dbef32ef8a2a367ad8c3b9b8552abfda165a2c832bbb46eac3b545b",
+      "bytes": 5857
+    },
+    "docs/automat/paper-review/phase2-review.pdf": {
+      "sha256": "19a75bc21afa8623dc1228d5a53dcbc2ee2802d8455d63842dc4fa031b82b115",
+      "bytes": 52617
+    },
+    "docs/automat/paper-review/phase2-review.tex": {
+      "sha256": "d15a22cfd3bfca42020809a2148ea47d7edc5713f707198a6655a72af187549d",
+      "bytes": 13897
+    },
+    "docs/automat/paper-review/visual-qa.json": {
+      "sha256": "c9dbd06e07b7b4a75f7a4231478309077dac6a56996cc845803ce73c644444dd",
+      "bytes": 969
+    },
+    "docs/automat/phase2/DELIVERY.md": {
+      "sha256": "589eb50b7d7a95e50ddcb0eac80f7678a081a17c67ed6ed57afc160e3289ac93",
+      "bytes": 3536
+    },
+    "docs/automat/phase2/EVALUATION_SEMANTICS.md": {
+      "sha256": "974cacd7ae631d48ab910ed8443878a3a16c463e93700e90d5d7ed4bebeb53b2",
+      "bytes": 3796
+    },
+    "docs/automat/phase2/OWNER_HANDOFF.md": {
+      "sha256": "3d453158ce528717c19975b2b63ddf03a9538601d42c6b76d320c88d250a8374",
+      "bytes": 3374
+    },
+    "docs/automat/phase2/RESULTS.md": {
+      "sha256": "12a5b4583060871c3d12f2709b62b7388ae1f31a647f34b6b5bf487a82b10b33",
+      "bytes": 14832
+    },
+    "docs/automat/phase2/agent-replay-receipt.json": {
+      "sha256": "55c7582bcbebab6f5065aa9cc28da31638ef12fcc1a327f3f617e51861807c3e",
+      "bytes": 7480
+    },
+    "docs/automat/phase2/contributor-registration.txt": {
+      "sha256": "ba30c8e65eeb214850b21895e1e019cfe2bf296dd0e11ee1e556aa2e4ffc5343",
+      "bytes": 195
+    },
+    "docs/automat/phase2/experiment-contract.json": {
+      "sha256": "ebe2c67c71d701e684fd9bcfc94d90cc203388c7002ef07160a1f56d48d93bc6",
+      "bytes": 2104
+    },
+    "docs/automat/phase2/final-verification.json": {
+      "sha256": "88391e1ebbd5794902c5b50569f50caba74f9322fa41d364a00eee5f6f760071",
+      "bytes": 694
+    },
+    "docs/automat/phase2/infrastructure-review.md": {
+      "sha256": "dfaf51fd99bd68f1d04c0076647d64d9d659ca189b933e7ab77970c2dcebe5a2",
+      "bytes": 6902
+    },
+    "docs/automat/phase2/public-build-contract.json": {
+      "sha256": "21c11f1f08b95888ab72b7775f9a744d4f3e4f2b290892f4cb69c3f8d971c95e",
+      "bytes": 1000
+    },
+    "docs/automat/phase2/public-build-receipt.json": {
+      "sha256": "2596b0dca06ce4ae95f2526d2911856b09f4d9e66df9899dd0454addb038273e",
+      "bytes": 14713
+    },
+    "docs/automat/phase2/run-receipt.json": {
+      "sha256": "bd7b8b53718683c5ac82dabb22d9d846aa2639388e14fec73f8b6456e0021e40",
+      "bytes": 25845
+    },
+    "docs/automat/phase2/target-index-preflight-v2.json": {
+      "sha256": "c19a5733fecb7d5b7c3a322bc433d1ecb392cfa6c6f207fff4f5e997c253cd2e",
+      "bytes": 3485
+    },
+    "docs/automat/phase2/trials.csv": {
+      "sha256": "34466931a39bd4d4fbdf03f82165cd9e015d975b21bb3c64c5fb41beee342b5a",
+      "bytes": 1139
+    },
+    "docs/automat/phase2/validation.json": {
+      "sha256": "46a9c5ccf5a0fd489af72c4dbaea661c06a847aed1066129917880fd2b0797f3",
+      "bytes": 62690
+    },
+    "docs/automat/public-source/README.md": {
+      "sha256": "d0b9389e0f09f1326a7418c7d5c8bdf16a38692ec3d1d9d18457c3c4dab517c4",
+      "bytes": 7036
+    },
+    "docs/automat/public-source/adapter-check.json": {
+      "sha256": "bcf9ff61ca431aa17ac4c093b2e36e0c27fcf60423300788627a617ea5daf23c",
+      "bytes": 589
+    },
+    "docs/automat/public-source/anonymous-audit.json": {
+      "sha256": "3a47bda1d684d15fe4ea100cec2beb453a7b3a01a8d2c3d692b18e6874203714",
+      "bytes": 17917
+    },
+    "docs/automat/public-source/public-code-checks.json": {
+      "sha256": "c574334e792a4c16507a8cd15c2c6e19227e3a795b23e55e94c8c3d6f0491393",
+      "bytes": 1496
+    },
+    "docs/automat/public-source/registration-status.json": {
+      "sha256": "db0b3112181f12bf9dcced312384d2f0e7c5c05860037de3fb67a2010babc260",
+      "bytes": 324
+    },
+    "docs/automat/public-source/variant-entry.json": {
+      "sha256": "5b669ecc6742842b3dc7ea469a20cec0191f8a187c89b0612982ef8952629f19",
+      "bytes": 1008
+    },
+    "docs/automat/scientific-controls/README.md": {
+      "sha256": "5de18336fe98992d5c1c79305c08da924ca628a00a89e05ce8623b04a3bf4fcc",
+      "bytes": 4041
+    },
+    "docs/automat/scientific-controls/RESULTS.md": {
+      "sha256": "30173c2090329eb354fb8fc771607b051a9928d47e9234d8e1a679c86eb69091",
+      "bytes": 4607
+    },
+    "docs/automat/scientific-controls/contract.json": {
+      "sha256": "081f0ea9678b571d8fab7949d53512d1a2058742fff4658a2868031924c5bec6",
+      "bytes": 11065
+    },
+    "docs/automat/scientific-controls/preflight.json": {
+      "sha256": "b76af5a3ca172838376f101ca64a012f7247f29fac52cc795744c8109c724b2e",
+      "bytes": 1337
+    },
+    "docs/automat/scientific-controls/programs/s01/analysis.py": {
+      "sha256": "332230d00d4349edefcd4c69329462874966dd8137f0de3256e0a30eec7d9304",
+      "bytes": 2261
+    },
+    "docs/automat/scientific-controls/programs/s01/model.json": {
+      "sha256": "3bbceb022b951e9c4acec525ed8e6811fb2abbe774d6cb99d06d1d2a277920e8",
+      "bytes": 88
+    },
+    "docs/automat/scientific-controls/programs/s01/report.md": {
+      "sha256": "54509ce336f422ddcc8328f804a801ac893b0bdf58d445bebc6ee7b49fb7ad7c",
+      "bytes": 280
+    },
+    "docs/automat/scientific-controls/programs/s01/result.json": {
+      "sha256": "c9d25d1a5801694a804280436a0ea807a28bc2160187cd31bdf584bcf243a98a",
+      "bytes": 430
+    },
+    "docs/automat/scientific-controls/programs/s01/trace.log": {
+      "sha256": "9a749ea67963cdcd7eeedc6ea6f708e2e6f2cf959f9d1393bff953a898b847fb",
+      "bytes": 1245
+    },
+    "docs/automat/scientific-controls/programs/s02/analysis.py": {
+      "sha256": "7c1385065ff05eff9cbb03605cbe736d176dd2d53bcf1a6aa1a6afd268d6494d",
+      "bytes": 2640
+    },
+    "docs/automat/scientific-controls/programs/s02/model.json": {
+      "sha256": "35550ed2603b1b07c3e4d5ab989380281005a24ce3ccbd21302007335f59e35c",
+      "bytes": 397
+    },
+    "docs/automat/scientific-controls/programs/s02/report.md": {
+      "sha256": "2291b8bd3d6a5cfa75181f7bdc33bfa44c250c166af58f555f27b04919d230a8",
+      "bytes": 367
+    },
+    "docs/automat/scientific-controls/programs/s02/result.json": {
+      "sha256": "74ba70d36bee8365e675f57175ab52fe8debdebab14f8bbd24966f2d4b155e3e",
+      "bytes": 432
+    },
+    "docs/automat/scientific-controls/programs/s02/trace.log": {
+      "sha256": "48e13d2a224952092a785fab8ad9e76625cfdab3916c9446e2360b3bf4def2fd",
+      "bytes": 1247
+    },
+    "docs/automat/scientific-controls/results.json": {
+      "sha256": "1585c3cc620a6e0eca93ec745a0f4de433848c28c596bc2690b0ea71c8ec0041",
+      "bytes": 15224
+    },
+    "docs/automat/scientific-controls/runtime-audit.json": {
+      "sha256": "8871b019f24a085935c8d45391c4d723b1644f750f2539cd5d6d52a64acd3e73",
+      "bytes": 2686
+    },
+    "docs/automat/scientific-controls/validate_controls.py": {
+      "sha256": "af9bbc8f24807fcea069d8c1bf447b4e9dc8f8c5757b8c798db9a3d4558b8408",
+      "bytes": 6191
+    },
+    "docs/automat/scientific-controls/validation.json": {
+      "sha256": "52807c88f392085d6c2cae4f79cdb79fa51279da549f9982523de90400d01030",
+      "bytes": 1104
+    },
+    "src/harbor_master/engine/stages.py": {
+      "sha256": "021fc826d7428b768a5110249ee152d1f5290a65580708ab7da3dd7da1a19ec2",
+      "bytes": 49310
+    },
+    "src/harbor_master/ledger/events.py": {
+      "sha256": "c7cfb05a7c4d65bcdebc5392f79f8d70bc0d613111167fac49c9bab712667299",
+      "bytes": 3036
+    },
+    "src/harbor_master/ledger/fold.py": {
+      "sha256": "5c0702d2d3ca5e7d57e6dc7b92b61c8e0f2f2615a21a73a76b67162c7a1936e0",
+      "bytes": 8183
+    },
+    "tests/test_automat_cross_family_judge.py": {
+      "sha256": "e402415066b7cb10071bc0d1fe3410c7b045a9921df49d6eac1c57ddbe962d76",
+      "bytes": 3605
+    },
+    "tests/test_automat_index_preflight.py": {
+      "sha256": "3d49c2a0512d7117632bb62c00f2e4938c85b06e25e5811e2e930b42f944c7ad",
+      "bytes": 3972
+    },
+    "tests/test_automat_judge_hardened.py": {
+      "sha256": "f1516273203ba27acb46a7d2ef4c8a7193adc03cdc04165a13ecfa7a715f157a",
+      "bytes": 3771
+    },
+    "tests/test_automat_judge_replay.py": {
+      "sha256": "ab3d48dc95e727b7aa38c3dfbdb51b2344e858911975799f713bbe546b15649d",
+      "bytes": 7409
+    },
+    "tests/test_automat_longrun.py": {
+      "sha256": "dd078142cb513126a502ebd734ea5e040819c23ba7863022821979a933823e23",
+      "bytes": 4857
+    },
+    "tests/test_automat_multifamily.py": {
+      "sha256": "d8df61eeed4cb4c84dbe5c12aa1ea806a8a2d66eed67f963382f9519de58d4fd",
+      "bytes": 3964
+    },
+    "tests/test_automat_phase2_validate.py": {
+      "sha256": "92c23da726e4a9a3080d01eb8b5bf7c83cf3cc6a275839c04ff48a60ae8cc15a",
+      "bytes": 11171
+    },
+    "tests/test_automat_public_adapter.py": {
+      "sha256": "87f55b0a70e331e30097158d554986c3f586a86c95441e9ecba841fed08d3c0b",
+      "bytes": 5046
+    },
+    "tests/test_automat_public_sources.py": {
+      "sha256": "6de7dd8171664ce42e8a588bc684a8598a1d4379f5e337b7c649be0da662653b",
+      "bytes": 5435
+    },
+    "tests/test_automat_scientific_controls.py": {
+      "sha256": "398ae669261ae08a9cabe1e8b405c97f57e5095a364b0de5b1892eb8743450ee",
+      "bytes": 3525
+    },
+    "tests/test_trial_infrastructure.py": {
+      "sha256": "cd34edb06fa47eefcccb6cc28a7111414474bafd55b4e51945361eb4ff12b874",
+      "bytes": 5223
+    },
+    "tools/automat_cross_family_judge.py": {
+      "sha256": "e2958afd3c402ee4d8f85317ca49cb645822105937df7a0136eaf93271832110",
+      "bytes": 18500
+    },
+    "tools/automat_index_preflight.py": {
+      "sha256": "7ff460a32d9267e5cd2cdf00463c0412c86a00fc48852fa0512695b64128efe3",
+      "bytes": 5571
+    },
+    "tools/automat_judge_hardened.py": {
+      "sha256": "64ec876f8c2c7e75dd0c232f67c88ac3ad1bd598f6ec7fa6548ebdd636fd149e",
+      "bytes": 20563
+    },
+    "tools/automat_judge_replay.py": {
+      "sha256": "67d314f5633c64b04fc582b11cc7e580dbcacc5f7e924e96fcf059c0b71ff028",
+      "bytes": 15184
+    },
+    "tools/automat_longrun.py": {
+      "sha256": "b4512f24d2b86c29677a1a61538d6aff16d6966c61945f99bd4642fcb27d0d2a",
+      "bytes": 10086
+    },
+    "tools/automat_longrun_full.py": {
+      "sha256": "d2769c6392984bfbe1eea72dbac6f9ed4658f0a52e77707dc7e93bb72b1c2e9d",
+      "bytes": 5752
+    },
+    "tools/automat_multifamily.py": {
+      "sha256": "b4c01f76264530aa8bc9c9e87af0fb2ca42751b9a58bf62a78076e5e82638df3",
+      "bytes": 6009
+    },
+    "tools/automat_phase2_replay.py": {
+      "sha256": "3cf2aac63760601b6986b70b25baebf07e4a5281256f4573f62d57dd4fdf66f3",
+      "bytes": 4071
+    },
+    "tools/automat_phase2_runs.py": {
+      "sha256": "95110d5b841dc5a4733c6601658a62a23655cbbee5f1d48cd3f07d66b1c14134",
+      "bytes": 4840
+    },
+    "tools/automat_phase2_validate.py": {
+      "sha256": "034252336efd8de10d8716cd03483c03ce85418a4cc893e94b59b82f21f8e07f",
+      "bytes": 16591
+    },
+    "tools/automat_public_sources.py": {
+      "sha256": "f2d033207c688be850a408e999c1eaf73db2f9e90894862fb2f60c02ce6e1851",
+      "bytes": 20639
+    },
+    "tools/automat_review_brief.py": {
+      "sha256": "3b48405950c5f77d3a52238b2f6542c4cc81fbf010b44446350060fcc58ee7f2",
+      "bytes": 15519
+    },
+    "tools/automat_scientific_controls.py": {
+      "sha256": "c6c1f83c5cdf1ededcbee6df1757e9ae3c65c2bd05eb0fa491e471e70edeb109",
+      "bytes": 13408
+    }
+  },
+  "excluded": [
+    "authorized raw arrays/checkpoints/upstream paper PDFs",
+    "native LLM/agent traces",
+    "ignored .work/configuration",
+    "private signing key/credentials"
+  ],
+  "own_review_pdf_included": true,
+  "normalization": "Two compact Slurm accounting excerpts omit trailing blank lines; all accounting rows are preserved."
+}

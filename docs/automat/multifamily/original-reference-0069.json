@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "claim_id": "AUTOMAT-0069",
+  "scope": "unchanged original notebook numerical replay, not holistic judge parity",
+  "notebook_sha256": "bf3431057f48bdd01292a4a35b394ffb51ea9667bb2361e639f897343cfe9fe4",
+  "extracted_code_sha256": "ec62674a8ac8fd2822ba787db14a17755a3db70fe28adbcce397e48258a91593",
+  "original_stdout": "accuracy= 0.9057368741131158\n",
+  "environment_glue": [
+    "map torch.load to CPU; weights_only=True",
+    "torch CPU threads=1"
+  ],
+  "metrics": {
+    "row_count": 4933,
+    "correct_complete_phase_sets": 4468,
+    "exact_match_accuracy": 0.9057368741131158
+  },
+  "prediction_comparisons": {
+    "probabilities": {
+      "max_abs_error": 0.0,
+      "allclose": true
+    },
+    "predictions": {
+      "max_abs_error": 0.0,
+      "allclose": true
+    }
+  },
+  "curation_eligible": false,
+  "input_sha256": {
+    "checkpoint/model-211.pt": "443a37dd1a2c1db73808b1c628cfc07bbe7911399e6e087b531b3f781f65442b",
+    "input_data/xlo_test.npy": "679340e4017603cf5096de31821c5fdd82656156bdd8ba8bb483e637757fcbde",
+    "input_data/ylo_test.npy": "c49efa44febcb8148f4a20bf6a840d94b5a40ed0625baacd022abdcf8d4d47b3"
+  },
+  "package_versions": {
+    "torch": "2.6.0",
+    "numpy": "2.2.6"
+  }
+}

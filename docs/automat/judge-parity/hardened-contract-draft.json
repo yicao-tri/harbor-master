@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "status": "superseded_design_draft",
+  "reason": "Original modern CLI exposes extra native/account MCP tools despite upstream allowed_tools and setting_sources=[]",
+  "scientific_prompt_model_rubric": "unchanged original AutoMat LLMReproEvaluator, claude-opus-4-6",
+  "changes": [
+    "Explicit native tools list Read/Glob/Grep/Bash/ToolSearch",
+    "strict_mcp_config with only original evaluation MCP server",
+    "Fail-closed PreToolUse guard permits only claim-specific and submission-specific reads",
+    "ToolSearch may discover only original submit_evaluation",
+    "Every Bash command rewritten into fresh no-network, read-only, no-credentials Docker container",
+    "Only this claim and this submission mounted read-only, preserving absolute paths",
+    "Bash container 1 CPU, 1 GiB memory, 64 process limit; immutable image ID required"
+  ],
+  "before_inference_requirements": [
+    "Freeze image ID and scientific Python dependencies",
+    "Run actual no-network/read-only/path-escape controls without model calls",
+    "Confirm runtime tool advertisement has no account connectors or unapproved tools",
+    "Freeze input cases, score analysis and exact runtime source hash",
+    "Receive parent authorization before any additional judge sessions"
+  ],
+  "max_new_judge_sessions_authorized": 0,
+  "interpretation": "Separate hardened execution variant, not an exact unchanged-runtime original judge replay",
+  "policy_source_sha256": "39266655daf4776407dc0ab47f95ed5de5df06669674469644b8ca98daa83206",
+  "superseded_by": "hardened-contract.json"
+}

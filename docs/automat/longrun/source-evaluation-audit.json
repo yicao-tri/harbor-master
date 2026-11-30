@@ -1,0 +1,63 @@
+{
+  "author_paths": {
+    "Eval.ipynb": "2/Eval.ipynb",
+    "MLP.ipynb": "2/MLP.ipynb"
+  },
+  "code_cell_source_line_evidence": {
+    "Eval.ipynb": {
+      "metric_label": [
+        26
+      ],
+      "population_std": [
+        17
+      ],
+      "selected_epoch_and_output": [
+        29,
+        30
+      ],
+      "training_mean": [
+        12
+      ]
+    },
+    "MLP.ipynb": {
+      "MSELoss_instantiation": [
+        137
+      ],
+      "training_loss_store": [
+        168
+      ]
+    },
+    "coordinate_system": "1-based line in concatenated code-cell source, not notebook JSON file lines"
+  },
+  "hf_reference_entrypoint_ast_identical_to_author_tail": true,
+  "hf_training_function_ast_identical_to_author": true,
+  "hold_reason": "metric_definition_conflict",
+  "input_arrays": "AllfouranonymousauthorbytesmatchHF; see public-source-byte-parity.json",
+  "metric_definition_conflict": true,
+  "no_silent_correction": "Nohidden_sqrt,traininglossreplacementorunregisteredtoleranceisapplied",
+  "options_for_scientific_resolution": [
+    {
+      "behavior": "PreserveoriginalsourceandevaluateoriginalAvg/SD; renamequantityMSEanddiscloseasnewvariant,notunchangedAutoMatRMSEclaim",
+      "scope": "explicit_code_reported_mse_variant"
+    },
+    {
+      "behavior": "ObtaintraceablesourceorSMEclarificationoftargetquantity,aggregation,bestepochruleandacceptancecriteria; thenversionprotocolbeforefulltraining",
+      "scope": "author_clarified_original_claim"
+    }
+  ],
+  "recovered_eval_definition": {
+    "epoch_choice": "firstargminovermeanvalidationMSEacross10folds",
+    "reported_Avg0": "meanof10traininglossentriesatselectedepoch",
+    "reported_SD0": "populationstandarddeviationofthose10entries",
+    "square_root_operation_in_eval": false,
+    "training_loss_entry": "nn.MSELossvalueonlastminibatch,notwhole-training-setRMSE"
+  },
+  "repository": "https://github.com/ashargh1/LLM",
+  "revision": "8c7dbb5ffcf986cc7db088f86fd840c755ad4f56",
+  "schema_version": 1,
+  "scientific_admission": "HOLD",
+  "sha256": {
+    "Eval.ipynb": "ab8d54118f3cbff7845dfabcd516ac9187b0556d0ec05e55b0087929edaec02a",
+    "MLP.ipynb": "397bdbad6a445626a48dac914dc2a538dd11caeef8411d17f9568fef52a6e5d5"
+  }
+}

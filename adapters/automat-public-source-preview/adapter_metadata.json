@@ -1,0 +1,32 @@
+[
+  {
+    "adapter_name": "automat-public-source-preview",
+    "adapter_builders": [
+      "Yi Cao with agent assistance"
+    ],
+    "original_benchmark": [
+      {
+        "split": "preview",
+        "size": 3,
+        "harness": "public author source reconstruction",
+        "supported_agents": null,
+        "adaptable": true,
+        "notes": "New preview, not the original gated AutoMat release. Author asset licence unspecified."
+      }
+    ],
+    "harbor_adapter": [
+      {
+        "split": "preview",
+        "adapted_benchmark_size": 3,
+        "parity_benchmark_size": null,
+        "parity_sampling_rate": null,
+        "registry_benchmark_size": 0,
+        "added_agents": [],
+        "parity_matching_agents": [],
+        "parity_unmatching_agents": null,
+        "parity_costs": null,
+        "notes": "Offline conversion is not scientific/index acceptance."
+      }
+    ]
+  }
+]

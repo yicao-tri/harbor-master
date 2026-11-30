@@ -1,5 +1,7 @@
 # AutoMat → Harbor: first integration evidence
 
+**Historical phase1 report.** The observations and “unmeasured/outstanding” statements below describe the first milestone and are preserved unchanged. Later source-judge comparisons, scientific controls, additional paper families, long-compute qualification and actual target-index preflight are in [phase2 results](phase2/RESULTS.md) and [current state](CURRENT_STATE.md). They do not retroactively change this phase's experiments or establish formal curation acceptance.
+
 Status: local feasibility evidence, 2026-11-29 (America/Los_Angeles). Branch `yicao`. Implementation source commit: `5784c60`. Yi owns this integration; agent-assisted implementation and cross-review are not personal scientific sign-off by the source authors or Paula Clancy.
 
 ## What the evidence establishes

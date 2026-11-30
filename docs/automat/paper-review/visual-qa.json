@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "pdf_sha256": "19a75bc21afa8623dc1228d5a53dcbc2ee2802d8455d63842dc4fa031b82b115",
+  "tex_sha256": "d15a22cfd3bfca42020809a2148ea47d7edc5713f707198a6655a72af187549d",
+  "generator_sha256": "3b48405950c5f77d3a52238b2f6542c4cc81fbf010b44446350060fcc58ee7f2",
+  "renderer": "tectonic; pdftoppm -png -r85",
+  "pages": 4,
+  "all_pages_visually_inspected": true,
+  "review": "Readable tables/text, no clipping/overlap, bibliography fits; widows/orphans guarded. One benign underfull bibliography line, no overfull boxes.",
+  "page_png_sha256": {
+    "1": "e92f6511a971ec0ec4d65e69b996432266866998cebfd01b093e7634017b9557",
+    "2": "2a3ac781a180de6d9bbcd0c665768d1a0e50a60706b5cca0f35efa5e66babdee",
+    "3": "99e098170ab9901bfafc7a7b4d720d50a83889922950adee5e0acd24021c1906",
+    "4": "bbfe4ab6332f784f74bbc6d95d274024dda82b26f9e6f25b2e52e8bd88fb2482"
+  },
+  "purpose": "internal research review; not accepted paper or scientific human sign-off"
+}

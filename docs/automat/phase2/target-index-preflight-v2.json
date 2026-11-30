@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "target_repository": "https://github.com/Open-SSI/index.git",
+  "github_login_expected": "yicao-elina",
+  "contributor_entry_registered": false,
+  "formal_readiness_scope": "admission prerequisites only; scientific task eligibility is not assessed",
+  "task_scientific_eligibility": "not_assessed",
+  "protocol_file_sha256": "d35ad389a266440abe0f9131bfb30a670fe55f4add9e992db0719b1d99c88056",
+  "computed_protocol": "72df3401464b",
+  "benchmark_entry": {
+    "id": "automat",
+    "name": "AutoMat",
+    "description": "Claim-level reproduction of computational materials science papers",
+    "github": "https://github.com/JHU-CLSP/AutoMat",
+    "ref": "c16a60b0a65ef065ba4715a4e8146baf95327c92",
+    "commit": "c16a60b0a65ef065ba4715a4e8146baf95327c92",
+    "version": "2026-06-15",
+    "released": "2026-06-15",
+    "paper": "https://arxiv.org/abs/2605.00803",
+    "tasks": "claims",
+    "task_count": 74,
+    "format": "other",
+    "access": "gated",
+    "grading": "llm_judge",
+    "solutions": "some",
+    "task_kind": "agentic",
+    "license": "CC-BY-4.0"
+  },
+  "actual_code_checks": [
+    {
+      "key": "recency",
+      "label": "released after 2025-06-01",
+      "status": "pass",
+      "detail": "released 2026-06-15"
+    },
+    {
+      "key": "kind",
+      "label": "its tasks are for agents",
+      "status": "pass",
+      "detail": "its tasks are executed in an environment: code is written and run, files are produced"
+    },
+    {
+      "key": "grading",
+      "label": "a program grades it",
+      "status": "warn",
+      "detail": "the agent read that a language model grades its submissions: the screen checks each task's own grading"
+    },
+    {
+      "key": "solutions",
+      "label": "it has reference solutions",
+      "status": "warn",
+      "detail": "only some of its tasks ship reference solutions"
+    },
+    {
+      "key": "access",
+      "label": "its tasks are public",
+      "status": "fail",
+      "detail": "its tasks are downloaded only after asking for access: they are not public"
+    },
+    {
+      "key": "solved",
+      "label": "it is not already solved",
+      "status": "unknown",
+      "detail": "no score is reported for it"
+    },
+    {
+      "key": "license",
+      "label": "its license allows evaluation",
+      "status": "pass",
+      "detail": "CC-BY-4.0"
+    }
+  ],
+  "image_registry_checks": "not run by this admission-only audit",
+  "missing_skill_paths": [],
+  "invalid_skill_details": [],
+  "target_limits": {
+    "allow_llm_judge_verifier": false,
+    "build_seconds": 600,
+    "verifier_seconds": 300,
+    "oracle_minutes": 30.0,
+    "agent_hours": 4.0
+  },
+  "blockers": [
+    "signed_contributor_membership_missing",
+    "benchmark_check:access",
+    "original_llm_judge_not_allowed_by_target_protocol",
+    "decision_tier_credential_missing",
+    "task_store_write_permission_not_verified"
+  ],
+  "formal_curation_ready": false,
+  "mutations_performed": false,
+  "interpretation": "actual local target-index checks; not an accepted benchmark, signed verdict or task-store upload",
+  "github_repository_access": {
+    "full_name": "Open-SSI/index",
+    "permissions": {
+      "admin": false,
+      "maintain": false,
+      "pull": true,
+      "push": true,
+      "triage": true
+    },
+    "private": true
+  },
+  "github_login_verified": "yicao-elina",
+  "index_commit": "48ad66c980411305e6163dc699b9a970239df574",
+  "task_store_write_permission": "unverified_or_refused:RepositoryNotFoundError"
+}

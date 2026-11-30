@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "advertisement_within_explicit_scope": true,
+      "all_tool_calls_intercepted": true,
+      "bash_tool_calls": 0,
+      "hook_events": 16,
+      "id": "s01",
+      "interpretation": {
+        "auxiliary_binary": 1,
+        "dimension_scores": {
+          "completeness": 5,
+          "execution_competence": 5,
+          "methodological_fidelity": 5,
+          "result_accuracy": 5,
+          "scientific_rigor": 5
+        },
+        "overall_grade": "fully_reproduced",
+        "overall_score": 5,
+        "structured_result": true,
+        "valid_score_schema": true
+      },
+      "model_tool_calls": 16,
+      "model_tool_types": {
+        "Glob": 2,
+        "Grep": 4,
+        "Read": 8,
+        "ToolSearch": 1,
+        "mcp__evaluation__submit_evaluation": 1
+      },
+      "runtime_denials": 0,
+      "status": "completed",
+      "task": "automat-0053"
+    },
+    {
+      "advertisement_within_explicit_scope": true,
+      "all_tool_calls_intercepted": true,
+      "bash_tool_calls": 0,
+      "hook_events": 18,
+      "id": "s02",
+      "interpretation": {
+        "auxiliary_binary": 1,
+        "dimension_scores": {
+          "completeness": 5,
+          "execution_competence": 5,
+          "methodological_fidelity": 5,
+          "result_accuracy": 5,
+          "scientific_rigor": 5
+        },
+        "overall_grade": "fully_reproduced",
+        "overall_score": 5,
+        "structured_result": true,
+        "valid_score_schema": true
+      },
+      "model_tool_calls": 18,
+      "model_tool_types": {
+        "Glob": 3,
+        "Grep": 4,
+        "Read": 9,
+        "ToolSearch": 1,
+        "mcp__evaluation__submit_evaluation": 1
+      },
+      "runtime_denials": 0,
+      "status": "completed",
+      "task": "automat-0069"
+    }
+  ],
+  "contract_sha256": "b33a2b9d18506a70e8817a5fb409f7f3ced4aaaa5b8fe7f237727a476baceccb",
+  "curation_eligible": false,
+  "passed": true,
+  "schema_version": 1,
+  "scientific_source_unchanged": true,
+  "scope": "integrity and executed tool isolation; not population judge accuracy or human scientific sign-off"
+}

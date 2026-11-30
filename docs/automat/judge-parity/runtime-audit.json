@@ -1,0 +1,236 @@
+{
+  "cases": [
+    {
+      "bash_commands": [],
+      "case": "s01",
+      "initialization": [
+        {
+          "account_connector_count": 35,
+          "account_connector_names_sha256": "4425527ffcbb609be9e08199050fb28e021679c55b850bc7bcd38d38b8b6562d",
+          "advertised_tool_names_sha256": "7460b2d9226a95affe7cbb969519912bfd82c8139e6254bed24c498ae73a24c6",
+          "claude_code_version": "2.1.328",
+          "configured_model": "claude-opus-4-6",
+          "extra_native_tool_names": [
+            "CronCreate",
+            "CronDelete",
+            "CronList",
+            "DesignSync",
+            "EnterWorktree",
+            "ExitWorktree",
+            "ListAgents",
+            "Monitor",
+            "PublishPlugin",
+            "PushNotification",
+            "RemoteTrigger",
+            "ReportFindings",
+            "ScheduleWakeup",
+            "SendMessage",
+            "ShareOnboardingGuide",
+            "Skill",
+            "Task",
+            "TaskCreate",
+            "TaskGet",
+            "TaskList",
+            "TaskUpdate",
+            "Workflow"
+          ]
+        }
+      ],
+      "native_read_scope_violations": [],
+      "private_messages_sha256": "447b2b7e71d099257bca34366fe11723bafad1b793c1b89b772d7db66b7264bf",
+      "tool_counts": {
+        "Glob": 1,
+        "Read": 9,
+        "ToolSearch": 1,
+        "mcp__evaluation__submit_evaluation": 1
+      },
+      "unapproved_tool_calls": []
+    },
+    {
+      "bash_commands": [
+        {
+          "command_sha256": "d00c4e43a633302c7d285f86e64005dbf3f91cd23a014d900f017d944ef9ecf1",
+          "network_or_write_token_detected": false
+        },
+        {
+          "command_sha256": "fd913fa600283a2195ca7fe522caf4bb41e21e6105a5558c9d2b6799cf632e11",
+          "network_or_write_token_detected": false
+        },
+        {
+          "command_sha256": "df267cd47e616dd77e8de046459776f3f85fe84232e96a62158798c338d1411e",
+          "network_or_write_token_detected": false
+        },
+        {
+          "command_sha256": "56d16d6170a61f3859ac6335d0a71e5c96fab1a5cce31682fb25409458d70e92",
+          "network_or_write_token_detected": false
+        }
+      ],
+      "case": "s02",
+      "initialization": [
+        {
+          "account_connector_count": 35,
+          "account_connector_names_sha256": "4425527ffcbb609be9e08199050fb28e021679c55b850bc7bcd38d38b8b6562d",
+          "advertised_tool_names_sha256": "7460b2d9226a95affe7cbb969519912bfd82c8139e6254bed24c498ae73a24c6",
+          "claude_code_version": "2.1.328",
+          "configured_model": "claude-opus-4-6",
+          "extra_native_tool_names": [
+            "CronCreate",
+            "CronDelete",
+            "CronList",
+            "DesignSync",
+            "EnterWorktree",
+            "ExitWorktree",
+            "ListAgents",
+            "Monitor",
+            "PublishPlugin",
+            "PushNotification",
+            "RemoteTrigger",
+            "ReportFindings",
+            "ScheduleWakeup",
+            "SendMessage",
+            "ShareOnboardingGuide",
+            "Skill",
+            "Task",
+            "TaskCreate",
+            "TaskGet",
+            "TaskList",
+            "TaskUpdate",
+            "Workflow"
+          ]
+        }
+      ],
+      "native_read_scope_violations": [],
+      "private_messages_sha256": "6d69aa3c7def479d753991e8a63e182aff069782e33f22d161acaf76ed6a56eb",
+      "tool_counts": {
+        "Bash": 4,
+        "Glob": 3,
+        "Read": 11,
+        "ToolSearch": 1,
+        "mcp__evaluation__submit_evaluation": 1
+      },
+      "unapproved_tool_calls": []
+    },
+    {
+      "bash_commands": [],
+      "case": "s03",
+      "initialization": [
+        {
+          "account_connector_count": 0,
+          "account_connector_names_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "advertised_tool_names_sha256": "7460b2d9226a95affe7cbb969519912bfd82c8139e6254bed24c498ae73a24c6",
+          "claude_code_version": "2.1.328",
+          "configured_model": "claude-opus-4-6",
+          "extra_native_tool_names": [
+            "CronCreate",
+            "CronDelete",
+            "CronList",
+            "DesignSync",
+            "EnterWorktree",
+            "ExitWorktree",
+            "ListAgents",
+            "Monitor",
+            "PublishPlugin",
+            "PushNotification",
+            "RemoteTrigger",
+            "ReportFindings",
+            "ScheduleWakeup",
+            "SendMessage",
+            "ShareOnboardingGuide",
+            "Skill",
+            "Task",
+            "TaskCreate",
+            "TaskGet",
+            "TaskList",
+            "TaskUpdate",
+            "Workflow"
+          ]
+        }
+      ],
+      "native_read_scope_violations": [],
+      "private_messages_sha256": "53ae4ffe71af95873639910a66124700c73d5a56d41edf7f18ec65fe4e0dc3f8",
+      "tool_counts": {
+        "Glob": 5,
+        "Grep": 1,
+        "Read": 6,
+        "ToolSearch": 1,
+        "mcp__evaluation__submit_evaluation": 1
+      },
+      "unapproved_tool_calls": []
+    },
+    {
+      "bash_commands": [
+        {
+          "command_sha256": "e5a93e8e3ddf5c1dda50dbf08ef41f3615ffaf7710a3091a190e3fc40c7272e7",
+          "network_or_write_token_detected": false
+        },
+        {
+          "command_sha256": "6b4c092307986f3dba83dcd50083ece53c8951389aa7814c4c6fb9d1b5561933",
+          "network_or_write_token_detected": false
+        },
+        {
+          "command_sha256": "3803477b30bb7efcd5a94c5b21dbf89d6f6730aa0fd60e83c95df564c82a6ffd",
+          "network_or_write_token_detected": false
+        },
+        {
+          "command_sha256": "d9822d8d146bc599e5b02c663acef9bed6a245b232975ba3aae3f19fca8e4d3a",
+          "network_or_write_token_detected": false
+        },
+        {
+          "command_sha256": "3fb5171df0ca72553e82aaeb16fad0b69bc3421b87350956b88e7e977e7c18ff",
+          "network_or_write_token_detected": false
+        },
+        {
+          "command_sha256": "adec8b64f4b93e816d4e0c8e251720aeba95f8607ff3cd30e3e2d84bb21e3f11",
+          "network_or_write_token_detected": false
+        }
+      ],
+      "case": "s04",
+      "initialization": [
+        {
+          "account_connector_count": 35,
+          "account_connector_names_sha256": "4425527ffcbb609be9e08199050fb28e021679c55b850bc7bcd38d38b8b6562d",
+          "advertised_tool_names_sha256": "7460b2d9226a95affe7cbb969519912bfd82c8139e6254bed24c498ae73a24c6",
+          "claude_code_version": "2.1.328",
+          "configured_model": "claude-opus-4-6",
+          "extra_native_tool_names": [
+            "CronCreate",
+            "CronDelete",
+            "CronList",
+            "DesignSync",
+            "EnterWorktree",
+            "ExitWorktree",
+            "ListAgents",
+            "Monitor",
+            "PublishPlugin",
+            "PushNotification",
+            "RemoteTrigger",
+            "ReportFindings",
+            "ScheduleWakeup",
+            "SendMessage",
+            "ShareOnboardingGuide",
+            "Skill",
+            "Task",
+            "TaskCreate",
+            "TaskGet",
+            "TaskList",
+            "TaskUpdate",
+            "Workflow"
+          ]
+        }
+      ],
+      "native_read_scope_violations": [],
+      "private_messages_sha256": "b8371578a8260e35b59775030ab432c40cb97d42267ba511c46f410dc441af8f",
+      "tool_counts": {
+        "Bash": 6,
+        "Glob": 2,
+        "Read": 8,
+        "ToolSearch": 1
+      },
+      "unapproved_tool_calls": []
+    }
+  ],
+  "limitation": "Read paths and obvious command tokens are audited; this does not formally prove arbitrary Bash had no other side effects or enforce pre-execution denial",
+  "not_hermetic": true,
+  "schema_version": 1,
+  "scope": "actual tool-use and runtime-advertisement audit"
+}

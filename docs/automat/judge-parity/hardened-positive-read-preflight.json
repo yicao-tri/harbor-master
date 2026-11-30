@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "model_queries": 0,
+  "legitimate_read_and_numpy_control": true,
+  "result": {
+    "x_shape": [
+      34458,
+      35
+    ],
+    "claim_sha256": "822beb3295f56b6cf863e63749138a2f579c671d9b74fe395ce60af3ed7216e7"
+  },
+  "image": "sha256:d12cb66501357483a9e9b745aebedf703fc7651452465ae3c5b56ff5767d7bd3",
+  "policy_sha256": "414d7ce1a8ef4d40315175cb936e86a13c2d67ae9c0df4f79adbeef4dd4f5096",
+  "all_native_tools_preexec_callback_registered": true
+}

@@ -1,0 +1,11 @@
+{
+  "claim_id": "AUTOMAT-0069",
+  "dataset_revision": "58d2fe48b90bde4ba05678881e68681302af959f",
+  "assets_sha256": {
+    "checkpoint/model-211.pt": "443a37dd1a2c1db73808b1c628cfc07bbe7911399e6e087b531b3f781f65442b",
+    "custom_code/Eval.ipynb": "e507f97e8f0f46875c7d320ab372e1d0764233bb55331cbe7b8d9289a57c9836",
+    "input_data/xlo_test.npy": "679340e4017603cf5096de31821c5fdd82656156bdd8ba8bb483e637757fcbde",
+    "input_data/ylo_test.npy": "c49efa44febcb8148f4a20bf6a840d94b5a40ed0625baacd022abdcf8d4d47b3"
+  },
+  "curation_eligible": false
+}

@@ -44,7 +44,9 @@ def duplicate_key(e: dict) -> tuple | None:
     t = e["type"]
     kind = t + ":assumed" if e.get("assumed") else t        # an assumed record never fills a real slot
     if t == "trial":
-        return (kind, *trial_slot(e))
+        # Infrastructure attempts remain signed evidence and incur cost, but do
+        # not consume the scientific trial slot. A later valid opportunity may fill it.
+        return None if e.get("error") else (kind, *trial_slot(e))
     if t == "decision":         # an escalation is a step on the way, not an outcome: a stage run again may record it again.
         if e.get("outcome") == "escalate" or (e.get("gate") == "checks" and e.get("tier") == "code"):
             return None             # so are a benchmark's checks, which code answers again whenever it is added or run

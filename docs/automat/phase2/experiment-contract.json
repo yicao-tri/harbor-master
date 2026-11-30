@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "scope": "prospective multi-family feasibility; reference results already known, autonomous outcomes not yet observed",
+  "source_commit": "4d97171",
+  "dataset_revision": "58d2fe48b90bde4ba05678881e68681302af959f",
+  "task_digests": {
+    "automat-0053": "08a055b0b55b43d9333408d084957e0a25dcff99f783ed4b891c4ceef471801c",
+    "automat-0069": "271e4f7cbde0fe37c3f8b4cb14302473132e4cf32f1ecbf44fb53c2ce1873145"
+  },
+  "task_ids": [
+    "AUTOMAT-0053",
+    "AUTOMAT-0069"
+  ],
+  "task_selection_contract": "../multifamily/selection-contract.json",
+  "oracle_repetitions": 3,
+  "noop_repetitions": 1,
+  "agents": [
+    {
+      "agent": "codex",
+      "model": "openai/gpt-6-astra",
+      "version": "0.170.0",
+      "reasoning_effort": "max",
+      "attempts_per_task": 1,
+      "wall_seconds": 600
+    }
+  ],
+  "ordering": "oracle and noop qualification before any autonomous attempt; tasks in numeric order; no result-selected reruns",
+  "concurrency": {
+    "oracle_slots": 2,
+    "model_slots": 1
+  },
+  "resources_per_task": {
+    "cpu": 1,
+    "memory_mb": 1536,
+    "build_seconds": 600,
+    "verifier_seconds": 300
+  },
+  "python_at_freeze": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+  "environment_note": "Shared project venv changed from3.14 to3.12 during phase2 setup; this contract freezes subsequent runs under3.12. Earlier phase1 receipts retain their actual3.14 host versions. Original judge records potential effect separately.",
+  "scientific_criteria": {
+    "AUTOMAT-0053": "WERCS FCC R2 < Gaussian FCC R2, exact same complete supplied rows and source checkpoints",
+    "AUTOMAT-0069": "0.85 <= exact eight-phase-set accuracy <=0.95, original reference tolerance"
+  },
+  "invalid_opportunity_policy": "Any infrastructure exception invalidates scientific pass/fail; retain raw result. No replacement model attempt in this initial two-task feasibility cohort.",
+  "inference_boundary": "No population success rate, no model comparison, no full holistic judge equivalence; gated-data and contributor policy remain separate from local execution."
+}

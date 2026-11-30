@@ -4,13 +4,16 @@ Yi's integration branch: `yicao`, based on Harbor-Master `597b56f904cab8531073ae
 
 This work targets a reproducible adaptation and an evidence-backed research contribution. A container integration diagnostic, scientific claim reproduction, curation admission, and publication readiness have separate acceptance gates.
 
+**Current milestone:** [phase2 results](phase2/RESULTS.md), [current state](CURRENT_STATE.md), and [the concrete target-index handoff](phase2/OWNER_HANDOFF.md). The target is private `Open-SSI/index`, using JHU project account **yicao-elina**. Completed execution/qualification does not supply signed membership, release/rights decisions or index acceptance. The [first integration report](RESULTS.md) is retained as phase1 history.
+
 ## Read in this order
 
 1. [Source audit](source-audit.md): canonical source, task inventory, assets and feasibility.
 2. [Harbor contract](harbor-contract.md): concrete task and adapter interface, budgets and failure semantics.
 3. [Research protocol](research-protocol.md): questions, comparison arms, leakage controls and experiment gates.
 4. [Source roster](evidence/source-roster.json): pinned remote file inventory. There are 82 claim folders, of which 74 contain provenance; placeholder-only folders must not inflate the task denominator.
-5. [Results](RESULTS.md) and [current state](CURRENT_STATE.md): executed checks, autonomous trial, reproducible evidence and remaining work.
+5. [Phase1 results](RESULTS.md): the original container/numerical feasibility milestone, preserved historically.
+6. [Phase2 results](phase2/RESULTS.md) and [current state](CURRENT_STATE.md): multi-family execution, source judging and scientific controls, native Slurm qualification, public-source preview and remaining owner/release/rights gates.
 
 ## Frozen upstream references
 

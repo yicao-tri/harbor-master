@@ -1,0 +1,6 @@
+{
+  "claim_id": "AUTOMAT-0069",
+  "minimum_absolute_probability_margin_from_half": 6.574392318725586e-05,
+  "exact_half_probabilities": 0,
+  "scope": "originalreference threshold stability, not calibration quality"
+}

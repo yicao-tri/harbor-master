@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "variant_id": "automat-public-source-preview",
+  "task_id": "automat-public-source-0009",
+  "source_commit": "99d0788bbf4fde4e52201e0a633fcd8c758c38ed",
+  "authentication": "none",
+  "asset_license_status": "unspecified",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/ashargh1/LLM/99d0788bbf4fde4e52201e0a633fcd8c758c38ed/10/Eval10.ipynb",
+      "bytes": 1763,
+      "sha256": "ca0fb3013ef98d958e867e0532ba5cb6e223b82e72badac4bcfc4e86bbf4d7e8",
+      "destination": "source/Eval10.ipynb"
+    },
+    {
+      "url": "https://media.githubusercontent.com/media/ashargh1/LLM/99d0788bbf4fde4e52201e0a633fcd8c758c38ed/10/xlo_test.npy",
+      "bytes": 9648368,
+      "sha256": "20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88",
+      "destination": "assets/input_data/xlo_test.npy"
+    },
+    {
+      "url": "https://media.githubusercontent.com/media/ashargh1/LLM/99d0788bbf4fde4e52201e0a633fcd8c758c38ed/10/ylo_test1.npy",
+      "bytes": 275792,
+      "sha256": "ac0ff06053773fadcd087b6bd3d176ff31ced41f3bcadf5a0552207a5c06105f",
+      "destination": "assets/input_data/ylo_test1.npy"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2410.14614v2",
+      "bytes": 2683474,
+      "sha256": "324a7d835f78ebb066ae5a8fad55966e8769797d9a8f147651d9a02432c2a4b7",
+      "destination": "paper/2410.14614v2.pdf"
+    }
+  ]
+}

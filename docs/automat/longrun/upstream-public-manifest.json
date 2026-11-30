@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "scope": "anonymousauthorrepositorymetadata;licenseisnotinferred",
+  "repository": "https://github.com/ashargh1/LLM",
+  "revision": "8c7dbb5ffcf986cc7db088f86fd840c755ad4f56",
+  "path": "2",
+  "files": [
+    {
+      "name": "Eval.ipynb",
+      "size": 2438,
+      "sha": "56f867185e295bd763f54aacefc946363ad8e8eb",
+      "type": "file",
+      "path": "2/Eval.ipynb",
+      "download_url": "https://raw.githubusercontent.com/ashargh1/LLM/8c7dbb5ffcf986cc7db088f86fd840c755ad4f56/2/Eval.ipynb"
+    },
+    {
+      "name": "MLP.ipynb",
+      "size": 11142,
+      "sha": "cfe4f05095bd33799519b0dab725d29a594d46d6",
+      "type": "file",
+      "path": "2/MLP.ipynb",
+      "download_url": "https://raw.githubusercontent.com/ashargh1/LLM/8c7dbb5ffcf986cc7db088f86fd840c755ad4f56/2/MLP.ipynb"
+    },
+    {
+      "name": "xlo.npy",
+      "size": 133,
+      "sha": "7dc0c929639e0a88a50ccc216c97792a7bb85b0b",
+      "type": "file",
+      "path": "2/xlo.npy",
+      "download_url": "https://raw.githubusercontent.com/ashargh1/LLM/8c7dbb5ffcf986cc7db088f86fd840c755ad4f56/2/xlo.npy",
+      "git_lfs_pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:a57c90278397b58bbc374549ca2b98b6dd17afe280669fcb967f59725953a743\nsize 86835128\n"
+    },
+    {
+      "name": "xlo_test.npy",
+      "size": 132,
+      "sha": "89bdd2b8c29e6f772711684d7c60028ba843d24d",
+      "type": "file",
+      "path": "2/xlo_test.npy",
+      "download_url": "https://raw.githubusercontent.com/ashargh1/LLM/8c7dbb5ffcf986cc7db088f86fd840c755ad4f56/2/xlo_test.npy",
+      "git_lfs_pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88\nsize 9648368\n"
+    },
+    {
+      "name": "ylo.npy",
+      "size": 133,
+      "sha": "a7e158cabb294c4bd1ac598511e68ce4c4a0a5b9",
+      "type": "file",
+      "path": "2/ylo.npy",
+      "download_url": "https://raw.githubusercontent.com/ashargh1/LLM/8c7dbb5ffcf986cc7db088f86fd840c755ad4f56/2/ylo.npy",
+      "git_lfs_pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:35c57487ea447a4c5b10a6ec828feee37cc884a6b5842940c2d42b4a0427ae0c\nsize 19848128\n"
+    },
+    {
+      "name": "ylo_test.npy",
+      "size": 132,
+      "sha": "5b182a954927575b0408e8a921306d3de8b7b937",
+      "type": "file",
+      "path": "2/ylo_test.npy",
+      "download_url": "https://raw.githubusercontent.com/ashargh1/LLM/8c7dbb5ffcf986cc7db088f86fd840c755ad4f56/2/ylo_test.npy",
+      "git_lfs_pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:eaea32155377db56be009fa5063388e551cb80392426cf48ade841362fe96b1a\nsize 2205440\n"
+    }
+  ],
+  "authentication": "No Authorization header, token or authenticatedCLI used",
+  "license_api_result": {
+    "status": "not_reported",
+    "error_type": "HTTPError",
+    "message": "HTTP Error 404: Not Found"
+  }
+}

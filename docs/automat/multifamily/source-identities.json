@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "scope": "primary-source identity and exact privately provisioned paper hashes, not authorization to redistribute PDFs",
+  "0069": {
+    "paper_title": "Deep Learning Accelerated Phase Prediction of Refractory Multi-Principal Element Alloys",
+    "primary_url": "https://arxiv.org/abs/2408.06237v1",
+    "pdf_sha256": "42fa4b7d70b32a62503f9811c5e749994f5faa124ac134881a76ca95a28b6f11",
+    "repair": "Source release paper directory only had placeholders; correct open-access author PDF added privately.",
+    "verification": "Rendered first page visually verified title and authors; paper abstract states ~90% phase prediction. Original hidden reference explicitly gives \u00b10.05 acceptance."
+  },
+  "0053": {
+    "upstream_incorrect_identifier": "https://arxiv.org/abs/2510.04892",
+    "correct_primary_identity": "https://arxiv.org/abs/2604.18322v1",
+    "paper_title": "Uncertainty-aware phase fraction prediction and active-learning-guided out-of-domain discovery of refractory multi-principal element alloys",
+    "original_bundled_pdf_sha256": "1cef07f297f26a53b37baa90418f3ddf7c9da9d6890d70b0b8569eee9314fd72",
+    "primary_author_pdf_sha256": "5c33d03859d9dfa2f5ed6b51d8a9866b2e50c914778a9b6ec3c3d5b7438b4928",
+    "repair": "No bundled PDF replaced. Correct MDN paper already supplied, despite wrong bibliographic pointer; correction disclosed in task metadata/instruction.",
+    "verification": "Rendered author-PDF title matches title and authors extracted from bundled PDF. Primary supplement TableI physicalpage37 reports GaussianNoiseR2.98 andWERCSR2.95. Do not assume byte-identical draft/version merely from matching scientific identity."
+  }
+}

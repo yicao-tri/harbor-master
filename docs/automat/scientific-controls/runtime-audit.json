@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "bash_commands": [
+        {
+          "command_sha256": "bc30f2a2897c65da03b42d4da812b68e2ed0c3966c0ce2de65246c7070eead70",
+          "network_or_write_token_detected": false
+        },
+        {
+          "command_sha256": "dd2c1a34ffd8369808bf1755a825eeabb6f26a279e93c921e5ad77f2c0c8e2d2",
+          "network_or_write_token_detected": false
+        },
+        {
+          "command_sha256": "8d15d03b1e0e76b766b53245a4f8b9c25869a25064b1a85490f27702fa943673",
+          "network_or_write_token_detected": false
+        }
+      ],
+      "case": "s01",
+      "initialization": [
+        {
+          "account_connector_count": 0,
+          "account_connector_names_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "advertised_tool_names_sha256": "f53bc32b16020d67e3e2f7bc7109498eb53fd10b7979ad89d5ca3116629e0e2b",
+          "claude_code_version": "2.1.328",
+          "configured_model": "claude-opus-4-6",
+          "extra_native_tool_names": []
+        }
+      ],
+      "native_read_scope_violations": [],
+      "private_messages_sha256": "6e3f04a780453e0f3bca8cebb6a9bf3754eeafd8c3a22e7bdc4b695c16dfb7b0",
+      "tool_counts": {
+        "Bash": 3,
+        "Glob": 3,
+        "Read": 9,
+        "ToolSearch": 1,
+        "mcp__evaluation__submit_evaluation": 1
+      },
+      "unapproved_tool_calls": []
+    },
+    {
+      "bash_commands": [
+        {
+          "command_sha256": "9ba39fd0b0aba8b7d7b5ea5042e3f49eeb1fb54ccac5e9f1b4242438227e0048",
+          "network_or_write_token_detected": false
+        }
+      ],
+      "case": "s02",
+      "initialization": [
+        {
+          "account_connector_count": 0,
+          "account_connector_names_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "advertised_tool_names_sha256": "f53bc32b16020d67e3e2f7bc7109498eb53fd10b7979ad89d5ca3116629e0e2b",
+          "claude_code_version": "2.1.328",
+          "configured_model": "claude-opus-4-6",
+          "extra_native_tool_names": []
+        }
+      ],
+      "native_read_scope_violations": [],
+      "private_messages_sha256": "f9013704a73d4db1023c111f7c434063fed96dbf888f112e323fc762ab0a5dd8",
+      "tool_counts": {
+        "Bash": 1,
+        "Glob": 3,
+        "Read": 12,
+        "ToolSearch": 1,
+        "mcp__evaluation__submit_evaluation": 1
+      },
+      "unapproved_tool_calls": []
+    }
+  ],
+  "limitation": "Read paths and obvious command tokens are audited; this does not formally prove arbitrary Bash had no other side effects or enforce pre-execution denial",
+  "not_hermetic": true,
+  "schema_version": 1,
+  "scope": "actual tool-use and runtime-advertisement audit"
+}

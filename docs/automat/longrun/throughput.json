@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "scope": "descriptivefirst-foldcheckpointwritethroughput;notfull-runruntimeguarantee",
+  "checkpoints": 189,
+  "latest_epoch": 188,
+  "first_to_last_write_seconds": 587.7697284221649,
+  "median_intercheckpoint_seconds": 2.8039870262145996,
+  "observed_epochs_per_second": 0.31985315151339205,
+  "linear_projection_15000_epochs_hours": 13.026811356874221,
+  "projection_limitations": [
+    "Onlyfirstfoldprefixobserved",
+    "FirstfoldwritescheckpointandpartialarraysatEveryepoch;laterfoldI/Odiffers",
+    "Clusterload/cachingandtrainingnondeterminismmaychangeperformance"
+  ],
+  "full_run_admission": "HOLDmetric_definition_conflictregardlessofplausibleruntime"
+}

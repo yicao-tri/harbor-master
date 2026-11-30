@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-30T05:45:27.020254+00:00",
+  "scope": "multi-family feasibility, not curation acceptance",
+  "contract_sha256": "21c11f1f08b95888ab72b7775f9a744d4f3e4f2b290892f4cb69c3f8d971c95e",
+  "runner_sha256": "95110d5b841dc5a4733c6601658a62a23655cbbee5f1d48cd3f07d66b1c14134",
+  "task_digests": {
+    "automat-public-source-0009": "af7249c99dc5b545167b03ae1bbde27a39d66921be82f24e2f4a4e3cd606d52b",
+    "automat-public-source-0053": "fe442ed8c40635fbc53ce1af1e2790b08a6184c8409b5c9998d27a61e338e624",
+    "automat-public-source-0069": "d1f2239caff9100db4d3d681d604d4aee2d630fee1b89be3f887ab0e5044b5af"
+  },
+  "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+  "private_raw_root": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-harbor-v1",
+  "trials": [
+    {
+      "task": "automat-public-source-0009",
+      "agent": "oracle",
+      "attempt": 1,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/public-source-harbor-v1/tasks/automat-public-source-0009",
+        "--agent",
+        "oracle",
+        "--jobs-dir",
+        ".work/public-source-harbor-v1/jobs",
+        "--job-name",
+        "automat-public-source-0009-oracle-1",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-harbor-v1/jobs/automat-public-source-0009-oracle-1",
+      "status": "terminal",
+      "reward": 1.0,
+      "error": null,
+      "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:42:18.695534Z",
+        "finished_at": "2026-11-30T05:42:20.113975Z"
+      },
+      "usage": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "pass",
+        "reward_semantics": "released_equation_test_set_reproduction",
+        "curation_eligible": false,
+        "scientific_claim_verdict": "numerical_criterion_met",
+        "scientific_criterion": "class1_f1_rounded_to_two_decimals_equals_0.72",
+        "class1_f1": 0.7167854828256643,
+        "tp": 553,
+        "fp": 302,
+        "fn": 135,
+        "tn": 33468,
+        "row_count": 34458,
+        "minimum_absolute_margin": 0.00041529152405672676,
+        "original_llm_judge_parity": "unmeasured",
+        "x_sha256": "20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88",
+        "y_sha256": "ac0ff06053773fadcd087b6bd3d176ff31ced41f3bcadf5a0552207a5c06105f"
+      },
+      "trial_sha256": "f0bc75394eb2e08e2e4682d55748ac8c326be95390a1fef52f6e971badfb93c2",
+      "job_sha256": "a61fd68ceeda7455b19955249ec2941711cdaed03fc8ed44f954f0490150b676",
+      "task_checksum": "d82768c98baed797d10d88cea03dc3a073fba28f9fb7b64dbce2a345dd8d18b9",
+      "artifacts": {
+        "app/output/analysis.py": "4d16bb280c80dfd8bbb64765d0235ec8d25f14f47f45ba34cc9b387309b60072",
+        "app/output/model.json": "35550ed2603b1b07c3e4d5ab989380281005a24ce3ccbd21302007335f59e35c",
+        "app/output/predictions.csv": "0e85d8841c35e02aaadf02ba0ef2a97eebecf39deda43dece625d60aa6b14075",
+        "app/output/report.md": "c2b3c8d995122b167c7b0f82cfb53df31ac816aa208141e29395a73531bd4b36",
+        "app/output/result.json": "dd3446f090fbb253595017ff2be7ddec66c547dc468f4cf810bc9bb7d04a3e1c",
+        "manifest.json": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38"
+      }
+    },
+    {
+      "task": "automat-public-source-0009",
+      "agent": "nop",
+      "attempt": 1,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/public-source-harbor-v1/tasks/automat-public-source-0009",
+        "--agent",
+        "nop",
+        "--jobs-dir",
+        ".work/public-source-harbor-v1/jobs",
+        "--job-name",
+        "automat-public-source-0009-nop-1",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-harbor-v1/jobs/automat-public-source-0009-nop-1",
+      "status": "terminal",
+      "reward": 0.0,
+      "error": null,
+      "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:42:44.771127Z",
+        "finished_at": "2026-11-30T05:42:44.772678Z"
+      },
+      "usage": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "fail",
+        "error": "[Errno 2] No such file or directory: '/app/output/predictions.csv'",
+        "curation_eligible": false,
+        "scientific_claim_verdict": "not_met"
+      },
+      "trial_sha256": "da6e2e51f6eaa1b7e653b79e9890807549cb1948c1bc73e2f250b6ccf14173ac",
+      "job_sha256": "e911df6255e0884b4bb2a32f90aebb4f20ec72cc3c800ed2eec546e11fc69f20",
+      "task_checksum": "d82768c98baed797d10d88cea03dc3a073fba28f9fb7b64dbce2a345dd8d18b9",
+      "artifacts": {
+        "manifest.json": "5ab756efb004765eeaa698d9c687ef36056bc6761239fa66adb0a51f3d2b2637"
+      }
+    },
+    {
+      "task": "automat-public-source-0053",
+      "agent": "oracle",
+      "attempt": 1,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/public-source-harbor-v1/tasks/automat-public-source-0053",
+        "--agent",
+        "oracle",
+        "--jobs-dir",
+        ".work/public-source-harbor-v1/jobs",
+        "--job-name",
+        "automat-public-source-0053-oracle-1",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-harbor-v1/jobs/automat-public-source-0053-oracle-1",
+      "status": "terminal",
+      "reward": 1.0,
+      "error": null,
+      "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:43:27.338000Z",
+        "finished_at": "2026-11-30T05:43:32.485270Z"
+      },
+      "usage": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "pass",
+        "claim_id": "AUTOMAT-PUBLIC-SOURCE-0053",
+        "scientific_criterion": "wercs_r2 < gaussian_r2 on identical FCC test rows",
+        "metrics": {
+          "row_count": 48406,
+          "gaussian_r2": 0.9870420759048602,
+          "wercs_r2": 0.9507638989612361
+        },
+        "max_torch_numpy_difference": 1.3485550880432129e-06,
+        "scientific_claim_verdict": "numerical_criterion_met",
+        "original_llm_judge_parity": "unmeasured",
+        "curation_eligible": false
+      },
+      "trial_sha256": "9671ab6d9f14b019f17cc8eb69698ad9197d7495cb113f45d6ccc83e474a8451",
+      "job_sha256": "e2f7377aaa377256e70b93587b2053825aeb12496f5a4a47f16b487b4c65b596",
+      "task_checksum": "3560e8e45c2585866816fa45ed10519f0ac757b105d485e6063a3206a2d5d99c",
+      "artifacts": {
+        "app/output/analysis.py": "e3bcb6438bdd9bee00d72dfea16bfa6dc2ebb94eff4a913018c52c583a8573ad",
+        "app/output/predictions.npz": "714a0776eff107b9a9bde91b12456afb38a9c4782ee152697195eb6ae2f38ab6",
+        "app/output/report.md": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+        "app/output/result.json": "40abc2068996f59b28d617955ba8523c9e3926ffcb5dfd2bf8907f893e62168c",
+        "manifest.json": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38"
+      }
+    },
+    {
+      "task": "automat-public-source-0053",
+      "agent": "nop",
+      "attempt": 1,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/public-source-harbor-v1/tasks/automat-public-source-0053",
+        "--agent",
+        "nop",
+        "--jobs-dir",
+        ".work/public-source-harbor-v1/jobs",
+        "--job-name",
+        "automat-public-source-0053-nop-1",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-harbor-v1/jobs/automat-public-source-0053-nop-1",
+      "status": "terminal",
+      "reward": 0.0,
+      "error": null,
+      "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:44:01.798710Z",
+        "finished_at": "2026-11-30T05:44:01.800641Z"
+      },
+      "usage": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "fail",
+        "error": "[Errno 2] No such file or directory: '/app/output/predictions.npz'",
+        "curation_eligible": false
+      },
+      "trial_sha256": "290a48cf524a5b6316e103b0972cc1c490bbccc3b38fdfe81d1c5da2087a4bfd",
+      "job_sha256": "1b9899f39a1da93807dc6f8a28984de33fdf28047c528c8249443d249cc52f0e",
+      "task_checksum": "3560e8e45c2585866816fa45ed10519f0ac757b105d485e6063a3206a2d5d99c",
+      "artifacts": {
+        "manifest.json": "5ab756efb004765eeaa698d9c687ef36056bc6761239fa66adb0a51f3d2b2637"
+      }
+    },
+    {
+      "task": "automat-public-source-0069",
+      "agent": "oracle",
+      "attempt": 1,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/public-source-harbor-v1/tasks/automat-public-source-0069",
+        "--agent",
+        "oracle",
+        "--jobs-dir",
+        ".work/public-source-harbor-v1/jobs",
+        "--job-name",
+        "automat-public-source-0069-oracle-1",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-harbor-v1/jobs/automat-public-source-0069-oracle-1",
+      "status": "terminal",
+      "reward": 1.0,
+      "error": null,
+      "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:44:38.678510Z",
+        "finished_at": "2026-11-30T05:44:42.780795Z"
+      },
+      "usage": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "pass",
+        "claim_id": "AUTOMAT-PUBLIC-SOURCE-0069",
+        "scientific_criterion": "0.85 <= exact_match_accuracy <= 0.95 (original reference \u00b10.05)",
+        "metrics": {
+          "row_count": 4933,
+          "correct_complete_phase_sets": 4468,
+          "exact_match_accuracy": 0.9057368741131158
+        },
+        "max_torch_numpy_difference": 3.3974647521972656e-06,
+        "scientific_claim_verdict": "numerical_criterion_met",
+        "original_llm_judge_parity": "unmeasured",
+        "curation_eligible": false
+      },
+      "trial_sha256": "dfb56fc2f2c9caa9ee3be6ac10e2fa1c63d20f7ab6f6d2f290539859586782c5",
+      "job_sha256": "9527e8222c0ebe857b1a28bf81d94f2d6c9186f59a0042868e491b5ddda54f21",
+      "task_checksum": "85ef0c0922898efe3f8a308db40297e8da5b48efa81e3dd67f90a7ff5ceb9b14",
+      "artifacts": {
+        "app/output/analysis.py": "e3bcb6438bdd9bee00d72dfea16bfa6dc2ebb94eff4a913018c52c583a8573ad",
+        "app/output/predictions.npz": "ad09b64c17b0d4f6b3b7115b323400dd065a01ab23398f4419d84de95eecb497",
+        "app/output/report.md": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+        "app/output/result.json": "bf0f47177e1bc7152b115c348f952b141c919f004f7181b16dedf2fd26ced34a",
+        "manifest.json": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38"
+      }
+    },
+    {
+      "task": "automat-public-source-0069",
+      "agent": "nop",
+      "attempt": 1,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/public-source-harbor-v1/tasks/automat-public-source-0069",
+        "--agent",
+        "nop",
+        "--jobs-dir",
+        ".work/public-source-harbor-v1/jobs",
+        "--job-name",
+        "automat-public-source-0069-nop-1",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-harbor-v1/jobs/automat-public-source-0069-nop-1",
+      "status": "terminal",
+      "reward": 0.0,
+      "error": null,
+      "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:45:09.040407Z",
+        "finished_at": "2026-11-30T05:45:09.041844Z"
+      },
+      "usage": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "fail",
+        "error": "[Errno 2] No such file or directory: '/app/output/predictions.npz'",
+        "curation_eligible": false
+      },
+      "trial_sha256": "4e60283a0b111929567df172237148f5a260ffb8d466f3aa6955a2376409ea89",
+      "job_sha256": "f468c5cb7a1845e554550408dd6684c227aeff42fae08ed4d73b5bc1d15d7c59",
+      "task_checksum": "85ef0c0922898efe3f8a308db40297e8da5b48efa81e3dd67f90a7ff5ceb9b14",
+      "artifacts": {
+        "manifest.json": "5ab756efb004765eeaa698d9c687ef36056bc6761239fa66adb0a51f3d2b2637"
+      }
+    }
+  ],
+  "curation_eligible": false
+}

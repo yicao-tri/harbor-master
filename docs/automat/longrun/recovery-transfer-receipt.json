@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "scope": "compact source-checkpoint transfer readback; rawweights remain private",
+  "bundle_bytes": 1986560,
+  "bundle_sha256": "95f854153908e8d3dfcdeedd88292ce2095c78f537428ca2c843baed307c2ec6",
+  "all_checkpoint_bytes_match_terminal_recovery": true,
+  "checkpoint_checks": {
+    "model-0.pt": true,
+    "model-188.pt": true
+  },
+  "private_readback_root": "/Users/yicao/Documents/JHU/harbor-master/.work/automat-recovery-readback-v1",
+  "recovery_receipt_sha256": "5c431031983a6a018f14d90fd558c7727c424787ef5b764f8abc58898189a4cb"
+}

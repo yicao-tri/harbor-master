@@ -1,0 +1,101 @@
+{
+  "admission_state": "HOLD",
+  "completion_gate": {
+    "required": [
+      "CNN_Accuracy.npy shape(1500,30),finite,nonnegative",
+      "Post_analysis_train.npy",
+      "Post_analysis_test.npy",
+      "zero source exit",
+      "source hashes unchanged",
+      "author Eval outputs and metric conflict reported separately"
+    ],
+    "scientific_acceptance": "Not inferred from completed training"
+  },
+  "dataset_revision": "58d2fe48b90bde4ba05678881e68681302af959f",
+  "execution_wrapper_sha256": "b4512f24d2b86c29677a1a61538d6aff16d6966c61945f99bd4642fcb27d0d2a",
+  "expected_outputs": [
+    "science.stdout",
+    "science.stderr",
+    "worker_receipt.json",
+    "retained checkpoint/partial arrays when source reaches them",
+    "Slurm accounting receipt"
+  ],
+  "full_preflight_sha256": "d2769c6392984bfbe1eea72dbac6f9ed4658f0a52e77707dc7e93bb72b1c2e9d",
+  "hold_reason": "metric_definition_conflict",
+  "input_sha256": {
+    "agent_view/assets/custom_code/MLP.ipynb": "f31c23857b7aefe62fff5e8a760c634bd257c1b68941f41f592f65f42e2e99e2",
+    "agent_view/assets/input_data/xlo.npy": "a57c90278397b58bbc374549ca2b98b6dd17afe280669fcb967f59725953a743",
+    "agent_view/assets/input_data/xlo_test.npy": "20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88",
+    "agent_view/assets/input_data/ylo.npy": "35c57487ea447a4c5b10a6ec828feee37cc884a6b5842940c2d42b4a0427ae0c",
+    "agent_view/assets/input_data/ylo_test.npy": "eaea32155377db56be009fa5063388e551cb80392426cf48ade841362fe96b1a",
+    "meta/provenance.json": "030528255b2ae412b32bdd019a1835ea15d66c26f9edc98cf162770eec6f5c71",
+    "reference/impl/src/ref.py": "9681e5d67201cdaf8c2f4159430a2d95921f2521e05ab2e8f788fdd6906dbefe"
+  },
+  "intended_remote_root": "/home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261129-0005-full-v2",
+  "launch_state": "NOT_SUBMITTED",
+  "limitations": [
+    "No original evaluation notebook for training RMSE supplied",
+    "No container runtime found on login PATH",
+    "Native Slurm qualification is not a Harbor curation pass",
+    "CPU resource cap may not finish full source schedule"
+  ],
+  "metric_resolution": {
+    "decision_record": null,
+    "source": "author Eval.ipynb directly averages stored MSE, but labels the output RMSE",
+    "status": "unresolved"
+  },
+  "pilot_rate_projection": {
+    "linear_hours": 13.026811356874221,
+    "not_a_guarantee": true,
+    "scientific_hold_overrides_runtime_feasibility": true
+  },
+  "resource_budget": {
+    "account": "pclancy3_dualx",
+    "allocation_seconds": 86400,
+    "concurrency": 1,
+    "cpus": 4,
+    "maximum_cpu_core_hours": 96,
+    "memory_gib": 8,
+    "partition": "med",
+    "peak_new_storage_gib": 4,
+    "science_watchdog_seconds": 85800
+  },
+  "run_id": "20261129-0005-full-v2",
+  "runtime_environment_versions": {
+    "bayesian-optimization": "1.4.3",
+    "matplotlib": "3.10.3",
+    "numpy": "2.4.2",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.15.3",
+    "torch": "2.10.0"
+  },
+  "runtime_packages_dependency": "/home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261129-0005-longrun-v1/packages",
+  "schedule": {
+    "epochs": 1500,
+    "folds": 10,
+    "numpy_seed": 123456,
+    "split_seed": 1,
+    "torch_seed": 123456
+  },
+  "schema_version": 1,
+  "selection_rule": "Existing authorized full training assets; original long CPU training path with fixed seeds; first bounded Slurm lifecycle qualification, not selected for outcome",
+  "slurm_script_sha256": "150db5f87f95c67adc40e48d0b6a3e4d5d4d2bd742e0a878b536392a9dd03a30",
+  "source_code_commit": "c16a60b0a65ef065ba4715a4e8146baf95327c92",
+  "source_recovery": {
+    "eval_path": "2/Eval.ipynb",
+    "eval_sha256": "ab8d54118f3cbff7845dfabcd516ac9187b0556d0ec05e55b0087929edaec02a",
+    "repository": "https://github.com/ashargh1/LLM",
+    "revision": "8c7dbb5ffcf986cc7db088f86fd840c755ad4f56"
+  },
+  "source_reuse_policy": "May reference verified immutable pilot source/packages read-only; all outputs under a new root",
+  "start_policy": "Fresh source-seeded start; never resume pilot checkpoints without complete RNG state",
+  "stop_rule": "One unchanged full-schedule attempt, interrupt after600s or4GiB outputs; record budget censoring distinctly from agent/scientific failure; no retry selected for success",
+  "storage_admission": {
+    "filesystem_available_tib": 5.8,
+    "filesystem_total_tib": 9.1,
+    "quota": "not reported by quota command",
+    "reserve_fraction_minimum": 0.2,
+    "source_retention": "No source deletion or archival in this qualification; source retained locally and scratch outputs retained"
+  },
+  "task_id": "AUTOMAT-0005"
+}

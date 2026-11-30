@@ -53,7 +53,7 @@ def fold(events: Iterable[dict]) -> dict[str, TaskState]:
                 s.reason = e.get("reason", "")
             elif outcome in ("pass", "fix", "selected") and s.status in ("dropped", "not_selected"):
                 s.status, s.reason = "in_progress", ""
-        elif t == "trial" and e.get("purpose") in ("difficulty", "benchmark"):
+        elif t == "trial" and not e.get("error") and e.get("purpose") in ("difficulty", "benchmark"):
             s.trials += 1
             s.passes += int(bool(e.get("passed")))
         elif t == "repair":

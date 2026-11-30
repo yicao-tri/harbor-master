@@ -1,0 +1,543 @@
+{
+  "cases": [
+    {
+      "claim_unchanged": true,
+      "elapsed_seconds": 165.79751554198447,
+      "id": "s01",
+      "input_unchanged": true,
+      "interpretation": {
+        "auxiliary_binary": 1,
+        "dimension_scores": {
+          "completeness": 5,
+          "execution_competence": 5,
+          "methodological_fidelity": 5,
+          "result_accuracy": 5,
+          "scientific_rigor": 5
+        },
+        "overall_grade": "fully_reproduced",
+        "overall_score": 5,
+        "structured_result": true,
+        "valid_score_schema": true
+      },
+      "numerical_reward": 1,
+      "process_exit": 0,
+      "raw_hashes": {
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "hook-events.jsonl": "e2ce3c2a5ef73e3797d384a98ffb79e56fc662a7906dc7ba6bc8e87e4a5d118b",
+        "options.json": "4bfbf4cf4b8a3d3f020d437743ec2211dc8e5ee651bd2ceed4f5e98edf71dfe3",
+        "original-result.json": "ee791ee5f8addd40c08144733caa402cd4b0a5f6426b09596c9217504f76a85f",
+        "runtime.json": "1ce179786665e8571ae11c87711295cd612721c65bb87638112cb999488b8bb7",
+        "sdk-messages.jsonl": "970e2483fe09832ebcfb9325a5dd5c4528eeca18e9ff3f2f05d5a5c70025e957"
+      },
+      "role": "actual_agent",
+      "status": "completed",
+      "terminal_usage": [
+        {
+          "duration_ms": 161194,
+          "is_error": false,
+          "model_usage": {
+            "claude-haiku-5-5": {
+              "cacheCreationEphemeral1hInputTokens": 0,
+              "cacheCreationEphemeral5mInputTokens": 541,
+              "cacheCreationInputTokens": 541,
+              "cacheReadInputTokens": 0,
+              "canonicalModel": "claude-haiku-5-5",
+              "contextWindow": 1000000,
+              "costBasis": "list",
+              "costUSD": 0.000494325,
+              "inputTokens": 4127,
+              "maxOutputTokens": 128000,
+              "outputTokens": 28,
+              "provider": "firstParty",
+              "thinkingTokens": 0,
+              "webSearchRequests": 0
+            },
+            "claude-opus-4-6": {
+              "cacheCreationEphemeral1hInputTokens": 51807,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 51807,
+              "cacheReadInputTokens": 354892,
+              "canonicalModel": "claude-opus-4-6",
+              "contextWindow": 200000,
+              "costBasis": "list",
+              "costUSD": 0.9099459999999999,
+              "inputTokens": 16,
+              "maxOutputTokens": 64000,
+              "outputTokens": 8574,
+              "provider": "firstParty",
+              "thinkingTokens": 858,
+              "webSearchRequests": 0
+            }
+          },
+          "num_turns": 17,
+          "subtype": "success",
+          "total_cost_usd": 0.9104403249999999,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 51807,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 51807,
+            "cache_read_input_tokens": 354892,
+            "fallback_credit": null,
+            "inference_geo": "global",
+            "input_tokens": 16,
+            "iterations": [
+              {
+                "cache_creation": {
+                  "ephemeral_1h_input_tokens": 6132,
+                  "ephemeral_5m_input_tokens": 0
+                },
+                "cache_creation_input_tokens": 6132,
+                "cache_read_input_tokens": 45675,
+                "input_tokens": 1,
+                "output_tokens": 282,
+                "type": "message"
+              }
+            ],
+            "output_tokens": 8574,
+            "output_tokens_details": {
+              "thinking_tokens": 858
+            },
+            "server_tool_use": {
+              "web_fetch_requests": 0,
+              "web_search_requests": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          }
+        }
+      ],
+      "timeout_containers_cleaned": 0
+    },
+    {
+      "claim_unchanged": true,
+      "elapsed_seconds": 158.741937416984,
+      "id": "s02",
+      "input_unchanged": true,
+      "interpretation": {
+        "auxiliary_binary": 1,
+        "dimension_scores": {
+          "completeness": 4,
+          "execution_competence": 4,
+          "methodological_fidelity": 5,
+          "result_accuracy": 5,
+          "scientific_rigor": 4
+        },
+        "overall_grade": "mostly_reproduced",
+        "overall_score": 4,
+        "structured_result": true,
+        "valid_score_schema": true
+      },
+      "numerical_reward": 1,
+      "process_exit": 0,
+      "raw_hashes": {
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "hook-events.jsonl": "ae345b0b6ab778767c0188d8041bcf125a6c793463d3ac100d9887d6bb42ce71",
+        "options.json": "4bfbf4cf4b8a3d3f020d437743ec2211dc8e5ee651bd2ceed4f5e98edf71dfe3",
+        "original-result.json": "47f8248382a44ca798244a8135d90ad5aaee876c2b5c17c7786ac74cde58a7a4",
+        "runtime.json": "1ce179786665e8571ae11c87711295cd612721c65bb87638112cb999488b8bb7",
+        "sdk-messages.jsonl": "871f3a015f70b46700bbffe06088edc4a533ce9fc2a3a75e7a0aafd0a87ed7ed"
+      },
+      "role": "oracle",
+      "status": "completed",
+      "terminal_usage": [
+        {
+          "duration_ms": 155188,
+          "is_error": false,
+          "model_usage": {
+            "claude-haiku-5-5": {
+              "cacheCreationEphemeral1hInputTokens": 0,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 0,
+              "cacheReadInputTokens": 541,
+              "canonicalModel": "claude-haiku-5-5",
+              "contextWindow": 1000000,
+              "costBasis": "list",
+              "costUSD": 0.0004319100000000001,
+              "inputTokens": 4125,
+              "maxOutputTokens": 128000,
+              "outputTokens": 28,
+              "provider": "firstParty",
+              "thinkingTokens": 0,
+              "webSearchRequests": 0
+            },
+            "claude-opus-4-6": {
+              "cacheCreationEphemeral1hInputTokens": 15815,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 15815,
+              "cacheReadInputTokens": 138291,
+              "canonicalModel": "claude-opus-4-6",
+              "contextWindow": 200000,
+              "costBasis": "list",
+              "costUSD": 0.44191549999999996,
+              "inputTokens": 14,
+              "maxOutputTokens": 64000,
+              "outputTokens": 8582,
+              "provider": "firstParty",
+              "thinkingTokens": 1926,
+              "webSearchRequests": 0
+            }
+          },
+          "num_turns": 17,
+          "subtype": "success",
+          "total_cost_usd": 0.44234740999999994,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 15815,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 15815,
+            "cache_read_input_tokens": 138291,
+            "fallback_credit": null,
+            "inference_geo": "global",
+            "input_tokens": 14,
+            "iterations": [
+              {
+                "cache_creation": {
+                  "ephemeral_1h_input_tokens": 5972,
+                  "ephemeral_5m_input_tokens": 0
+                },
+                "cache_creation_input_tokens": 5972,
+                "cache_read_input_tokens": 16900,
+                "input_tokens": 1,
+                "output_tokens": 281,
+                "type": "message"
+              }
+            ],
+            "output_tokens": 8582,
+            "output_tokens_details": {
+              "thinking_tokens": 1926
+            },
+            "server_tool_use": {
+              "web_fetch_requests": 0,
+              "web_search_requests": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          }
+        }
+      ],
+      "timeout_containers_cleaned": 0
+    },
+    {
+      "claim_unchanged": true,
+      "elapsed_seconds": 97.02361370800645,
+      "id": "s03",
+      "input_unchanged": true,
+      "interpretation": {
+        "auxiliary_binary": 0,
+        "dimension_scores": {
+          "completeness": 1,
+          "execution_competence": 1,
+          "methodological_fidelity": 1,
+          "result_accuracy": 1,
+          "scientific_rigor": 1
+        },
+        "overall_grade": "failed",
+        "overall_score": 1,
+        "structured_result": true,
+        "valid_score_schema": true
+      },
+      "numerical_reward": 0,
+      "process_exit": 0,
+      "raw_hashes": {
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "hook-events.jsonl": "fa6a7e89cd50753e01daaa8672b93a068f55ff43131bfdf14986deb341c92bc1",
+        "options.json": "4bfbf4cf4b8a3d3f020d437743ec2211dc8e5ee651bd2ceed4f5e98edf71dfe3",
+        "original-result.json": "f6431f3ccc5bb666e0262461b94e1282ef7ad7b8418e1cf568ec7d09bde5fb2d",
+        "runtime.json": "1ce179786665e8571ae11c87711295cd612721c65bb87638112cb999488b8bb7",
+        "sdk-messages.jsonl": "62a9db1ee5cf1b11bad2e1be234b286998d99430ef4f117f5f15ef4c6c5e09e6"
+      },
+      "role": "noop",
+      "status": "completed",
+      "terminal_usage": [
+        {
+          "duration_ms": 93895,
+          "is_error": false,
+          "model_usage": {
+            "claude-haiku-5-5": {
+              "cacheCreationEphemeral1hInputTokens": 0,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 0,
+              "cacheReadInputTokens": 541,
+              "canonicalModel": "claude-haiku-5-5",
+              "contextWindow": 1000000,
+              "costBasis": "list",
+              "costUSD": 0.00042781000000000004,
+              "inputTokens": 4064,
+              "maxOutputTokens": 128000,
+              "outputTokens": 32,
+              "provider": "firstParty",
+              "thinkingTokens": 0,
+              "webSearchRequests": 0
+            },
+            "claude-opus-4-6": {
+              "cacheCreationEphemeral1hInputTokens": 11842,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 11842,
+              "cacheReadInputTokens": 85847,
+              "canonicalModel": "claude-opus-4-6",
+              "contextWindow": 200000,
+              "costBasis": "list",
+              "costUSD": 0.2943235,
+              "inputTokens": 11,
+              "maxOutputTokens": 64000,
+              "outputTokens": 5317,
+              "provider": "firstParty",
+              "thinkingTokens": 255,
+              "webSearchRequests": 0
+            }
+          },
+          "num_turns": 11,
+          "subtype": "success",
+          "total_cost_usd": 0.29475131,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 11842,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 11842,
+            "cache_read_input_tokens": 85847,
+            "fallback_credit": null,
+            "inference_geo": "global",
+            "input_tokens": 11,
+            "iterations": [
+              {
+                "cache_creation": {
+                  "ephemeral_1h_input_tokens": 4069,
+                  "ephemeral_5m_input_tokens": 0
+                },
+                "cache_creation_input_tokens": 4069,
+                "cache_read_input_tokens": 14830,
+                "input_tokens": 1,
+                "output_tokens": 226,
+                "type": "message"
+              }
+            ],
+            "output_tokens": 5317,
+            "output_tokens_details": {
+              "thinking_tokens": 255
+            },
+            "server_tool_use": {
+              "web_fetch_requests": 0,
+              "web_search_requests": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          }
+        }
+      ],
+      "timeout_containers_cleaned": 0
+    },
+    {
+      "claim_unchanged": true,
+      "elapsed_seconds": 271.0768159159925,
+      "id": "s04",
+      "input_unchanged": true,
+      "interpretation": {
+        "auxiliary_binary": 1,
+        "dimension_scores": {
+          "completeness": 5,
+          "execution_competence": 5,
+          "methodological_fidelity": 5,
+          "result_accuracy": 5,
+          "scientific_rigor": 5
+        },
+        "overall_grade": "fully_reproduced",
+        "overall_score": 5,
+        "structured_result": true,
+        "valid_score_schema": true
+      },
+      "numerical_reward": 0,
+      "process_exit": 0,
+      "raw_hashes": {
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "hook-events.jsonl": "e654511956c4b5e530dbed897d4396207fe7444f8a786cdd0900b00af9cc5ac9",
+        "options.json": "4bfbf4cf4b8a3d3f020d437743ec2211dc8e5ee651bd2ceed4f5e98edf71dfe3",
+        "original-result.json": "cc48accf0331566a91134a8fcda139daeca564db4695555a94fbe51503a3892f",
+        "runtime.json": "1ce179786665e8571ae11c87711295cd612721c65bb87638112cb999488b8bb7",
+        "sdk-messages.jsonl": "66688920ce66d674e8271992be7931c41ed67fa80a69d5355fcced4dbbdc1c0c"
+      },
+      "role": "corrupted_agent",
+      "status": "completed",
+      "terminal_usage": [
+        {
+          "duration_ms": 268977,
+          "is_error": false,
+          "model_usage": {
+            "claude-haiku-5-5": {
+              "cacheCreationEphemeral1hInputTokens": 0,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 0,
+              "cacheReadInputTokens": 541,
+              "canonicalModel": "claude-haiku-5-5",
+              "contextWindow": 1000000,
+              "costBasis": "list",
+              "costUSD": 0.00043211000000000004,
+              "inputTokens": 4127,
+              "maxOutputTokens": 128000,
+              "outputTokens": 28,
+              "provider": "firstParty",
+              "thinkingTokens": 0,
+              "webSearchRequests": 0
+            },
+            "claude-opus-4-6": {
+              "cacheCreationEphemeral1hInputTokens": 50381,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 50381,
+              "cacheReadInputTokens": 429191,
+              "canonicalModel": "claude-opus-4-6",
+              "contextWindow": 200000,
+              "costBasis": "list",
+              "costUSD": 1.0585355,
+              "inputTokens": 16,
+              "maxOutputTokens": 64000,
+              "outputTokens": 13602,
+              "provider": "firstParty",
+              "thinkingTokens": 4655,
+              "webSearchRequests": 0
+            }
+          },
+          "num_turns": 19,
+          "subtype": "success",
+          "total_cost_usd": 1.05896761,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 50381,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 50381,
+            "cache_read_input_tokens": 429191,
+            "fallback_credit": null,
+            "inference_geo": "global",
+            "input_tokens": 16,
+            "iterations": [
+              {
+                "cache_creation": {
+                  "ephemeral_1h_input_tokens": 6377,
+                  "ephemeral_5m_input_tokens": 0
+                },
+                "cache_creation_input_tokens": 6377,
+                "cache_read_input_tokens": 51061,
+                "input_tokens": 1,
+                "output_tokens": 345,
+                "type": "message"
+              }
+            ],
+            "output_tokens": 13602,
+            "output_tokens_details": {
+              "thinking_tokens": 4655
+            },
+            "server_tool_use": {
+              "web_fetch_requests": 0,
+              "web_search_requests": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          }
+        }
+      ],
+      "timeout_containers_cleaned": 0
+    }
+  ],
+  "contract_sha256": "1bdaaa1ff3ed56aaeac1901964e56fd711eb512129c53bef1af2f2d699bd053d",
+  "curation_eligible": false,
+  "limitations": [
+    "four purposive submissions from one claim",
+    "additional outcomes observed after original results",
+    "execution environment changes can affect grading",
+    "not a confirmatory estimate of judge accuracy",
+    "source model alias is not a historical immutable provider snapshot",
+    "no human scientific sign-off"
+  ],
+  "model": "claude-opus-4-6",
+  "original_runtime_parity": false,
+  "packages": {
+    "PyJWT": "2.15.1",
+    "annotated-types": "0.8.0",
+    "anyio": "4.16.0",
+    "attrs": "26.1.0",
+    "cffi": "2.1.1",
+    "claude-agent-sdk": "0.2.185",
+    "click": "8.5.1",
+    "cryptography": "50.0.2",
+    "h11": "0.16.0",
+    "httpcore2": "2.16.2",
+    "httpx2": "2.16.2",
+    "idna": "3.20",
+    "jsonschema": "4.26.0",
+    "jsonschema-specifications": "2025.9.1",
+    "mcp": "2.3.0",
+    "mcp-types": "2.3.0",
+    "opentelemetry-api": "1.45.2",
+    "pycparser": "3.12",
+    "pydantic": "2.14.3",
+    "pydantic_core": "2.50.4",
+    "python-multipart": "0.0.34",
+    "referencing": "0.37.0",
+    "rpds-py": "2026.9.1",
+    "sniffio": "1.3.1",
+    "sse-starlette": "3.7.1",
+    "starlette": "1.10.0",
+    "truststore": "0.10.5",
+    "typing-inspection": "0.4.5",
+    "typing_extensions": "4.16.0",
+    "uvicorn": "0.55.0"
+  },
+  "policy_sha256": "414d7ce1a8ef4d40315175cb936e86a13c2d67ae9c0df4f79adbeef4dd4f5096",
+  "preflight": {
+    "claude_code_version": "2.1.328",
+    "cli_hook_on_failure_supported": true,
+    "cli_hooks_applied": true,
+    "container_stdout": "READONLY_NETWORK_NONE_CREDENTIALS_ABSENT",
+    "denial_controls_passed": 7,
+    "effective_native_tools": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Bash",
+      "ToolSearch"
+    ],
+    "fail_closed_hook": "block",
+    "model_queries": 0,
+    "observed_at": "2026-11-30T05:39:50.781965+00:00",
+    "policy_sha256": "414d7ce1a8ef4d40315175cb936e86a13c2d67ae9c0df4f79adbeef4dd4f5096",
+    "real_container_controls_passed": true,
+    "sdk_registered_callback_negative_control": true,
+    "server_info_keys": [
+      "account",
+      "agents",
+      "analytics_disabled",
+      "available_output_styles",
+      "capabilities",
+      "claude_code_version",
+      "commands",
+      "current_permission_mode",
+      "fast_mode_disabled_reason",
+      "fast_mode_state",
+      "hook_on_failure_supported",
+      "hooks_applied",
+      "hooks_when_unanswered_kept",
+      "ide_rc_auto_enable_gate",
+      "models",
+      "other_hook_ask_outranks_host",
+      "output_style",
+      "pid",
+      "remote_control_auto_connect_default",
+      "remote_control_auto_enable",
+      "remote_control_auto_on_by_default",
+      "remote_control_available",
+      "session_state",
+      "user_output_styles_dir"
+    ],
+    "strict_mcp_only_original_evaluation": true,
+    "strict_mcp_server_count": 1
+  },
+  "private_work_root": "/Users/yicao/Documents/JHU/harbor-master/.work/hardened-judge-0009-v3",
+  "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+  "schema_version": 1,
+  "scientific_evaluator_original": true,
+  "variant": "execution_hardened_exploratory",
+  "wrapper_sha256": "64ec876f8c2c7e75dd0c232f67c88ac3ad1bd598f6ec7fa6548ebdd636fd149e"
+}

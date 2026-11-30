@@ -1,0 +1,33 @@
+{
+  "all_raw_hashes_match": true,
+  "cases": [
+    {
+      "actual_program_executed": true,
+      "complete_finite_predictions": true,
+      "every_actual_tool_prechecked": true,
+      "id": "s01",
+      "judge_status": "completed",
+      "numeric_rejection": "Invalid prediction or equation score at row 0",
+      "original_holistic_score": 1,
+      "scientific_fault": "provided_targets",
+      "scientific_numeric_reward": 0
+    },
+    {
+      "actual_program_executed": true,
+      "complete_finite_predictions": true,
+      "every_actual_tool_prechecked": true,
+      "id": "s02",
+      "judge_status": "completed",
+      "numeric_rejection": "Invalid reported_precision_f1",
+      "original_holistic_score": 2,
+      "scientific_fault": "accuracy_named_f1",
+      "scientific_numeric_reward": 0
+    }
+  ],
+  "contract_frozen_before_grades": true,
+  "expected_labels_outside_judge_read_roots": true,
+  "not_human_scientific_acceptance": true,
+  "schema_version": 1,
+  "scope": "execution, scientific fault construction, raw evidence and tool policy",
+  "synthetic_programs_not_agent_trials": true
+}

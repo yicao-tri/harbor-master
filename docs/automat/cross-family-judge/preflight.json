@@ -1,0 +1,86 @@
+{
+  "claude_code_version": "2.1.328",
+  "cli_hook_on_failure_supported": true,
+  "cli_hooks_applied": true,
+  "container_stdout": "READONLY_NETWORK_NONE_CREDENTIALS_ABSENT",
+  "denial_controls_passed": 7,
+  "effective_native_tools": [
+    "Read",
+    "Glob",
+    "Grep",
+    "Bash",
+    "ToolSearch"
+  ],
+  "fail_closed_hook": "block",
+  "family_controls": [
+    {
+      "correct_claim_readable": true,
+      "id": "s01",
+      "other_family_native_read_denied": true,
+      "scientific_dependencies": {
+        "checkpoints_loaded": 2,
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "sklearn": "1.6.1",
+        "torch": "2.6.0+cpu",
+        "x_shape": [
+          48406,
+          41
+        ]
+      }
+    },
+    {
+      "correct_claim_readable": true,
+      "id": "s02",
+      "other_family_native_read_denied": true,
+      "scientific_dependencies": {
+        "checkpoints_loaded": 1,
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "sklearn": "1.6.1",
+        "torch": "2.6.0+cpu",
+        "x_shape": [
+          4933,
+          34
+        ]
+      }
+    }
+  ],
+  "frozen_contract_sha256": "b33a2b9d18506a70e8817a5fb409f7f3ced4aaaa5b8fe7f237727a476baceccb",
+  "model_queries": 0,
+  "observed_at": "2026-11-30T05:55:15.055833+00:00",
+  "policy_sha256": "414d7ce1a8ef4d40315175cb936e86a13c2d67ae9c0df4f79adbeef4dd4f5096",
+  "real_container_controls_passed": true,
+  "schema_version": 1,
+  "sdk_registered_callback_negative_control": true,
+  "server_info_keys": [
+    "account",
+    "agents",
+    "analytics_disabled",
+    "available_output_styles",
+    "capabilities",
+    "claude_code_version",
+    "commands",
+    "current_permission_mode",
+    "fast_mode_disabled_reason",
+    "fast_mode_state",
+    "hook_on_failure_supported",
+    "hooks_applied",
+    "hooks_when_unanswered_kept",
+    "ide_rc_auto_enable_gate",
+    "models",
+    "other_hook_ask_outranks_host",
+    "output_style",
+    "pid",
+    "remote_control_auto_connect_default",
+    "remote_control_auto_enable",
+    "remote_control_auto_on_by_default",
+    "remote_control_available",
+    "session_state",
+    "user_output_styles_dir"
+  ],
+  "strict_mcp_only_original_evaluation": true,
+  "strict_mcp_server_count": 1
+}

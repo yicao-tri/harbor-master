@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "scope": "actual local benchmark-level cheap code checks on proposed public-source descriptor; not index admission or scientific acceptance",
+  "checks": [
+    {
+      "key": "recency",
+      "label": "released after 2025-06-01",
+      "status": "unknown",
+      "detail": "no release date was found"
+    },
+    {
+      "key": "kind",
+      "label": "its tasks are for agents",
+      "status": "pass",
+      "detail": "its tasks are executed in an environment: code is written and run, files are produced"
+    },
+    {
+      "key": "grading",
+      "label": "a program grades it",
+      "status": "pass",
+      "detail": "a script or test suite decides"
+    },
+    {
+      "key": "solutions",
+      "label": "it has reference solutions",
+      "status": "pass",
+      "detail": "its tasks ship reference solutions"
+    },
+    {
+      "key": "access",
+      "label": "its tasks are public",
+      "status": "pass",
+      "detail": "anyone can download its tasks: its release was downloaded here"
+    },
+    {
+      "key": "solved",
+      "label": "it is not already solved",
+      "status": "unknown",
+      "detail": "no score is reported for it"
+    },
+    {
+      "key": "license",
+      "label": "its license allows evaluation",
+      "status": "warn",
+      "detail": "unspecified-author-assets: not a license this check knows, so read it"
+    }
+  ],
+  "failed": [],
+  "image_registry_check": "not run",
+  "variant_published": false,
+  "curation_eligible": false
+}

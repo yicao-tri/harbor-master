@@ -1,0 +1,1478 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-30T06:11:09.672625+00:00",
+  "scope": "phase2 receipt and private artifact integrity; not scientific sign-off, judge parity or formal curation",
+  "private_raw_verified": true,
+  "counts": {
+    "canonical_trials": 10,
+    "public_build_trials": 6,
+    "model_attempts": 2,
+    "submitted_code_replays": 2,
+    "public_binary_assets": 9
+  },
+  "input_receipt_sha256": {
+    "canonical": "bd7b8b53718683c5ac82dabb22d9d846aa2639388e14fec73f8b6456e0021e40",
+    "public": "2596b0dca06ce4ae95f2526d2911856b09f4d9e66df9899dd0454addb038273e",
+    "replay": "55c7582bcbebab6f5065aa9cc28da31638ef12fcc1a327f3f617e51861807c3e",
+    "canonical_contract": "ebe2c67c71d701e684fd9bcfc94d90cc203388c7002ef07160a1f56d48d93bc6",
+    "public_contract": "21c11f1f08b95888ab72b7775f9a744d4f3e4f2b290892f4cb69c3f8d971c95e",
+    "source": "3a47bda1d684d15fe4ea100cec2beb453a7b3a01a8d2c3d692b18e6874203714",
+    "variant": "5b669ecc6742842b3dc7ea469a20cec0191f8a187c89b0612982ef8952629f19",
+    "original_access": "c19a5733fecb7d5b7c3a322bc433d1ecb392cfa6c6f207fff4f5e997c253cd2e"
+  },
+  "summary_rows": [
+    {
+      "cohort": "canonical",
+      "task": "automat-0053",
+      "agent": "oracle",
+      "attempt": 1,
+      "reward": 1.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "pass",
+      "harbor_cost_usd_estimate": null
+    },
+    {
+      "cohort": "canonical",
+      "task": "automat-0053",
+      "agent": "oracle",
+      "attempt": 2,
+      "reward": 1.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "pass",
+      "harbor_cost_usd_estimate": null
+    },
+    {
+      "cohort": "canonical",
+      "task": "automat-0053",
+      "agent": "oracle",
+      "attempt": 3,
+      "reward": 1.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "pass",
+      "harbor_cost_usd_estimate": null
+    },
+    {
+      "cohort": "canonical",
+      "task": "automat-0053",
+      "agent": "nop",
+      "attempt": 1,
+      "reward": 0.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "fail",
+      "harbor_cost_usd_estimate": null
+    },
+    {
+      "cohort": "canonical",
+      "task": "automat-0069",
+      "agent": "oracle",
+      "attempt": 1,
+      "reward": 1.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "pass",
+      "harbor_cost_usd_estimate": null
+    },
+    {
+      "cohort": "canonical",
+      "task": "automat-0069",
+      "agent": "oracle",
+      "attempt": 2,
+      "reward": 1.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "pass",
+      "harbor_cost_usd_estimate": null
+    },
+    {
+      "cohort": "canonical",
+      "task": "automat-0069",
+      "agent": "oracle",
+      "attempt": 3,
+      "reward": 1.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "pass",
+      "harbor_cost_usd_estimate": null
+    },
+    {
+      "cohort": "canonical",
+      "task": "automat-0069",
+      "agent": "nop",
+      "attempt": 1,
+      "reward": 0.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "fail",
+      "harbor_cost_usd_estimate": null
+    },
+    {
+      "cohort": "canonical",
+      "task": "automat-0053",
+      "agent": "codex",
+      "attempt": 1,
+      "reward": 1.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "pass",
+      "harbor_cost_usd_estimate": 1.5703019999999999
+    },
+    {
+      "cohort": "canonical",
+      "task": "automat-0069",
+      "agent": "codex",
+      "attempt": 1,
+      "reward": 1.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "pass",
+      "harbor_cost_usd_estimate": 1.5568620000000002
+    },
+    {
+      "cohort": "public-source-preview",
+      "task": "automat-public-source-0009",
+      "agent": "oracle",
+      "attempt": 1,
+      "reward": 1.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "pass",
+      "harbor_cost_usd_estimate": null
+    },
+    {
+      "cohort": "public-source-preview",
+      "task": "automat-public-source-0009",
+      "agent": "nop",
+      "attempt": 1,
+      "reward": 0.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "fail",
+      "harbor_cost_usd_estimate": null
+    },
+    {
+      "cohort": "public-source-preview",
+      "task": "automat-public-source-0053",
+      "agent": "oracle",
+      "attempt": 1,
+      "reward": 1.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "pass",
+      "harbor_cost_usd_estimate": null
+    },
+    {
+      "cohort": "public-source-preview",
+      "task": "automat-public-source-0053",
+      "agent": "nop",
+      "attempt": 1,
+      "reward": 0.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "fail",
+      "harbor_cost_usd_estimate": null
+    },
+    {
+      "cohort": "public-source-preview",
+      "task": "automat-public-source-0069",
+      "agent": "oracle",
+      "attempt": 1,
+      "reward": 1.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "pass",
+      "harbor_cost_usd_estimate": null
+    },
+    {
+      "cohort": "public-source-preview",
+      "task": "automat-public-source-0069",
+      "agent": "nop",
+      "attempt": 1,
+      "reward": 0.0,
+      "valid_opportunity": true,
+      "infrastructure_error": false,
+      "scientific_outcome": "fail",
+      "harbor_cost_usd_estimate": null
+    }
+  ],
+  "agent_replays": [
+    {
+      "task": "automat-0053",
+      "all_recorded_outputs_identical": true,
+      "verification_status": "pass"
+    },
+    {
+      "task": "automat-0069",
+      "all_recorded_outputs_identical": true,
+      "verification_status": "pass"
+    }
+  ],
+  "public_sources": {
+    "binary_assets": 9,
+    "canonical_binary_byte_matches": 9,
+    "private_files_rehashed": [
+      {
+        "path": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-full-audit/downloads/0009/Eval10.ipynb",
+        "sha256": "ca0fb3013ef98d958e867e0532ba5cb6e223b82e72badac4bcfc4e86bbf4d7e8",
+        "bytes": 1763
+      },
+      {
+        "path": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-full-audit/downloads/0009/xlo_test.npy",
+        "sha256": "20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88",
+        "bytes": 9648368
+      },
+      {
+        "path": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-full-audit/downloads/0009/ylo_test1.npy",
+        "sha256": "ac0ff06053773fadcd087b6bd3d176ff31ced41f3bcadf5a0552207a5c06105f",
+        "bytes": 275792
+      },
+      {
+        "path": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-full-audit/downloads/0009/2410.14614v2.pdf",
+        "sha256": "324a7d835f78ebb066ae5a8fad55966e8769797d9a8f147651d9a02432c2a4b7",
+        "bytes": 2683474
+      },
+      {
+        "path": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-full-audit/downloads/0069/Eval26.ipynb",
+        "sha256": "bf3431057f48bdd01292a4a35b394ffb51ea9667bb2361e639f897343cfe9fe4",
+        "bytes": 7274
+      },
+      {
+        "path": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-full-audit/downloads/0069/checkpoint/model-211.pt",
+        "sha256": "443a37dd1a2c1db73808b1c628cfc07bbe7911399e6e087b531b3f781f65442b",
+        "bytes": 856337
+      },
+      {
+        "path": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-full-audit/downloads/0069/xlo_test.npy",
+        "sha256": "679340e4017603cf5096de31821c5fdd82656156bdd8ba8bb483e637757fcbde",
+        "bytes": 1341904
+      },
+      {
+        "path": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-full-audit/downloads/0069/ylo_test.npy",
+        "sha256": "c49efa44febcb8148f4a20bf6a840d94b5a40ed0625baacd022abdcf8d4d47b3",
+        "bytes": 315840
+      },
+      {
+        "path": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-full-audit/downloads/0069/2408.06237v1.pdf",
+        "sha256": "42fa4b7d70b32a62503f9811c5e749994f5faa124ac134881a76ca95a28b6f11",
+        "bytes": 2562830
+      },
+      {
+        "path": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-full-audit/downloads/0053/Eval11.ipynb",
+        "sha256": "b20c3163a65e182b18fdc195a5f117d5ce8743c895f7bd563df11e6325c296ee",
+        "bytes": 6181
+      },
+      {
+        "path": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-full-audit/downloads/0053/checkpoint/model-87.pt",
+        "sha256": "e17bd45d460c5d49d24da0a2730d680d4ce5bf94c3be883b29c00a4e3de27756",
+        "bytes": 602247
+      },
+      {
+        "path": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-full-audit/downloads/0053/checkpoint/model-298.pt",
+        "sha256": "67fb69784f1754389fc618a88fb7937693d0c4905d31c465fa57358b100f2c41",
+        "bytes": 670049
+      },
+      {
+        "path": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-full-audit/downloads/0053/xlo_test.npy",
+        "sha256": "14ec93e4e5e2efa0816c6644ac90e78cb637e571fa109973e522003ca99cc9fd",
+        "bytes": 15877296
+      },
+      {
+        "path": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-full-audit/downloads/0053/ylo_test.npy",
+        "sha256": "bef48ce7e1a1861fe3521cb640e0bc3626b5ad5672a968d42b3353637acb4e75",
+        "bytes": 3098112
+      },
+      {
+        "path": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-full-audit/downloads/0053/2604.18322v1.pdf",
+        "sha256": "5c33d03859d9dfa2f5ed6b51d8a9866b2e50c914778a9b6ec3c3d5b7438b4928",
+        "bytes": 2851275
+      }
+    ]
+  },
+  "access_scope": {
+    "original_automat": "gated dataset; original target policy result retained",
+    "new_variant": "public-author-source reconstruction preview; separately defined tasks",
+    "same_benchmark_setting": false,
+    "asset_redistribution_rights": "not established"
+  },
+  "derived_raw_hash_inventory": {
+    "canonical": [
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0053-oracle-1",
+        "trial_directory": "automat-0053__sMyATPC",
+        "files": {
+          "automat-0053__sMyATPC/agent/oracle.txt": {
+            "sha256": "cb9053e1e61b1790c7c6ff04e82898df4d30decad6e952f43b2d753dfa3a8f35",
+            "bytes": 534
+          },
+          "automat-0053__sMyATPC/artifacts/app/output/analysis.py": {
+            "sha256": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+            "bytes": 8376
+          },
+          "automat-0053__sMyATPC/artifacts/app/output/predictions.npz": {
+            "sha256": "714a0776eff107b9a9bde91b12456afb38a9c4782ee152697195eb6ae2f38ab6",
+            "bytes": 387760
+          },
+          "automat-0053__sMyATPC/artifacts/app/output/report.md": {
+            "sha256": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+            "bytes": 339
+          },
+          "automat-0053__sMyATPC/artifacts/app/output/result.json": {
+            "sha256": "58812d72dba0091c81d951cd37c4a2320ecff72f1303d513000850e793571331",
+            "bytes": 568
+          },
+          "automat-0053__sMyATPC/artifacts/manifest.json": {
+            "sha256": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38",
+            "bytes": 340
+          },
+          "automat-0053__sMyATPC/config.json": {
+            "sha256": "3ca3a7c45a1453e28e3335c5bbeadf33ab43288dc58ba40ed7bf7b573c0a3066",
+            "bytes": 2137
+          },
+          "automat-0053__sMyATPC/lock.json": {
+            "sha256": "1bacc49bcbfd6813b8ed3736f699cd60b27febd0157415d62d087640d6ba1308",
+            "bytes": 1071
+          },
+          "automat-0053__sMyATPC/result.json": {
+            "sha256": "3333b39a30026a40bea24fd18c8ee9ab5faf336c51659001a3a33d73689d2ee2",
+            "bytes": 4138
+          },
+          "automat-0053__sMyATPC/trial.log": {
+            "sha256": "07251df3c205ead20c581f9f281feafcda0d13a61ebb168743fe91882687ec6e",
+            "bytes": 131
+          },
+          "automat-0053__sMyATPC/verifier/reward.txt": {
+            "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+            "bytes": 2
+          },
+          "automat-0053__sMyATPC/verifier/test-stdout.txt": {
+            "sha256": "a0aacf56c188aaab9a6d663f571586135e0fa852c29ff1d940f019497bdb84b6",
+            "bytes": 404
+          },
+          "automat-0053__sMyATPC/verifier/verification.json": {
+            "sha256": "f86d0a0e87d276267b8f7b9131debed4573027c2999c391b46d49ef8c2d675be",
+            "bytes": 438
+          },
+          "config.json": {
+            "sha256": "761f2314c7b10842092fe37b1326e794b262d301b54612b1d98eb1a7f2c95cba",
+            "bytes": 3713
+          },
+          "job.log": {
+            "sha256": "a4c491518b23373811f58a1c5ca110c30f3bbd91aeab00e6832801518852716d",
+            "bytes": 209
+          },
+          "lock.json": {
+            "sha256": "ad733bea837056bfebcaa1a7ad4aa9aeaee0bcdd7855221a37003bdeca7e5ae0",
+            "bytes": 2921
+          },
+          "result.json": {
+            "sha256": "67d5b8dcf2982f1d45ebfe430e0a5666e81ee52ce8a8bf87155af9af90bfe08d",
+            "bytes": 1128
+          }
+        }
+      },
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0053-oracle-2",
+        "trial_directory": "automat-0053__NFrK5tY",
+        "files": {
+          "automat-0053__NFrK5tY/agent/oracle.txt": {
+            "sha256": "cb9053e1e61b1790c7c6ff04e82898df4d30decad6e952f43b2d753dfa3a8f35",
+            "bytes": 534
+          },
+          "automat-0053__NFrK5tY/artifacts/app/output/analysis.py": {
+            "sha256": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+            "bytes": 8376
+          },
+          "automat-0053__NFrK5tY/artifacts/app/output/predictions.npz": {
+            "sha256": "714a0776eff107b9a9bde91b12456afb38a9c4782ee152697195eb6ae2f38ab6",
+            "bytes": 387760
+          },
+          "automat-0053__NFrK5tY/artifacts/app/output/report.md": {
+            "sha256": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+            "bytes": 339
+          },
+          "automat-0053__NFrK5tY/artifacts/app/output/result.json": {
+            "sha256": "58812d72dba0091c81d951cd37c4a2320ecff72f1303d513000850e793571331",
+            "bytes": 568
+          },
+          "automat-0053__NFrK5tY/artifacts/manifest.json": {
+            "sha256": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38",
+            "bytes": 340
+          },
+          "automat-0053__NFrK5tY/config.json": {
+            "sha256": "c193abb20f6c4552f4c2c5a1ad87d9465aeede379a0f785a4441b24a5727a048",
+            "bytes": 2137
+          },
+          "automat-0053__NFrK5tY/lock.json": {
+            "sha256": "1bacc49bcbfd6813b8ed3736f699cd60b27febd0157415d62d087640d6ba1308",
+            "bytes": 1071
+          },
+          "automat-0053__NFrK5tY/result.json": {
+            "sha256": "8685f8c9c07ea580c5bafac5cc3bf10ef34b427c6778ba1ddcf56ae23315d971",
+            "bytes": 4138
+          },
+          "automat-0053__NFrK5tY/trial.log": {
+            "sha256": "07251df3c205ead20c581f9f281feafcda0d13a61ebb168743fe91882687ec6e",
+            "bytes": 131
+          },
+          "automat-0053__NFrK5tY/verifier/reward.txt": {
+            "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+            "bytes": 2
+          },
+          "automat-0053__NFrK5tY/verifier/test-stdout.txt": {
+            "sha256": "a0aacf56c188aaab9a6d663f571586135e0fa852c29ff1d940f019497bdb84b6",
+            "bytes": 404
+          },
+          "automat-0053__NFrK5tY/verifier/verification.json": {
+            "sha256": "f86d0a0e87d276267b8f7b9131debed4573027c2999c391b46d49ef8c2d675be",
+            "bytes": 438
+          },
+          "config.json": {
+            "sha256": "44cc7868b722a21ff58b507846c79ceb7ef9b356b6fcdc75eb02758b8a964921",
+            "bytes": 3713
+          },
+          "job.log": {
+            "sha256": "a4c491518b23373811f58a1c5ca110c30f3bbd91aeab00e6832801518852716d",
+            "bytes": 209
+          },
+          "lock.json": {
+            "sha256": "1834d51f23a9c9ad1bc4ae325322a419aefc655f82526d09468a4846e2f09971",
+            "bytes": 2921
+          },
+          "result.json": {
+            "sha256": "d04b0ca4c563e495e54f042a945e2be25b1e942501fbda0a42345ab0197e1d71",
+            "bytes": 1128
+          }
+        }
+      },
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0053-oracle-3",
+        "trial_directory": "automat-0053__JhERnqg",
+        "files": {
+          "automat-0053__JhERnqg/agent/oracle.txt": {
+            "sha256": "cb9053e1e61b1790c7c6ff04e82898df4d30decad6e952f43b2d753dfa3a8f35",
+            "bytes": 534
+          },
+          "automat-0053__JhERnqg/artifacts/app/output/analysis.py": {
+            "sha256": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+            "bytes": 8376
+          },
+          "automat-0053__JhERnqg/artifacts/app/output/predictions.npz": {
+            "sha256": "714a0776eff107b9a9bde91b12456afb38a9c4782ee152697195eb6ae2f38ab6",
+            "bytes": 387760
+          },
+          "automat-0053__JhERnqg/artifacts/app/output/report.md": {
+            "sha256": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+            "bytes": 339
+          },
+          "automat-0053__JhERnqg/artifacts/app/output/result.json": {
+            "sha256": "58812d72dba0091c81d951cd37c4a2320ecff72f1303d513000850e793571331",
+            "bytes": 568
+          },
+          "automat-0053__JhERnqg/artifacts/manifest.json": {
+            "sha256": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38",
+            "bytes": 340
+          },
+          "automat-0053__JhERnqg/config.json": {
+            "sha256": "aaeca4790088e4cfcc8e34a95a872aa1335b144b35a1906f26cbd49122062ddd",
+            "bytes": 2137
+          },
+          "automat-0053__JhERnqg/lock.json": {
+            "sha256": "1bacc49bcbfd6813b8ed3736f699cd60b27febd0157415d62d087640d6ba1308",
+            "bytes": 1071
+          },
+          "automat-0053__JhERnqg/result.json": {
+            "sha256": "643f2d9f1a2cad6bd0724b469bb81eff8b6ec96a5b1a0a775b7bc35863de5973",
+            "bytes": 4138
+          },
+          "automat-0053__JhERnqg/trial.log": {
+            "sha256": "07251df3c205ead20c581f9f281feafcda0d13a61ebb168743fe91882687ec6e",
+            "bytes": 131
+          },
+          "automat-0053__JhERnqg/verifier/reward.txt": {
+            "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+            "bytes": 2
+          },
+          "automat-0053__JhERnqg/verifier/test-stdout.txt": {
+            "sha256": "a0aacf56c188aaab9a6d663f571586135e0fa852c29ff1d940f019497bdb84b6",
+            "bytes": 404
+          },
+          "automat-0053__JhERnqg/verifier/verification.json": {
+            "sha256": "f86d0a0e87d276267b8f7b9131debed4573027c2999c391b46d49ef8c2d675be",
+            "bytes": 438
+          },
+          "config.json": {
+            "sha256": "2712d058fcc3c46bc327d11473d13ccce1f5ac45eb8ced4e79c7550f0ea42a91",
+            "bytes": 3713
+          },
+          "job.log": {
+            "sha256": "a4c491518b23373811f58a1c5ca110c30f3bbd91aeab00e6832801518852716d",
+            "bytes": 209
+          },
+          "lock.json": {
+            "sha256": "d71dd3422562c4700557e005f4cf7f0ca3045da27d5b34f61bc36bec70af1b54",
+            "bytes": 2921
+          },
+          "result.json": {
+            "sha256": "4620cda202d4675ad4ba3170c30fe685e5bd7bbc52b170c34bfdbb020d8544b3",
+            "bytes": 1128
+          }
+        }
+      },
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0053-nop-1",
+        "trial_directory": "automat-0053__aBqiFhD",
+        "files": {
+          "automat-0053__aBqiFhD/artifacts/manifest.json": {
+            "sha256": "5ab756efb004765eeaa698d9c687ef36056bc6761239fa66adb0a51f3d2b2637",
+            "bytes": 339
+          },
+          "automat-0053__aBqiFhD/config.json": {
+            "sha256": "4a203d20296ce168bcf5f93e73efa23ec1fe832d4b8cf189f3232e700354073c",
+            "bytes": 2131
+          },
+          "automat-0053__aBqiFhD/lock.json": {
+            "sha256": "49d5c42006fde916e436623a88007c01da9b88255512a2309c825b44b7d870bb",
+            "bytes": 1068
+          },
+          "automat-0053__aBqiFhD/result.json": {
+            "sha256": "bfd945df77a8a000c1db41fb117c6d2b83efff64ee07b3583ea42d6127de4854",
+            "bytes": 4126
+          },
+          "automat-0053__aBqiFhD/trial.log": {
+            "sha256": "180bb44ccceb75d55280051d4fd234c80c1d206784bd636f38e62390347527c2",
+            "bytes": 3097
+          },
+          "automat-0053__aBqiFhD/verifier/reward.txt": {
+            "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+            "bytes": 2
+          },
+          "automat-0053__aBqiFhD/verifier/test-stdout.txt": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          "automat-0053__aBqiFhD/verifier/verification.json": {
+            "sha256": "7c102c8840426d8b503238c9cbfd62bffae4829f0b9ea0eea63051e35fdb1c54",
+            "bytes": 134
+          },
+          "config.json": {
+            "sha256": "c42ea8e5d42cdf55f959b3c8ec4e3c96bf94b8107509ac61743e8cbcddc36c08",
+            "bytes": 3707
+          },
+          "job.log": {
+            "sha256": "d3bcec84c9ed9c2d50305d590a6d8d121930dbe69e88027ecf2c8f72b4f00edd",
+            "bytes": 3172
+          },
+          "lock.json": {
+            "sha256": "6ee1c53a77cbb0eceeeae412dd03a67ce4084a2383e4be5728602c6a0442005b",
+            "bytes": 2918
+          },
+          "result.json": {
+            "sha256": "0518efa0a7dabba9e10da8ccf9a53725d938761ae69a89bb234ae62a3eb849dd",
+            "bytes": 1125
+          }
+        }
+      },
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0069-oracle-1",
+        "trial_directory": "automat-0069__kWpYVvH",
+        "files": {
+          "automat-0069__kWpYVvH/agent/oracle.txt": {
+            "sha256": "7d3b289c18cfe58112cd866374e564ad37752ccc1e0fc536896061924ad06761",
+            "bytes": 453
+          },
+          "automat-0069__kWpYVvH/artifacts/app/output/analysis.py": {
+            "sha256": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+            "bytes": 8376
+          },
+          "automat-0069__kWpYVvH/artifacts/app/output/predictions.npz": {
+            "sha256": "ad09b64c17b0d4f6b3b7115b323400dd065a01ab23398f4419d84de95eecb497",
+            "bytes": 197854
+          },
+          "automat-0069__kWpYVvH/artifacts/app/output/report.md": {
+            "sha256": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+            "bytes": 339
+          },
+          "automat-0069__kWpYVvH/artifacts/app/output/result.json": {
+            "sha256": "8bf2b1f827f817b19236254e84d1acf49dfc1c2ddfbeb4c070c953dca4cdf988",
+            "bytes": 483
+          },
+          "automat-0069__kWpYVvH/artifacts/manifest.json": {
+            "sha256": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38",
+            "bytes": 340
+          },
+          "automat-0069__kWpYVvH/config.json": {
+            "sha256": "292397e42f54516a67237693aed0b1f21c35d71b1e0615312abd36a911ff6270",
+            "bytes": 2137
+          },
+          "automat-0069__kWpYVvH/lock.json": {
+            "sha256": "4de8e6c703d8ca3111a36ef874e524f58153b9a80184831a251b86ba1ef65902",
+            "bytes": 1071
+          },
+          "automat-0069__kWpYVvH/result.json": {
+            "sha256": "73a14e9501e18e789cfa11bbb533b1dd4fc6197d85e9bdb14bac0ebf4697b807",
+            "bytes": 4138
+          },
+          "automat-0069__kWpYVvH/trial.log": {
+            "sha256": "783da46dfdf4e5454bcd88de588ca1781f72f55941df375f3b2f005464229d41",
+            "bytes": 131
+          },
+          "automat-0069__kWpYVvH/verifier/reward.txt": {
+            "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+            "bytes": 2
+          },
+          "automat-0069__kWpYVvH/verifier/test-stdout.txt": {
+            "sha256": "8b903ea2c2866262dd0e1c7cac81922fd9fa012c4b0608d9dd300870ba3d80f9",
+            "bytes": 436
+          },
+          "automat-0069__kWpYVvH/verifier/verification.json": {
+            "sha256": "6402c981e2021cc3f43e4357897f277c0ad07556d45e28711b2aaf41ab177657",
+            "bytes": 470
+          },
+          "config.json": {
+            "sha256": "f575bbf49084a2c5980d56927837483794929d57378f1a3ebacb5f1b088a7540",
+            "bytes": 3713
+          },
+          "job.log": {
+            "sha256": "d546eec2cac02adbe69e132eab88bc7c1c251263380ecc706b243359957b3640",
+            "bytes": 209
+          },
+          "lock.json": {
+            "sha256": "c0cb8682fea2642f232cf48f49c576d474cb2383a23b8347e03b62c83a3f80d1",
+            "bytes": 2921
+          },
+          "result.json": {
+            "sha256": "1ac2623eaf56c1035a03b4a6695d6e59d10150a749a4f2daa1e5c7ca8bd503af",
+            "bytes": 1128
+          }
+        }
+      },
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0069-oracle-2",
+        "trial_directory": "automat-0069__45VJiVs",
+        "files": {
+          "automat-0069__45VJiVs/agent/oracle.txt": {
+            "sha256": "7d3b289c18cfe58112cd866374e564ad37752ccc1e0fc536896061924ad06761",
+            "bytes": 453
+          },
+          "automat-0069__45VJiVs/artifacts/app/output/analysis.py": {
+            "sha256": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+            "bytes": 8376
+          },
+          "automat-0069__45VJiVs/artifacts/app/output/predictions.npz": {
+            "sha256": "ad09b64c17b0d4f6b3b7115b323400dd065a01ab23398f4419d84de95eecb497",
+            "bytes": 197854
+          },
+          "automat-0069__45VJiVs/artifacts/app/output/report.md": {
+            "sha256": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+            "bytes": 339
+          },
+          "automat-0069__45VJiVs/artifacts/app/output/result.json": {
+            "sha256": "8bf2b1f827f817b19236254e84d1acf49dfc1c2ddfbeb4c070c953dca4cdf988",
+            "bytes": 483
+          },
+          "automat-0069__45VJiVs/artifacts/manifest.json": {
+            "sha256": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38",
+            "bytes": 340
+          },
+          "automat-0069__45VJiVs/config.json": {
+            "sha256": "e18d3e70101baeaa6293eb5cf2d059b582425004daf85ca8fd45af4402ae71b9",
+            "bytes": 2137
+          },
+          "automat-0069__45VJiVs/lock.json": {
+            "sha256": "4de8e6c703d8ca3111a36ef874e524f58153b9a80184831a251b86ba1ef65902",
+            "bytes": 1071
+          },
+          "automat-0069__45VJiVs/result.json": {
+            "sha256": "f96b8fb6968d48406e4405014aa1f4514656bb43cebfd4643fee86dfc10fc80e",
+            "bytes": 4138
+          },
+          "automat-0069__45VJiVs/trial.log": {
+            "sha256": "783da46dfdf4e5454bcd88de588ca1781f72f55941df375f3b2f005464229d41",
+            "bytes": 131
+          },
+          "automat-0069__45VJiVs/verifier/reward.txt": {
+            "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+            "bytes": 2
+          },
+          "automat-0069__45VJiVs/verifier/test-stdout.txt": {
+            "sha256": "8b903ea2c2866262dd0e1c7cac81922fd9fa012c4b0608d9dd300870ba3d80f9",
+            "bytes": 436
+          },
+          "automat-0069__45VJiVs/verifier/verification.json": {
+            "sha256": "6402c981e2021cc3f43e4357897f277c0ad07556d45e28711b2aaf41ab177657",
+            "bytes": 470
+          },
+          "config.json": {
+            "sha256": "5b73871ff3dcabd69182ebb10c7c089cf5b4c568986b710b9f86c7616e230b0d",
+            "bytes": 3713
+          },
+          "job.log": {
+            "sha256": "d546eec2cac02adbe69e132eab88bc7c1c251263380ecc706b243359957b3640",
+            "bytes": 209
+          },
+          "lock.json": {
+            "sha256": "7749449db513b1db278df2617beb555264da27007fc8337c91c79916ec2c18e7",
+            "bytes": 2921
+          },
+          "result.json": {
+            "sha256": "cb51e07c6f690bce6cd2c333f2924690a1b8eea16d1476567055cecce82fa41b",
+            "bytes": 1128
+          }
+        }
+      },
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0069-oracle-3",
+        "trial_directory": "automat-0069__UMoNuzj",
+        "files": {
+          "automat-0069__UMoNuzj/agent/oracle.txt": {
+            "sha256": "7d3b289c18cfe58112cd866374e564ad37752ccc1e0fc536896061924ad06761",
+            "bytes": 453
+          },
+          "automat-0069__UMoNuzj/artifacts/app/output/analysis.py": {
+            "sha256": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+            "bytes": 8376
+          },
+          "automat-0069__UMoNuzj/artifacts/app/output/predictions.npz": {
+            "sha256": "ad09b64c17b0d4f6b3b7115b323400dd065a01ab23398f4419d84de95eecb497",
+            "bytes": 197854
+          },
+          "automat-0069__UMoNuzj/artifacts/app/output/report.md": {
+            "sha256": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+            "bytes": 339
+          },
+          "automat-0069__UMoNuzj/artifacts/app/output/result.json": {
+            "sha256": "8bf2b1f827f817b19236254e84d1acf49dfc1c2ddfbeb4c070c953dca4cdf988",
+            "bytes": 483
+          },
+          "automat-0069__UMoNuzj/artifacts/manifest.json": {
+            "sha256": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38",
+            "bytes": 340
+          },
+          "automat-0069__UMoNuzj/config.json": {
+            "sha256": "db413656c736ba6e740c7f897263e3a2103149c2d47bf839507478bab2dabc3c",
+            "bytes": 2137
+          },
+          "automat-0069__UMoNuzj/lock.json": {
+            "sha256": "4de8e6c703d8ca3111a36ef874e524f58153b9a80184831a251b86ba1ef65902",
+            "bytes": 1071
+          },
+          "automat-0069__UMoNuzj/result.json": {
+            "sha256": "79aeab84d9a5d0444f8c77515761a31b3a23303d7436ee5eff3d0b518e2f3321",
+            "bytes": 4138
+          },
+          "automat-0069__UMoNuzj/trial.log": {
+            "sha256": "783da46dfdf4e5454bcd88de588ca1781f72f55941df375f3b2f005464229d41",
+            "bytes": 131
+          },
+          "automat-0069__UMoNuzj/verifier/reward.txt": {
+            "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+            "bytes": 2
+          },
+          "automat-0069__UMoNuzj/verifier/test-stdout.txt": {
+            "sha256": "8b903ea2c2866262dd0e1c7cac81922fd9fa012c4b0608d9dd300870ba3d80f9",
+            "bytes": 436
+          },
+          "automat-0069__UMoNuzj/verifier/verification.json": {
+            "sha256": "6402c981e2021cc3f43e4357897f277c0ad07556d45e28711b2aaf41ab177657",
+            "bytes": 470
+          },
+          "config.json": {
+            "sha256": "901178ef6906d2c1a01f60f54c99bacdf4af545bdd322131b7498ac6f301eb98",
+            "bytes": 3713
+          },
+          "job.log": {
+            "sha256": "d546eec2cac02adbe69e132eab88bc7c1c251263380ecc706b243359957b3640",
+            "bytes": 209
+          },
+          "lock.json": {
+            "sha256": "fca93bc47973aa1ae9c7bc49396be27d28ae1a0570ca72ec0043f1e1c7a0723b",
+            "bytes": 2921
+          },
+          "result.json": {
+            "sha256": "4634db0693bbb0aa6e694b7f844f0d405df07fa4733355fd90f763d93b051282",
+            "bytes": 1128
+          }
+        }
+      },
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0069-nop-1",
+        "trial_directory": "automat-0069__ZY7sa3H",
+        "files": {
+          "automat-0069__ZY7sa3H/artifacts/manifest.json": {
+            "sha256": "5ab756efb004765eeaa698d9c687ef36056bc6761239fa66adb0a51f3d2b2637",
+            "bytes": 339
+          },
+          "automat-0069__ZY7sa3H/config.json": {
+            "sha256": "578805daab146e77777a6e9cf00f303347d3c9d5565bc95897c06183afd1227e",
+            "bytes": 2131
+          },
+          "automat-0069__ZY7sa3H/lock.json": {
+            "sha256": "7264045ec0cf5baa400fc118c55a2e28418f06026c6ab4c8df10f7d676386bcc",
+            "bytes": 1068
+          },
+          "automat-0069__ZY7sa3H/result.json": {
+            "sha256": "9d629e4c1b5855e86bf50b7999756830e587a92eaf5ae31600b2069da896a6fb",
+            "bytes": 4126
+          },
+          "automat-0069__ZY7sa3H/trial.log": {
+            "sha256": "08e170110404876bd9339937097ee3ea92ec684a2a3da4b3e58971818d3a6667",
+            "bytes": 3097
+          },
+          "automat-0069__ZY7sa3H/verifier/reward.txt": {
+            "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+            "bytes": 2
+          },
+          "automat-0069__ZY7sa3H/verifier/test-stdout.txt": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          "automat-0069__ZY7sa3H/verifier/verification.json": {
+            "sha256": "7c102c8840426d8b503238c9cbfd62bffae4829f0b9ea0eea63051e35fdb1c54",
+            "bytes": 134
+          },
+          "config.json": {
+            "sha256": "99068157470d701c82b8abad28f8eeb3885172b35da0b817e14961551ac5e296",
+            "bytes": 3707
+          },
+          "job.log": {
+            "sha256": "88d54ee491ecb8d0b6591e36783f569a092b669a8fa53c8f43cab3f257eabb43",
+            "bytes": 3172
+          },
+          "lock.json": {
+            "sha256": "f41fea9da722feb6487027f3454ae4c7c18dd0d8b642829c430b01c34d04e238",
+            "bytes": 2918
+          },
+          "result.json": {
+            "sha256": "73f304bec44c0f60aeb77e38980f536a16b47f956cb81c306e59cde61da3e535",
+            "bytes": 1125
+          }
+        }
+      },
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0053-codex-1",
+        "trial_directory": "automat-0053__3JmpQsH",
+        "files": {
+          "automat-0053__3JmpQsH/agent/codex.txt": {
+            "sha256": "a73bbebb1093597a8c33de224109fe4c47de9f1ad8c5a964a81d1079dfdb6bd2",
+            "bytes": 122699
+          },
+          "automat-0053__3JmpQsH/agent/sessions/2026/11/30/rollout-2026-11-30T05-30-41-01a22aef-1608-7171-aa5d-d57763e47333.jsonl": {
+            "sha256": "920e2f9132d8e5e48e67de90a2257ca4f6a575adefea39190d55f1d6640558a2",
+            "bytes": 522308
+          },
+          "automat-0053__3JmpQsH/agent/trajectory.json": {
+            "sha256": "a2c87677f6cab48078b66134952cb56ca1415075cf703a4abd52514cf1de5c51",
+            "bytes": 194588
+          },
+          "automat-0053__3JmpQsH/artifacts/app/output/analysis.py": {
+            "sha256": "b68f9c2e84ec0e2991d9aa082bd20af3d7542cfaf7b1705032add5b10ba6d768",
+            "bytes": 17389
+          },
+          "automat-0053__3JmpQsH/artifacts/app/output/predictions.npz": {
+            "sha256": "714a0776eff107b9a9bde91b12456afb38a9c4782ee152697195eb6ae2f38ab6",
+            "bytes": 387760
+          },
+          "automat-0053__3JmpQsH/artifacts/app/output/report.md": {
+            "sha256": "4c97f390803752e4760b989f918da7239dee0f33f13005c76c254f07d4e238a2",
+            "bytes": 6969
+          },
+          "automat-0053__3JmpQsH/artifacts/app/output/result.json": {
+            "sha256": "4f2dca0816773111a36b157627c47b23b31c3865ec217b4c72703cc1027473a6",
+            "bytes": 568
+          },
+          "automat-0053__3JmpQsH/artifacts/manifest.json": {
+            "sha256": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38",
+            "bytes": 340
+          },
+          "automat-0053__3JmpQsH/config.json": {
+            "sha256": "296b45d960ac99379f38faeed45ef2a80f9142af3c4bbcb91354c4aea9dc97e3",
+            "bytes": 2232
+          },
+          "automat-0053__3JmpQsH/lock.json": {
+            "sha256": "156f94c7f99286315ee5276cf0c5b44103c869eb38a5ca98b68c05c65534f3ee",
+            "bytes": 1195
+          },
+          "automat-0053__3JmpQsH/result.json": {
+            "sha256": "eea9ac9c47e23fc4331e6d76923ecb9bb02f6af35016341977c1e593b7d4e2f8",
+            "bytes": 4562
+          },
+          "automat-0053__3JmpQsH/trial.log": {
+            "sha256": "ae128fac49885a9edbe5302c1a8a62f0a0240037403943ba71df357abfb806bc",
+            "bytes": 4764
+          },
+          "automat-0053__3JmpQsH/verifier/reward.txt": {
+            "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+            "bytes": 2
+          },
+          "automat-0053__3JmpQsH/verifier/test-stdout.txt": {
+            "sha256": "a0aacf56c188aaab9a6d663f571586135e0fa852c29ff1d940f019497bdb84b6",
+            "bytes": 404
+          },
+          "automat-0053__3JmpQsH/verifier/verification.json": {
+            "sha256": "f86d0a0e87d276267b8f7b9131debed4573027c2999c391b46d49ef8c2d675be",
+            "bytes": 438
+          },
+          "config.json": {
+            "sha256": "4dd42a087a9a9a6e847b65f8a33c9942a1cabf8744b3bea1a22ccf88526efc93",
+            "bytes": 3820
+          },
+          "job.log": {
+            "sha256": "ae128fac49885a9edbe5302c1a8a62f0a0240037403943ba71df357abfb806bc",
+            "bytes": 4764
+          },
+          "lock.json": {
+            "sha256": "5bffa401683b3a87317933180804fb790b2ccf8491371a10669f0f7d1dcd35c6",
+            "bytes": 3077
+          },
+          "result.json": {
+            "sha256": "d10aef9fd37a754f704aeea77fad77ac8477c49a2a5847701fa367ffc2101b9c",
+            "bytes": 1159
+          }
+        }
+      },
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0069-codex-1",
+        "trial_directory": "automat-0069__vhAnrAr",
+        "files": {
+          "automat-0069__vhAnrAr/agent/codex.txt": {
+            "sha256": "6a88209950f463737c5e78d5a8522be3243a51057c8fcd54c2714e7415fddb4c",
+            "bytes": 129204
+          },
+          "automat-0069__vhAnrAr/agent/sessions/2026/11/30/rollout-2026-11-30T05-38-35-01a22af6-4ded-7152-8d73-dc5794a9509e.jsonl": {
+            "sha256": "20cdcf9e1a5a7635e49a39e7b4b5788510172c74832dc0469af5e6942a11b3db",
+            "bytes": 535726
+          },
+          "automat-0069__vhAnrAr/agent/trajectory.json": {
+            "sha256": "4734b7e9a3fbf397ccc66ee081e19b18b8b99542125f3b4d62d0125dd1dcccc5",
+            "bytes": 204633
+          },
+          "automat-0069__vhAnrAr/artifacts/app/output/analysis.py": {
+            "sha256": "bda200328889d499c0a4afd71025abd202626a9a786d8b7858691c8d4e844acd",
+            "bytes": 16325
+          },
+          "automat-0069__vhAnrAr/artifacts/app/output/predictions.npz": {
+            "sha256": "f9867e2dea220533e4d1c00bb60a1694a0bbad6fe62469672a558617141b9816",
+            "bytes": 135121
+          },
+          "automat-0069__vhAnrAr/artifacts/app/output/report.md": {
+            "sha256": "b443be895325b0fa3d8004c90e03f4f43941103ee0b18daadc0e8404965c4aa4",
+            "bytes": 5883
+          },
+          "automat-0069__vhAnrAr/artifacts/app/output/result.json": {
+            "sha256": "00269c7a977f8e406007e65be85a248b22ada26212383137560dafe616e19afe",
+            "bytes": 483
+          },
+          "automat-0069__vhAnrAr/artifacts/manifest.json": {
+            "sha256": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38",
+            "bytes": 340
+          },
+          "automat-0069__vhAnrAr/config.json": {
+            "sha256": "9b5f2f47e7e8cd3579c1fc4d5ff2b8c07484ccc8ef20a5621445cbb7a255ea76",
+            "bytes": 2232
+          },
+          "automat-0069__vhAnrAr/lock.json": {
+            "sha256": "e49d459dd2cfb583ea1cf9c14a18898d50b34d4b2ee327480a409f3a3afc891b",
+            "bytes": 1195
+          },
+          "automat-0069__vhAnrAr/result.json": {
+            "sha256": "1d226fc4e9cfa0aed3a50dfcd2d37c07ed70af56735b46b462c415a6efa5e60a",
+            "bytes": 4562
+          },
+          "automat-0069__vhAnrAr/trial.log": {
+            "sha256": "d5339e97327de417dda29e605b1737163839beefafc2831d8db38453b433c5fe",
+            "bytes": 4386
+          },
+          "automat-0069__vhAnrAr/verifier/reward.txt": {
+            "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+            "bytes": 2
+          },
+          "automat-0069__vhAnrAr/verifier/test-stdout.txt": {
+            "sha256": "7fc522304803ee1e4a413d69a12bc06ef80e1be017f3d37cd98d6b69af92db4b",
+            "bytes": 436
+          },
+          "automat-0069__vhAnrAr/verifier/verification.json": {
+            "sha256": "a284654f63f033ea2f4595d7d335123f46936ace83c914af52351fa1f02b5ed8",
+            "bytes": 470
+          },
+          "config.json": {
+            "sha256": "7d794571dd6c9586905d76bf7591fb902eba70bb5f7da471b6c68c58afa45411",
+            "bytes": 3820
+          },
+          "job.log": {
+            "sha256": "d5339e97327de417dda29e605b1737163839beefafc2831d8db38453b433c5fe",
+            "bytes": 4386
+          },
+          "lock.json": {
+            "sha256": "b17b80ddb7676ef46dbc42c4af9afe1380c3281a0c88654e9862ccececf6919b",
+            "bytes": 3077
+          },
+          "result.json": {
+            "sha256": "439829953f3cfe3b1a880cd42d035b38fad03575890c2f44ac44e10a2eb97df8",
+            "bytes": 1159
+          }
+        }
+      }
+    ],
+    "public": [
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-harbor-v1/jobs/automat-public-source-0009-oracle-1",
+        "trial_directory": "automat-public-source-0009__wRHJzH4",
+        "files": {
+          "automat-public-source-0009__wRHJzH4/agent/oracle.txt": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          "automat-public-source-0009__wRHJzH4/artifacts/app/output/analysis.py": {
+            "sha256": "4d16bb280c80dfd8bbb64765d0235ec8d25f14f47f45ba34cc9b387309b60072",
+            "bytes": 3480
+          },
+          "automat-public-source-0009__wRHJzH4/artifacts/app/output/model.json": {
+            "sha256": "35550ed2603b1b07c3e4d5ab989380281005a24ce3ccbd21302007335f59e35c",
+            "bytes": 397
+          },
+          "automat-public-source-0009__wRHJzH4/artifacts/app/output/predictions.csv": {
+            "sha256": "0e85d8841c35e02aaadf02ba0ef2a97eebecf39deda43dece625d60aa6b14075",
+            "bytes": 968980
+          },
+          "automat-public-source-0009__wRHJzH4/artifacts/app/output/report.md": {
+            "sha256": "c2b3c8d995122b167c7b0f82cfb53df31ac816aa208141e29395a73531bd4b36",
+            "bytes": 589
+          },
+          "automat-public-source-0009__wRHJzH4/artifacts/app/output/result.json": {
+            "sha256": "dd3446f090fbb253595017ff2be7ddec66c547dc468f4cf810bc9bb7d04a3e1c",
+            "bytes": 446
+          },
+          "automat-public-source-0009__wRHJzH4/artifacts/manifest.json": {
+            "sha256": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38",
+            "bytes": 340
+          },
+          "automat-public-source-0009__wRHJzH4/config.json": {
+            "sha256": "d40e8d28c1a0bb290ea9c311c6abc1e47466d79aa868d2031bac3493b92bebfe",
+            "bytes": 2183
+          },
+          "automat-public-source-0009__wRHJzH4/lock.json": {
+            "sha256": "395b569b0eafb2fad5613580c91c7ee1c6babbf316d794b745373bf1ca2c553e",
+            "bytes": 1101
+          },
+          "automat-public-source-0009__wRHJzH4/result.json": {
+            "sha256": "f0bc75394eb2e08e2e4682d55748ac8c326be95390a1fef52f6e971badfb93c2",
+            "bytes": 4258
+          },
+          "automat-public-source-0009__wRHJzH4/trial.log": {
+            "sha256": "d286662b5918f8703897e4159663447167adcc6bfbb6d944a84f4f1794a9fb1f",
+            "bytes": 131
+          },
+          "automat-public-source-0009__wRHJzH4/verifier/reward.txt": {
+            "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+            "bytes": 2
+          },
+          "automat-public-source-0009__wRHJzH4/verifier/test-stdout.txt": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          "automat-public-source-0009__wRHJzH4/verifier/verification.json": {
+            "sha256": "f8877a2bfa6eb32d862385d4ca251af523012cc543ad63fc03dea78f5f575596",
+            "bytes": 623
+          },
+          "config.json": {
+            "sha256": "179927241b70838eafe170703ff51b39930535cf57cb27c64f1862f31838a919",
+            "bytes": 3745
+          },
+          "job.log": {
+            "sha256": "4de9787006937289d7a052d1c27aa8fb13a41df0e7c1737fb6663e6b800d75fd",
+            "bytes": 209
+          },
+          "lock.json": {
+            "sha256": "172886cecd4cff47b246717dc11434f7be0245d45795ee1dbecaf979a5ee26e1",
+            "bytes": 2951
+          },
+          "result.json": {
+            "sha256": "a61fd68ceeda7455b19955249ec2941711cdaed03fc8ed44f954f0490150b676",
+            "bytes": 1142
+          }
+        }
+      },
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-harbor-v1/jobs/automat-public-source-0009-nop-1",
+        "trial_directory": "automat-public-source-0009__sXRZJx5",
+        "files": {
+          "automat-public-source-0009__sXRZJx5/artifacts/manifest.json": {
+            "sha256": "5ab756efb004765eeaa698d9c687ef36056bc6761239fa66adb0a51f3d2b2637",
+            "bytes": 339
+          },
+          "automat-public-source-0009__sXRZJx5/config.json": {
+            "sha256": "f19b3c78543381384f0cf45f39b9de60fe29d2ad60460680821ac5dfe1496fa9",
+            "bytes": 2177
+          },
+          "automat-public-source-0009__sXRZJx5/lock.json": {
+            "sha256": "bf25400514d4f8465793c9098e54d976539dd24aa94d16d407a4fa02b728d3ba",
+            "bytes": 1098
+          },
+          "automat-public-source-0009__sXRZJx5/result.json": {
+            "sha256": "da6e2e51f6eaa1b7e653b79e9890807549cb1948c1bc73e2f250b6ccf14173ac",
+            "bytes": 4246
+          },
+          "automat-public-source-0009__sXRZJx5/trial.log": {
+            "sha256": "b5e273723c7d65e0002a41cffb91e1ad04ce050156d92d7501a9830f69516500",
+            "bytes": 3251
+          },
+          "automat-public-source-0009__sXRZJx5/verifier/reward.txt": {
+            "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+            "bytes": 2
+          },
+          "automat-public-source-0009__sXRZJx5/verifier/test-stdout.txt": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          "automat-public-source-0009__sXRZJx5/verifier/verification.json": {
+            "sha256": "69cf0f4e50f96cb180fed8af1d695b245667a5f01c10a9f4e9dd6d94e0e0bf92",
+            "bytes": 175
+          },
+          "config.json": {
+            "sha256": "49ab006687ebf6b2ba4954d32b7062d17b32a26ecb623051fd4ef41eeb90b1d0",
+            "bytes": 3739
+          },
+          "job.log": {
+            "sha256": "2b77026fa4cca26e29b4ef7f4db407f315b8b42c0c6275aa27d2d5b678fff7be",
+            "bytes": 3326
+          },
+          "lock.json": {
+            "sha256": "f80859b99f0ab9792a8fa547304f59d11f2fc86a8ec9e5fe6aba4e894fdc89f1",
+            "bytes": 2948
+          },
+          "result.json": {
+            "sha256": "e911df6255e0884b4bb2a32f90aebb4f20ec72cc3c800ed2eec546e11fc69f20",
+            "bytes": 1139
+          }
+        }
+      },
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-harbor-v1/jobs/automat-public-source-0053-oracle-1",
+        "trial_directory": "automat-public-source-0053__sw3fs2k",
+        "files": {
+          "automat-public-source-0053__sw3fs2k/agent/oracle.txt": {
+            "sha256": "11dff09a862a8e27cb7acc74e4cc38a75ce8b62b490c421f0907df207257537e",
+            "bytes": 548
+          },
+          "automat-public-source-0053__sw3fs2k/artifacts/app/output/analysis.py": {
+            "sha256": "e3bcb6438bdd9bee00d72dfea16bfa6dc2ebb94eff4a913018c52c583a8573ad",
+            "bytes": 8418
+          },
+          "automat-public-source-0053__sw3fs2k/artifacts/app/output/predictions.npz": {
+            "sha256": "714a0776eff107b9a9bde91b12456afb38a9c4782ee152697195eb6ae2f38ab6",
+            "bytes": 387760
+          },
+          "automat-public-source-0053__sw3fs2k/artifacts/app/output/report.md": {
+            "sha256": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+            "bytes": 339
+          },
+          "automat-public-source-0053__sw3fs2k/artifacts/app/output/result.json": {
+            "sha256": "40abc2068996f59b28d617955ba8523c9e3926ffcb5dfd2bf8907f893e62168c",
+            "bytes": 582
+          },
+          "automat-public-source-0053__sw3fs2k/artifacts/manifest.json": {
+            "sha256": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38",
+            "bytes": 340
+          },
+          "automat-public-source-0053__sw3fs2k/config.json": {
+            "sha256": "1c81b1572963c5c92bfcb05f4b62265f71c18b21b84496afbd1191151d99daa0",
+            "bytes": 2183
+          },
+          "automat-public-source-0053__sw3fs2k/lock.json": {
+            "sha256": "d196e147748cb74a616b6c2efd395d98f2bf1b9a0918fa6855f01a71610c8bfa",
+            "bytes": 1101
+          },
+          "automat-public-source-0053__sw3fs2k/result.json": {
+            "sha256": "9671ab6d9f14b019f17cc8eb69698ad9197d7495cb113f45d6ccc83e474a8451",
+            "bytes": 4258
+          },
+          "automat-public-source-0053__sw3fs2k/trial.log": {
+            "sha256": "9d4d77fcb817a22f3425533c643685c50e2afc652a9ae25dfdbe5ce8f1cdeb73",
+            "bytes": 131
+          },
+          "automat-public-source-0053__sw3fs2k/verifier/reward.txt": {
+            "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+            "bytes": 2
+          },
+          "automat-public-source-0053__sw3fs2k/verifier/test-stdout.txt": {
+            "sha256": "75fbe3d915a57cdedaafe7c2acd924bf27a4dd9304f5d472865985856395c6c7",
+            "bytes": 418
+          },
+          "automat-public-source-0053__sw3fs2k/verifier/verification.json": {
+            "sha256": "71dfa37d16ff1d7b4d33d409555ab52f9fbee5aeb97fb18115ced92126e0556c",
+            "bytes": 452
+          },
+          "config.json": {
+            "sha256": "ad0ee39620252ca4e0fa74c39e3c6e094d65c8bd0df208494eaed1ca5fed174a",
+            "bytes": 3745
+          },
+          "job.log": {
+            "sha256": "5a5a76c39ebc7460995a2476054e92d582bd790803043f8c7a4985c2799db263",
+            "bytes": 209
+          },
+          "lock.json": {
+            "sha256": "312d3d72aeec6a0cbfa083cb935222b9a6dd77db692d256420882c83a365da32",
+            "bytes": 2951
+          },
+          "result.json": {
+            "sha256": "e2f7377aaa377256e70b93587b2053825aeb12496f5a4a47f16b487b4c65b596",
+            "bytes": 1142
+          }
+        }
+      },
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-harbor-v1/jobs/automat-public-source-0053-nop-1",
+        "trial_directory": "automat-public-source-0053__ZMETTdr",
+        "files": {
+          "automat-public-source-0053__ZMETTdr/artifacts/manifest.json": {
+            "sha256": "5ab756efb004765eeaa698d9c687ef36056bc6761239fa66adb0a51f3d2b2637",
+            "bytes": 339
+          },
+          "automat-public-source-0053__ZMETTdr/config.json": {
+            "sha256": "56d9fd558f28f109999da462cca4452b57e6ee5fa64f139ceb47b27d4fc6e4c3",
+            "bytes": 2177
+          },
+          "automat-public-source-0053__ZMETTdr/lock.json": {
+            "sha256": "5df9c72ee1d2c87b3b719c68ca9bc65e3c66dd35e253ba5f0dbb03808b0d7def",
+            "bytes": 1098
+          },
+          "automat-public-source-0053__ZMETTdr/result.json": {
+            "sha256": "290a48cf524a5b6316e103b0972cc1c490bbccc3b38fdfe81d1c5da2087a4bfd",
+            "bytes": 4246
+          },
+          "automat-public-source-0053__ZMETTdr/trial.log": {
+            "sha256": "f91346c9186c9e3bfa76117f2663226817ac573dd193f03422f8abf38e95fcd8",
+            "bytes": 3251
+          },
+          "automat-public-source-0053__ZMETTdr/verifier/reward.txt": {
+            "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+            "bytes": 2
+          },
+          "automat-public-source-0053__ZMETTdr/verifier/test-stdout.txt": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          "automat-public-source-0053__ZMETTdr/verifier/verification.json": {
+            "sha256": "7c102c8840426d8b503238c9cbfd62bffae4829f0b9ea0eea63051e35fdb1c54",
+            "bytes": 134
+          },
+          "config.json": {
+            "sha256": "9c267e7868eefa688c560b0b743c464d1fe93c5cb0efa69fb6e4a18fd5cd3802",
+            "bytes": 3739
+          },
+          "job.log": {
+            "sha256": "c9d6cfd503a3dabdefdcd3721236116483e56aadfb3257411c842a546b08830b",
+            "bytes": 3326
+          },
+          "lock.json": {
+            "sha256": "6e3679d716e1acd5244806fedfee1918b5886f7cfb21144803e2c3eebc69d633",
+            "bytes": 2948
+          },
+          "result.json": {
+            "sha256": "1b9899f39a1da93807dc6f8a28984de33fdf28047c528c8249443d249cc52f0e",
+            "bytes": 1139
+          }
+        }
+      },
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-harbor-v1/jobs/automat-public-source-0069-oracle-1",
+        "trial_directory": "automat-public-source-0069__QznSfRX",
+        "files": {
+          "automat-public-source-0069__QznSfRX/agent/oracle.txt": {
+            "sha256": "04c4b86a49b1ff04ac79f1fce55246ce449c4107e42b28a40c4c0d412851ac58",
+            "bytes": 467
+          },
+          "automat-public-source-0069__QznSfRX/artifacts/app/output/analysis.py": {
+            "sha256": "e3bcb6438bdd9bee00d72dfea16bfa6dc2ebb94eff4a913018c52c583a8573ad",
+            "bytes": 8418
+          },
+          "automat-public-source-0069__QznSfRX/artifacts/app/output/predictions.npz": {
+            "sha256": "ad09b64c17b0d4f6b3b7115b323400dd065a01ab23398f4419d84de95eecb497",
+            "bytes": 197854
+          },
+          "automat-public-source-0069__QznSfRX/artifacts/app/output/report.md": {
+            "sha256": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+            "bytes": 339
+          },
+          "automat-public-source-0069__QznSfRX/artifacts/app/output/result.json": {
+            "sha256": "bf0f47177e1bc7152b115c348f952b141c919f004f7181b16dedf2fd26ced34a",
+            "bytes": 497
+          },
+          "automat-public-source-0069__QznSfRX/artifacts/manifest.json": {
+            "sha256": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38",
+            "bytes": 340
+          },
+          "automat-public-source-0069__QznSfRX/config.json": {
+            "sha256": "6d60fc6e7f5d84b1e8d8d1914a3461dcd523cddffd6b30578b57601ce6684271",
+            "bytes": 2183
+          },
+          "automat-public-source-0069__QznSfRX/lock.json": {
+            "sha256": "be026ab26adab396e8a026d01ed9abeee18a9a04bf4d00f108418b5cb48dabdd",
+            "bytes": 1101
+          },
+          "automat-public-source-0069__QznSfRX/result.json": {
+            "sha256": "dfb56fc2f2c9caa9ee3be6ac10e2fa1c63d20f7ab6f6d2f290539859586782c5",
+            "bytes": 4258
+          },
+          "automat-public-source-0069__QznSfRX/trial.log": {
+            "sha256": "967b61a9a332f4927520ab4a0ff706f1ddf02d1a04eeca8e7bd1ffc3414f4908",
+            "bytes": 131
+          },
+          "automat-public-source-0069__QznSfRX/verifier/reward.txt": {
+            "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+            "bytes": 2
+          },
+          "automat-public-source-0069__QznSfRX/verifier/test-stdout.txt": {
+            "sha256": "3b928dc3cace19446528c11127a1df7c9a1e0c949f0720bb8ff65088cdffd329",
+            "bytes": 450
+          },
+          "automat-public-source-0069__QznSfRX/verifier/verification.json": {
+            "sha256": "405c8d5faad0ba8e8e61af3e9a064fb35517bf28ed3ffdf7b87716a76846c580",
+            "bytes": 484
+          },
+          "config.json": {
+            "sha256": "febaf840cfa7fa427764d484b38b311855b68c029be01dee96e327651afabdf9",
+            "bytes": 3745
+          },
+          "job.log": {
+            "sha256": "9111ab72ba6a198cd2b7712f7b609d07e68d989ad99b829bd2763ae4ca75e43f",
+            "bytes": 209
+          },
+          "lock.json": {
+            "sha256": "5a3c1167c78d8d69315af06d1bc1ddf5f501bd2b5a89460a50066839261d75bb",
+            "bytes": 2951
+          },
+          "result.json": {
+            "sha256": "9527e8222c0ebe857b1a28bf81d94f2d6c9186f59a0042868e491b5ddda54f21",
+            "bytes": 1142
+          }
+        }
+      },
+      {
+        "job": "/Users/yicao/Documents/JHU/harbor-master/.work/public-source-harbor-v1/jobs/automat-public-source-0069-nop-1",
+        "trial_directory": "automat-public-source-0069__kQ4svDj",
+        "files": {
+          "automat-public-source-0069__kQ4svDj/artifacts/manifest.json": {
+            "sha256": "5ab756efb004765eeaa698d9c687ef36056bc6761239fa66adb0a51f3d2b2637",
+            "bytes": 339
+          },
+          "automat-public-source-0069__kQ4svDj/config.json": {
+            "sha256": "4a1205f2e330d39cb0c16be8c274150e7d02a175114109da7cc09dfe39aca56d",
+            "bytes": 2177
+          },
+          "automat-public-source-0069__kQ4svDj/lock.json": {
+            "sha256": "62bae744b81269a380bb5d9f816d9b65addb42567f70ca6dc1b588cd0c6ea0bf",
+            "bytes": 1098
+          },
+          "automat-public-source-0069__kQ4svDj/result.json": {
+            "sha256": "4e60283a0b111929567df172237148f5a260ffb8d466f3aa6955a2376409ea89",
+            "bytes": 4246
+          },
+          "automat-public-source-0069__kQ4svDj/trial.log": {
+            "sha256": "45ccd300946cd78cd4ed3391dc807f1ba63704b77e0099996ee561c294eaf5ce",
+            "bytes": 3251
+          },
+          "automat-public-source-0069__kQ4svDj/verifier/reward.txt": {
+            "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+            "bytes": 2
+          },
+          "automat-public-source-0069__kQ4svDj/verifier/test-stdout.txt": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "bytes": 0
+          },
+          "automat-public-source-0069__kQ4svDj/verifier/verification.json": {
+            "sha256": "7c102c8840426d8b503238c9cbfd62bffae4829f0b9ea0eea63051e35fdb1c54",
+            "bytes": 134
+          },
+          "config.json": {
+            "sha256": "456434dd3525538e08284ea6d3e1a8d84e599222534ae26423f79f7ca34ba19b",
+            "bytes": 3739
+          },
+          "job.log": {
+            "sha256": "2427359d68069783ae5fd65128d52ac706dcd1eb0a403c805d2640503716d4ba",
+            "bytes": 3326
+          },
+          "lock.json": {
+            "sha256": "8d4847c8c41e3eb3a4e41f742c42c3a188656fd7cc65dc66b74ddd02de26042c",
+            "bytes": 2948
+          },
+          "result.json": {
+            "sha256": "f468c5cb7a1845e554550408dd6684c227aeff42fae08ed4d73b5bc1d15d7c59",
+            "bytes": 1139
+          }
+        }
+      }
+    ],
+    "agent_replay": {
+      "root": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-agent-code-replay",
+      "files": {
+        "Dockerfile": {
+          "sha256": "aa8a566e24646e34f7d3e4dee8a7a68c9ef807cac99778afaffd53e82f201742",
+          "bytes": 263
+        },
+        "automat-0053/analysis.py": {
+          "sha256": "b68f9c2e84ec0e2991d9aa082bd20af3d7542cfaf7b1705032add5b10ba6d768",
+          "bytes": 17389
+        },
+        "automat-0053/predictions.npz": {
+          "sha256": "714a0776eff107b9a9bde91b12456afb38a9c4782ee152697195eb6ae2f38ab6",
+          "bytes": 387760
+        },
+        "automat-0053/replay-verification.json": {
+          "sha256": "f86d0a0e87d276267b8f7b9131debed4573027c2999c391b46d49ef8c2d675be",
+          "bytes": 438
+        },
+        "automat-0053/report.md": {
+          "sha256": "4c97f390803752e4760b989f918da7239dee0f33f13005c76c254f07d4e238a2",
+          "bytes": 6969
+        },
+        "automat-0053/result.json": {
+          "sha256": "4f2dca0816773111a36b157627c47b23b31c3865ec217b4c72703cc1027473a6",
+          "bytes": 568
+        },
+        "automat-0053.log": {
+          "sha256": "968eb4b3fce7c849483dcba1d08bb81cd42ea60c676907419aaccc99c80e22a5",
+          "bytes": 655
+        },
+        "automat-0069/analysis.py": {
+          "sha256": "bda200328889d499c0a4afd71025abd202626a9a786d8b7858691c8d4e844acd",
+          "bytes": 16325
+        },
+        "automat-0069/predictions.npz": {
+          "sha256": "f9867e2dea220533e4d1c00bb60a1694a0bbad6fe62469672a558617141b9816",
+          "bytes": 135121
+        },
+        "automat-0069/replay-verification.json": {
+          "sha256": "a284654f63f033ea2f4595d7d335123f46936ace83c914af52351fa1f02b5ed8",
+          "bytes": 470
+        },
+        "automat-0069/report.md": {
+          "sha256": "b443be895325b0fa3d8004c90e03f4f43941103ee0b18daadc0e8404965c4aa4",
+          "bytes": 5883
+        },
+        "automat-0069/result.json": {
+          "sha256": "00269c7a977f8e406007e65be85a248b22ada26212383137560dafe616e19afe",
+          "bytes": 483
+        },
+        "automat-0069.log": {
+          "sha256": "3bf4e8e5001946c2f35373cbb84f2558570ff44b9c73230521ad215eea8d19ad",
+          "bytes": 696
+        },
+        "build.log": {
+          "sha256": "cc9bd24f727c30fa9d64a10aba47b1aadddbc3de1e87f56d8ef89c22657dafc8",
+          "bytes": 737
+        }
+      }
+    }
+  },
+  "inventory_timing": "post-hoc observation at validation time; additional trace/tree hashes are not launch attestations",
+  "not_validated_here": [
+    "original LLM judge comparisons and scientific-control calls",
+    "Slurm long-compute acceptance and scientific claims",
+    "historical accepted index entries",
+    "human scientific sign-off and official index admission"
+  ]
+}

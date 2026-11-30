@@ -1,0 +1,12 @@
+{
+  "scope": "actual native adapter.check sandbox; real anonymous pinned sparse author checkout, not full archive",
+  "problems": [],
+  "notes": [],
+  "task_digests": {
+    "automat-public-source-0009": "bd6738d73dd6753c17bc2a08fb7f1f2cf1e60f36a64b2119e7d00d480dee7170",
+    "automat-public-source-0053": "ec7d386e2628bcbfe76e4192528854325270aaf39e986203a76f8049e0ce92c3",
+    "automat-public-source-0069": "63edf9d3f814609a4074f4f89f45b94e326f5a9423d4269ed8e502b6f00df2b7"
+  },
+  "source": "/Users/yicao/Documents/JHU/harbor-master/.work/public-author-git",
+  "sandbox_network": "none"
+}

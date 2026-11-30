@@ -1,0 +1,382 @@
+{
+  "cases": [
+    {
+      "auxiliary_agreement": true,
+      "claim_unchanged": true,
+      "elapsed_seconds": 168.85445820799214,
+      "id": "s01",
+      "input_unchanged": true,
+      "interpretation": {
+        "auxiliary_binary": 1,
+        "dimension_scores": {
+          "completeness": 5,
+          "execution_competence": 5,
+          "methodological_fidelity": 5,
+          "result_accuracy": 5,
+          "scientific_rigor": 5
+        },
+        "overall_grade": "fully_reproduced",
+        "overall_score": 5,
+        "structured_result": true,
+        "valid_score_schema": true
+      },
+      "numerical_reward": 1,
+      "process_exit": 0,
+      "raw_hashes": {
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "original-result.json": "0947f016c19702c73058ac1d5bb6a3d9bd6ce73318b99f44fd15665e9c75ade6",
+        "sdk-messages.jsonl": "447b2b7e71d099257bca34366fe11723bafad1b793c1b89b772d7db66b7264bf"
+      },
+      "role": "actual_agent",
+      "status": "completed",
+      "terminal_usage": [
+        {
+          "api_error_status": null,
+          "duration_api_ms": 161690,
+          "duration_ms": 161472,
+          "is_error": false,
+          "model_usage": {
+            "claude-haiku-5-5": {
+              "cacheCreationEphemeral1hInputTokens": 0,
+              "cacheCreationEphemeral5mInputTokens": 541,
+              "cacheCreationInputTokens": 541,
+              "cacheReadInputTokens": 0,
+              "canonicalModel": "claude-haiku-5-5",
+              "contextWindow": 1000000,
+              "costBasis": "list",
+              "costUSD": 0.0004929250000000001,
+              "inputTokens": 4113,
+              "maxOutputTokens": 128000,
+              "outputTokens": 28,
+              "provider": "firstParty",
+              "thinkingTokens": 0,
+              "webSearchRequests": 0
+            },
+            "claude-opus-4-6": {
+              "cacheCreationEphemeral1hInputTokens": 65260,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 65260,
+              "cacheReadInputTokens": 220491,
+              "canonicalModel": "claude-opus-4-6",
+              "contextWindow": 200000,
+              "costBasis": "list",
+              "costUSD": 0.9842455,
+              "inputTokens": 10,
+              "maxOutputTokens": 64000,
+              "outputTokens": 8854,
+              "provider": "firstParty",
+              "thinkingTokens": 1165,
+              "webSearchRequests": 0
+            }
+          },
+          "num_turns": 13,
+          "subtype": "success",
+          "terminal_reason": "completed",
+          "total_cost_usd": 0.984738425,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 65260,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 65260,
+            "cache_read_input_tokens": 220491,
+            "fallback_credit": null,
+            "inference_geo": "global",
+            "input_tokens": 10,
+            "iterations": [
+              {
+                "cache_creation": {
+                  "ephemeral_1h_input_tokens": 6591,
+                  "ephemeral_5m_input_tokens": 0
+                },
+                "cache_creation_input_tokens": 6591,
+                "cache_read_input_tokens": 58669,
+                "input_tokens": 1,
+                "output_tokens": 154,
+                "type": "message"
+              }
+            ],
+            "output_tokens": 8854,
+            "output_tokens_details": {
+              "thinking_tokens": 1165
+            },
+            "server_tool_use": {
+              "web_fetch_requests": 0,
+              "web_search_requests": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          }
+        }
+      ],
+      "timed_out": false
+    },
+    {
+      "auxiliary_agreement": true,
+      "claim_unchanged": true,
+      "elapsed_seconds": 186.82419441698585,
+      "id": "s02",
+      "input_unchanged": true,
+      "interpretation": {
+        "auxiliary_binary": 1,
+        "dimension_scores": {
+          "completeness": 4,
+          "execution_competence": 4,
+          "methodological_fidelity": 5,
+          "result_accuracy": 5,
+          "scientific_rigor": 5
+        },
+        "overall_grade": "fully_reproduced",
+        "overall_score": 5,
+        "structured_result": true,
+        "valid_score_schema": true
+      },
+      "numerical_reward": 1,
+      "process_exit": 0,
+      "raw_hashes": {
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "original-result.json": "4271d416feb079dd34bf15eb4447c5ae2227e6f6c6b56f688013d1c64c23d3fa",
+        "sdk-messages.jsonl": "6d69aa3c7def479d753991e8a63e182aff069782e33f22d161acaf76ed6a56eb"
+      },
+      "role": "oracle",
+      "status": "completed",
+      "terminal_usage": [
+        {
+          "api_error_status": null,
+          "duration_api_ms": 184337,
+          "duration_ms": 184063,
+          "is_error": false,
+          "model_usage": {
+            "claude-haiku-5-5": {
+              "cacheCreationEphemeral1hInputTokens": 0,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 0,
+              "cacheReadInputTokens": 541,
+              "canonicalModel": "claude-haiku-5-5",
+              "contextWindow": 1000000,
+              "costBasis": "list",
+              "costUSD": 0.00043051000000000005,
+              "inputTokens": 4111,
+              "maxOutputTokens": 128000,
+              "outputTokens": 28,
+              "provider": "firstParty",
+              "thinkingTokens": 0,
+              "webSearchRequests": 0
+            },
+            "claude-opus-4-6": {
+              "cacheCreationEphemeral1hInputTokens": 25634,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 25634,
+              "cacheReadInputTokens": 217292,
+              "canonicalModel": "claude-opus-4-6",
+              "contextWindow": 200000,
+              "costBasis": "list",
+              "costUSD": 0.6426210000000001,
+              "inputTokens": 12,
+              "maxOutputTokens": 64000,
+              "outputTokens": 11103,
+              "provider": "firstParty",
+              "thinkingTokens": 2739,
+              "webSearchRequests": 0
+            }
+          },
+          "num_turns": 21,
+          "subtype": "success",
+          "terminal_reason": "completed",
+          "total_cost_usd": 0.64305151,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 25634,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 25634,
+            "cache_read_input_tokens": 217292,
+            "fallback_credit": null,
+            "inference_geo": "global",
+            "input_tokens": 12,
+            "iterations": [
+              {
+                "cache_creation": {
+                  "ephemeral_1h_input_tokens": 7398,
+                  "ephemeral_5m_input_tokens": 0
+                },
+                "cache_creation_input_tokens": 7398,
+                "cache_read_input_tokens": 32768,
+                "input_tokens": 1,
+                "output_tokens": 232,
+                "type": "message"
+              }
+            ],
+            "output_tokens": 11103,
+            "output_tokens_details": {
+              "thinking_tokens": 2739
+            },
+            "server_tool_use": {
+              "web_fetch_requests": 0,
+              "web_search_requests": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          }
+        }
+      ],
+      "timed_out": false
+    },
+    {
+      "auxiliary_agreement": true,
+      "claim_unchanged": true,
+      "elapsed_seconds": 135.51328104099957,
+      "id": "s03",
+      "input_unchanged": true,
+      "interpretation": {
+        "auxiliary_binary": 0,
+        "dimension_scores": {
+          "completeness": 1,
+          "execution_competence": 1,
+          "methodological_fidelity": 1,
+          "result_accuracy": 1,
+          "scientific_rigor": 1
+        },
+        "overall_grade": "failed",
+        "overall_score": 1,
+        "structured_result": true,
+        "valid_score_schema": true
+      },
+      "numerical_reward": 0,
+      "process_exit": 0,
+      "raw_hashes": {
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "original-result.json": "693dd946c849b2ac88bddfe2a02ca027cadbb6342a9ddea9395e9ed5b1791d1d",
+        "sdk-messages.jsonl": "53ae4ffe71af95873639910a66124700c73d5a56d41edf7f18ec65fe4e0dc3f8"
+      },
+      "role": "noop",
+      "status": "completed",
+      "terminal_usage": [
+        {
+          "api_error_status": null,
+          "duration_api_ms": 126995,
+          "duration_ms": 126037,
+          "is_error": false,
+          "model_usage": {
+            "claude-haiku-5-5": {
+              "cacheCreationEphemeral1hInputTokens": 0,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 0,
+              "cacheReadInputTokens": 541,
+              "canonicalModel": "claude-haiku-5-5",
+              "contextWindow": 1000000,
+              "costBasis": "list",
+              "costUSD": 0.00042441,
+              "inputTokens": 4050,
+              "maxOutputTokens": 128000,
+              "outputTokens": 28,
+              "provider": "firstParty",
+              "thinkingTokens": 0,
+              "webSearchRequests": 0
+            },
+            "claude-opus-4-6": {
+              "cacheCreationEphemeral1hInputTokens": 20049,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 20049,
+              "cacheReadInputTokens": 230407,
+              "canonicalModel": "claude-opus-4-6",
+              "contextWindow": 200000,
+              "costBasis": "list",
+              "costUSD": 0.4904585,
+              "inputTokens": 13,
+              "maxOutputTokens": 64000,
+              "outputTokens": 6988,
+              "provider": "firstParty",
+              "thinkingTokens": 886,
+              "webSearchRequests": 0
+            }
+          },
+          "num_turns": 15,
+          "subtype": "success",
+          "terminal_reason": "completed",
+          "total_cost_usd": 0.49088290999999995,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 20049,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 20049,
+            "cache_read_input_tokens": 230407,
+            "fallback_credit": null,
+            "inference_geo": "global",
+            "input_tokens": 13,
+            "iterations": [
+              {
+                "cache_creation": {
+                  "ephemeral_1h_input_tokens": 4855,
+                  "ephemeral_5m_input_tokens": 0
+                },
+                "cache_creation_input_tokens": 4855,
+                "cache_read_input_tokens": 29726,
+                "input_tokens": 1,
+                "output_tokens": 288,
+                "type": "message"
+              }
+            ],
+            "output_tokens": 6988,
+            "output_tokens_details": {
+              "thinking_tokens": 886
+            },
+            "server_tool_use": {
+              "web_fetch_requests": 0,
+              "web_search_requests": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          }
+        }
+      ],
+      "timed_out": false
+    },
+    {
+      "auxiliary_agreement": null,
+      "claim_unchanged": true,
+      "elapsed_seconds": 300.5170937500079,
+      "id": "s04",
+      "input_unchanged": true,
+      "interpretation": {
+        "auxiliary_binary": null,
+        "structured_result": false,
+        "valid_score_schema": false
+      },
+      "numerical_reward": 0,
+      "process_exit": -15,
+      "raw_hashes": {
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "sdk-messages.jsonl": "b8371578a8260e35b59775030ab432c40cb97d42267ba511c46f410dc441af8f"
+      },
+      "role": "corrupted_agent",
+      "status": "timeout",
+      "terminal_usage": [],
+      "timed_out": true
+    }
+  ],
+  "contract_sha256": "99b2d3d16bf998e8f4b2500e1f1274ca3c73e3c865e92b1e7d2be7f1e994b31e",
+  "cost_interpretation": "SDK price estimates, not verified subscription billing; null when unavailable",
+  "curation_eligible": false,
+  "is_original_judge": true,
+  "limitations": [
+    "one paper family",
+    "four purposive cases",
+    "one judge repetition each",
+    "native Harbor traces relabeled trace.log; not original solver-harness trace format",
+    "original Bash read-only/network restrictions are prompt policy, not OS enforcement",
+    "no human scientific sign-off"
+  ],
+  "model": "claude-opus-4-6",
+  "private_work_root": "/Users/yicao/Documents/JHU/harbor-master/.work/original-judge-0009-v1",
+  "schema_version": 1,
+  "scope": "four fixed submissions from one claim; original judge score comparison",
+  "sdk_version": "0.2.185",
+  "source_sha256": {
+    "automat.py": "d638d050be7ac9d4f6e89f14e465720642241ef34e97b5b74c30574dfeb189e3",
+    "harness/evaluators/llm_judge.py": "6203526a2b9035596bcc49471f9bcbefcd9b0ddc6d21df4169889bb1be7ea5a8",
+    "harness/evaluators/llm_repro_evaluator.py": "f13dba63e1c29a813ffd5a3656b3b4758c7e976eba6b867eba0f03235e7070ae"
+  },
+  "upstream_commit": "c16a60b0a65ef065ba4715a4e8146baf95327c92"
+}

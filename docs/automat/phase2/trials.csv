@@ -1,0 +1,17 @@
+cohort,task,agent,attempt,reward,valid_opportunity,infrastructure_error,scientific_outcome,harbor_cost_usd_estimate
+canonical,automat-0053,oracle,1,1.0,True,False,pass,
+canonical,automat-0053,oracle,2,1.0,True,False,pass,
+canonical,automat-0053,oracle,3,1.0,True,False,pass,
+canonical,automat-0053,nop,1,0.0,True,False,fail,
+canonical,automat-0069,oracle,1,1.0,True,False,pass,
+canonical,automat-0069,oracle,2,1.0,True,False,pass,
+canonical,automat-0069,oracle,3,1.0,True,False,pass,
+canonical,automat-0069,nop,1,0.0,True,False,fail,
+canonical,automat-0053,codex,1,1.0,True,False,pass,1.5703019999999999
+canonical,automat-0069,codex,1,1.0,True,False,pass,1.5568620000000002
+public-source-preview,automat-public-source-0009,oracle,1,1.0,True,False,pass,
+public-source-preview,automat-public-source-0009,nop,1,0.0,True,False,fail,
+public-source-preview,automat-public-source-0053,oracle,1,1.0,True,False,pass,
+public-source-preview,automat-public-source-0053,nop,1,0.0,True,False,fail,
+public-source-preview,automat-public-source-0069,oracle,1,1.0,True,False,pass,
+public-source-preview,automat-public-source-0069,nop,1,0.0,True,False,fail,

@@ -184,22 +184,25 @@ async def trial(s: Session, task: Task, purpose: str, agent: str, model: str, in
     if prior is not None:
         return prior
     gpu = own_limit(task.path, "environment", "gpus") > 0
-    result = await s.container(run(), gpu)
-    s.trial_cost += result.cost
     from .prepare import NO_START, PULL, SLOW
-    while result.error and not any(r.search(result.error) for r in (PULL, SLOW, NO_START)) and await s.failed(
-            task.name, f"{purpose} trial {index + 1}" + (f" of {agent} with {model}" if model else ""), result.error):
-        result = await s.container(run(), gpu)       # the person chose to try it again
-        s.trial_cost += result.cost
     from . import claims
-    with contextlib.suppress(Exception):        # a finished trial is progress: the benchmark's claim is kept alive
-        await claims.renew(s)
-    return s.record(task.benchmark, "trial", task, purpose=purpose, agent=agent, agent_version=version,
-                    agent_version_ran=result.agent_version, model=model, reasoning_effort=effort, trial_index=index,
-                    passed=result.passed, reward=result.reward, tokens_in=result.tokens_in,
-                    tokens_out=result.tokens_out, cost=result.cost, container_seconds=round(result.seconds, 1),
-                    verifier_seconds=round(result.verifier_seconds, 1), task_checksum=result.checksum,
-                    artifact=result.artifact, error=result.error)
+    while True:
+        result = await s.container(run(), gpu)
+        s.trial_cost += result.cost
+        with contextlib.suppress(Exception):
+            await claims.renew(s)
+        event = s.record(task.benchmark, "trial", task, purpose=purpose, agent=agent, agent_version=version,
+                         agent_version_ran=result.agent_version, model=model, reasoning_effort=effort, trial_index=index,
+                         passed=result.passed and not bool(result.error), reward=result.reward, tokens_in=result.tokens_in,
+                         tokens_out=result.tokens_out, cost=result.cost, container_seconds=round(result.seconds, 1),
+                         verifier_seconds=round(result.verifier_seconds, 1), task_checksum=result.checksum,
+                         artifact=result.artifact, error=result.error, valid_opportunity=not bool(result.error))
+        if not result.error or any(r.search(result.error) for r in (PULL, SLOW, NO_START)):
+            return event
+        if not await s.failed(task.name, f"{purpose} trial {index + 1}" +
+                              (f" of {agent} with {model}" if model else ""), result.error):
+            return event
+
 
 
 async def stage_verify(s: Session, cell: CellState, task: Task, rounds: int):
@@ -327,9 +330,14 @@ async def until_settled(chains, stop: asyncio.Event) -> int:
         while running:
             done, _ = await asyncio.wait(running | {stopper}, return_when=asyncio.FIRST_COMPLETED)
             running -= done
-            for t in done - {stopper}:
-                if t.exception() is not None:
-                    raise t.exception()
+            # Retrieve every completed exception before propagating one. Several
+            # parallel trials can fail together; leaving one unread leaks a task.
+            finished = done - {stopper}
+            errors = [t.exception() for t in finished if not t.cancelled()]
+            if any(t.cancelled() for t in finished):
+                raise asyncio.CancelledError
+            if any(error is not None for error in errors):
+                raise next(error for error in errors if error is not None)
             if stopper in done:
                 break
         return len(running)
@@ -382,6 +390,25 @@ async def cheap_solve(s: Session, cell: CellState, task: Task) -> tuple[list[dic
     return sorted(got, key=lambda e: e["trial_index"]), not failed.is_set()
 
 
+def unsupported_trial_cache(s: Session, task: Task, prior: dict, purpose: str) -> bool:
+    """A legacy decision whose counted opportunities include an infrastructure error.
+
+    Only detect demonstrable cases: older model/protocol rosters need a separate
+    historical audit. Existing signed records are preserved, never overwritten.
+    """
+    from ..ledger import trial_slot
+    events = [e for e in s.ledger.by_task.get(task.task_id, [])
+              if e['type'] == 'trial' and e.get('digest') == task.digest
+              and e.get('purpose') == purpose and e['time'] <= prior['time']]
+    if not any(e.get('error') for e in events):
+        return False
+    valid = {trial_slot(e): e for e in events if not e.get('error')}
+    if purpose == 'difficulty':
+        return prior.get('trials', 0) > len(valid)
+    # A valid scientific failure independently supports "not solved every time".
+    return prior.get('outcome') == 'pass' and not any(not e.get('passed') for e in valid.values())
+
+
 async def stage_worker(s: Session, cell: CellState, task: Task, rounds: int):
     """The worker agent tries the task, `cheap_trials` times side by side. A task it solves every time is too easy,
     and no frontier trial is ever spent on it. One pass among failures is not enough to say so. Cheap, so it is part
@@ -391,6 +418,8 @@ async def stage_worker(s: Session, cell: CellState, task: Task, rounds: int):
         if prior.get("reason") == "no_environment":
             s.board(task)["why"] = prior.get("rationale") or prior["value"]
             return "drop", "no_environment"
+        if unsupported_trial_cache(s, task, prior, "cheap_solve"):
+            raise Unreachable("Cached worker decision depends on infrastructure errors; scientific re-audit required")
         if prior["outcome"] == "drop":
             s.board(task)["difficulty"] = prior["value"]
             return "drop", "solved_by_worker"
@@ -405,6 +434,9 @@ async def stage_worker(s: Session, cell: CellState, task: Task, rounds: int):
         s.stage_done(task, STAGE_NO["worker"], t0, cheap_solve="no environment")
         s.board(task)["why"] = why
         return "drop", "no_environment"
+    errors = [e["error"] for e in solved if e.get("error")]
+    if errors:
+        raise Unreachable(f"Worker trial infrastructure error; no difficulty conclusion: {errors[0][:500]}")
     if not every:
         s.record(task.benchmark, "decision", task, stage="worker", gate="worker_solve", tier="code",
                  value="not solved every time", outcome="pass")
@@ -430,6 +462,8 @@ async def stage_difficulty(s: Session, cell: CellState, task: Task, rounds: int)
         s.board(task)["why"] = prior.get("rationale") or prior["value"]
         return "drop", "no_environment"
     if prior is not None:
+        if unsupported_trial_cache(s, task, prior, "difficulty"):
+            raise Unreachable("Cached difficulty decision counts infrastructure errors; scientific re-audit required")
         s.board(task)["difficulty"] = prior["value"]
         if prior["outcome"] == "pass" and not task.has_solution:
             return await adopt(s, cell, task)
@@ -451,6 +485,8 @@ async def stage_difficulty(s: Session, cell: CellState, task: Task, rounds: int)
         if broken:                      # no agent ran: not a failure, and the task is dropped
             settled.set()
             return
+        if e.get("error"):
+            raise Unreachable(f"Difficulty trial infrastructure error; no pass-rate conclusion: {e['error'][:500]}")
         passes, fails = passes + bool(e["passed"]), fails + (not e["passed"])
         cell.detail = f"{passes + fails} of {n_total} trials run · {passes} passed"
         minutes = (e.get("container_seconds") or 0) / 60

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "status": "frozen_before_new_numerical_results",
+  "dataset_revision": "58d2fe48b90bde4ba05678881e68681302af959f",
+  "purpose": "two additional paper-family feasibility experiments; not confirmatory capability evaluation",
+  "selection_rule": "Choose two families not represented by 0009/0067, with original executable references, checkpoint inference or deterministic computation, full task pack below 2GB aggregate, accessible source paper. No success-rate or observed numerical outcome used.",
+  "selected": ["AUTOMAT-0069", "AUTOMAT-0053"],
+  "selected_before_results": true,
+  "excluded_candidate_family": {"ids":"AUTOMAT-0083..0093","reason":"Each pack requires the same 3,174,894,480-byte MAT file, exceeding the initial2GB aggregate provisioning cap; no reduced-data proxy substituted."},
+  "planned_controls": ["unchanged original reference replay", "independently recomputed adapted grader", "no-op", "forged summary", "modified predictions", "nonfinite outputs"],
+  "initial_compute_budget": {"download_bytes_max":2000000000,"cpu_threads":1,"reference_wall_seconds_each":300,"agent_wall_seconds_each":600,"model_attempts_per_task":1},
+  "source_identity_gate": "0053 has a known wrong arxiv pointer; actual source identity must be repaired with primary-paper evidence before scientific inclusion.",
+  "interpretation": "Portability and numerical criterion evidence for selected artifact tasks; no original holistic-judge parity or model success-rate claim. Keep curation ineligible pending independent scientific/fidelity checks."
+}

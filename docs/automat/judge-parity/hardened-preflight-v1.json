@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "stage": "no-inference preflight",
+  "model_queries": 0,
+  "status": "instrumentation_error_before_inference",
+  "reason": "MCP readiness checked before async SDK server registration; get_server_info also needed await",
+  "private_probe_sha256": "2c75549bfa19316ce8cbff51221f6a125faae362bb79f81fcd0d9e5468ee0dc5",
+  "subsequent_probe": "strict MCP exposes only original evaluation SDK server once registration completes; CLI acknowledges hooks_applied and hook_on_failure_supported",
+  "no_judge_outcomes_observed": true
+}

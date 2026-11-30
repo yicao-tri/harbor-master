@@ -1,0 +1,42 @@
+{
+  "all_frozen_submissions_paired": true,
+  "all_raw_hashes_match": true,
+  "hardened_completed": 4,
+  "hardened_policy": [
+    {
+      "actual_tool_calls": 16,
+      "case": "s01",
+      "every_actual_tool_prechecked": true,
+      "hook_events": 16,
+      "isolated_bash_calls": 1
+    },
+    {
+      "actual_tool_calls": 16,
+      "case": "s02",
+      "every_actual_tool_prechecked": true,
+      "hook_events": 16,
+      "isolated_bash_calls": 2
+    },
+    {
+      "actual_tool_calls": 10,
+      "case": "s03",
+      "every_actual_tool_prechecked": true,
+      "hook_events": 10,
+      "isolated_bash_calls": 0
+    },
+    {
+      "actual_tool_calls": 18,
+      "case": "s04",
+      "every_actual_tool_prechecked": true,
+      "hook_events": 18,
+      "isolated_bash_calls": 5
+    }
+  ],
+  "hardened_scheduled": 4,
+  "original_completed": 3,
+  "original_scheduled": 4,
+  "original_timeouts": 1,
+  "schema_version": 1,
+  "scientific_source_prompt_model_preserved": true,
+  "scope": "integrity, pairing, executed tool policy; not human scientific acceptance or population judge accuracy"
+}

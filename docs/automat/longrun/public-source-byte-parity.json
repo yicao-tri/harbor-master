@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/ashargh1/LLM",
+  "revision": "8c7dbb5ffcf986cc7db088f86fd840c755ad4f56",
+  "files": [
+    {
+      "filename": "xlo.npy",
+      "requested_url": "https://media.githubusercontent.com/media/ashargh1/LLM/8c7dbb5ffcf986cc7db088f86fd840c755ad4f56/2/xlo.npy",
+      "response_status": 200,
+      "final_url_without_query": "https://media.githubusercontent.com/media/ashargh1/LLM/8c7dbb5ffcf986cc7db088f86fd840c755ad4f56/2/xlo.npy",
+      "bytes": 86835128,
+      "declared_lfs_bytes": 86835128,
+      "sha256": "a57c90278397b58bbc374549ca2b98b6dd17afe280669fcb967f59725953a743",
+      "lfs_oid": "a57c90278397b58bbc374549ca2b98b6dd17afe280669fcb967f59725953a743",
+      "matches_lfs_oid": true,
+      "matches_pinned_hf_input": true,
+      "authentication": "anonymous HTTP GET without Authorization"
+    },
+    {
+      "filename": "xlo_test.npy",
+      "requested_url": "https://media.githubusercontent.com/media/ashargh1/LLM/8c7dbb5ffcf986cc7db088f86fd840c755ad4f56/2/xlo_test.npy",
+      "response_status": 200,
+      "final_url_without_query": "https://media.githubusercontent.com/media/ashargh1/LLM/8c7dbb5ffcf986cc7db088f86fd840c755ad4f56/2/xlo_test.npy",
+      "bytes": 9648368,
+      "declared_lfs_bytes": 9648368,
+      "sha256": "20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88",
+      "lfs_oid": "20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88",
+      "matches_lfs_oid": true,
+      "matches_pinned_hf_input": true,
+      "authentication": "anonymous HTTP GET without Authorization"
+    },
+    {
+      "filename": "ylo.npy",
+      "requested_url": "https://media.githubusercontent.com/media/ashargh1/LLM/8c7dbb5ffcf986cc7db088f86fd840c755ad4f56/2/ylo.npy",
+      "response_status": 200,
+      "final_url_without_query": "https://media.githubusercontent.com/media/ashargh1/LLM/8c7dbb5ffcf986cc7db088f86fd840c755ad4f56/2/ylo.npy",
+      "bytes": 19848128,
+      "declared_lfs_bytes": 19848128,
+      "sha256": "35c57487ea447a4c5b10a6ec828feee37cc884a6b5842940c2d42b4a0427ae0c",
+      "lfs_oid": "35c57487ea447a4c5b10a6ec828feee37cc884a6b5842940c2d42b4a0427ae0c",
+      "matches_lfs_oid": true,
+      "matches_pinned_hf_input": true,
+      "authentication": "anonymous HTTP GET without Authorization"
+    },
+    {
+      "filename": "ylo_test.npy",
+      "requested_url": "https://media.githubusercontent.com/media/ashargh1/LLM/8c7dbb5ffcf986cc7db088f86fd840c755ad4f56/2/ylo_test.npy",
+      "response_status": 200,
+      "final_url_without_query": "https://media.githubusercontent.com/media/ashargh1/LLM/8c7dbb5ffcf986cc7db088f86fd840c755ad4f56/2/ylo_test.npy",
+      "bytes": 2205440,
+      "declared_lfs_bytes": 2205440,
+      "sha256": "eaea32155377db56be009fa5063388e551cb80392426cf48ade841362fe96b1a",
+      "lfs_oid": "eaea32155377db56be009fa5063388e551cb80392426cf48ade841362fe96b1a",
+      "matches_lfs_oid": true,
+      "matches_pinned_hf_input": true,
+      "authentication": "anonymous HTTP GET without Authorization"
+    }
+  ],
+  "all_four_byte_identical": true,
+  "redistribution_license": "not_established; publicdownloadaccessdoesnotgrantredistribution",
+  "scope": "public-sourcesubsetfeasibility,notreleaseapprovalforgatedAutoMat"
+}

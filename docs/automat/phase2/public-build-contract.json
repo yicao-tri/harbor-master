@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "scope": "public-source reconstructed preview smoke; not canonical AutoMat or hard-task admission",
+  "task_digests": {
+    "automat-public-source-0009": "af7249c99dc5b545167b03ae1bbde27a39d66921be82f24e2f4a4e3cd606d52b",
+    "automat-public-source-0053": "fe442ed8c40635fbc53ce1af1e2790b08a6184c8409b5c9998d27a61e338e624",
+    "automat-public-source-0069": "d1f2239caff9100db4d3d681d604d4aee2d630fee1b89be3f887ab0e5044b5af"
+  },
+  "oracle_repetitions": 1,
+  "noop_repetitions": 1,
+  "agents": [],
+  "publication_status": "code-only candidate; source asset licence unspecified; no automatic redistribution grant",
+  "anonymous_build_requirement": "No Hugging Face credential, dataset snapshot, key or source asset mounted/copied into build context; retrieve only pinned public author URLs with SHA verification",
+  "interpretation": "Public availability and executable numerical smoke only; full source judge equivalence, difficulty and owner acceptance remain separate"
+}

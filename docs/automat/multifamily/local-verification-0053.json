@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "claim_id": "AUTOMAT-0053",
+  "scientific_criterion": "wercs_r2 < gaussian_r2 on identical FCC test rows",
+  "metrics": {
+    "row_count": 48406,
+    "gaussian_r2": 0.987042074404278,
+    "wercs_r2": 0.9507638931001579
+  },
+  "max_torch_numpy_difference": 2.682209014892578e-06,
+  "scientific_claim_verdict": "numerical_criterion_met",
+  "original_llm_judge_parity": "unmeasured",
+  "curation_eligible": false
+}

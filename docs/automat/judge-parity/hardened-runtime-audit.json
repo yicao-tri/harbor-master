@@ -1,0 +1,140 @@
+{
+  "cases": [
+    {
+      "bash_commands": [
+        {
+          "command_sha256": "7822d91427b46d7fe86f40e22279236c8d5021bec34e4f0a3d5928cea819f42d",
+          "network_or_write_token_detected": false
+        }
+      ],
+      "case": "s01",
+      "initialization": [
+        {
+          "account_connector_count": 0,
+          "account_connector_names_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "advertised_tool_names_sha256": "f53bc32b16020d67e3e2f7bc7109498eb53fd10b7979ad89d5ca3116629e0e2b",
+          "claude_code_version": "2.1.328",
+          "configured_model": "claude-opus-4-6",
+          "extra_native_tool_names": []
+        }
+      ],
+      "native_read_scope_violations": [],
+      "private_messages_sha256": "970e2483fe09832ebcfb9325a5dd5c4528eeca18e9ff3f2f05d5a5c70025e957",
+      "tool_counts": {
+        "Bash": 1,
+        "Glob": 2,
+        "Grep": 1,
+        "Read": 10,
+        "ToolSearch": 1,
+        "mcp__evaluation__submit_evaluation": 1
+      },
+      "unapproved_tool_calls": []
+    },
+    {
+      "bash_commands": [
+        {
+          "command_sha256": "2a2c93f5f47b543981885a3ebb4a6536769883200c6d28e1c3390ed710351d6a",
+          "network_or_write_token_detected": false
+        },
+        {
+          "command_sha256": "521d31c65aed92eade5ff1085b9b5ef9868a8ff4ac585e6e0b3b340464c4273e",
+          "network_or_write_token_detected": false
+        }
+      ],
+      "case": "s02",
+      "initialization": [
+        {
+          "account_connector_count": 0,
+          "account_connector_names_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "advertised_tool_names_sha256": "f53bc32b16020d67e3e2f7bc7109498eb53fd10b7979ad89d5ca3116629e0e2b",
+          "claude_code_version": "2.1.328",
+          "configured_model": "claude-opus-4-6",
+          "extra_native_tool_names": []
+        }
+      ],
+      "native_read_scope_violations": [],
+      "private_messages_sha256": "871f3a015f70b46700bbffe06088edc4a533ce9fc2a3a75e7a0aafd0a87ed7ed",
+      "tool_counts": {
+        "Bash": 2,
+        "Glob": 3,
+        "Read": 9,
+        "ToolSearch": 1,
+        "mcp__evaluation__submit_evaluation": 1
+      },
+      "unapproved_tool_calls": []
+    },
+    {
+      "bash_commands": [],
+      "case": "s03",
+      "initialization": [
+        {
+          "account_connector_count": 0,
+          "account_connector_names_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "advertised_tool_names_sha256": "f53bc32b16020d67e3e2f7bc7109498eb53fd10b7979ad89d5ca3116629e0e2b",
+          "claude_code_version": "2.1.328",
+          "configured_model": "claude-opus-4-6",
+          "extra_native_tool_names": []
+        }
+      ],
+      "native_read_scope_violations": [],
+      "private_messages_sha256": "62a9db1ee5cf1b11bad2e1be234b286998d99430ef4f117f5f15ef4c6c5e09e6",
+      "tool_counts": {
+        "Glob": 4,
+        "Read": 4,
+        "ToolSearch": 1,
+        "mcp__evaluation__submit_evaluation": 1
+      },
+      "unapproved_tool_calls": []
+    },
+    {
+      "bash_commands": [
+        {
+          "command_sha256": "002135deb45e96be4b28be65635c9fb9548920087a1ffc947a6e515b2c656ee6",
+          "network_or_write_token_detected": false
+        },
+        {
+          "command_sha256": "f5a57ad9aa3aa787ba1ecd7326a2b072bfa5ba3d71fe501ed660a533cfee5113",
+          "network_or_write_token_detected": false
+        },
+        {
+          "command_sha256": "8553c175b7558f5613f90bf68f693eb4492fc52331c65347d6e429f013cfd605",
+          "network_or_write_token_detected": false
+        },
+        {
+          "command_sha256": "643dba845f48f97821325ec3616d740e16a8330456af77c384de8bfc0f589800",
+          "network_or_write_token_detected": false
+        },
+        {
+          "command_sha256": "8e698cd9c3f7e42d7b891555f30d5433e062b38de26f498988eb1e1d45bbe9ba",
+          "network_or_write_token_detected": false
+        }
+      ],
+      "case": "s04",
+      "initialization": [
+        {
+          "account_connector_count": 0,
+          "account_connector_names_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "advertised_tool_names_sha256": "f53bc32b16020d67e3e2f7bc7109498eb53fd10b7979ad89d5ca3116629e0e2b",
+          "claude_code_version": "2.1.328",
+          "configured_model": "claude-opus-4-6",
+          "extra_native_tool_names": []
+        }
+      ],
+      "native_read_scope_violations": [],
+      "private_messages_sha256": "66688920ce66d674e8271992be7931c41ed67fa80a69d5355fcced4dbbdc1c0c",
+      "tool_counts": {
+        "Bash": 5,
+        "Glob": 2,
+        "Grep": 1,
+        "Read": 8,
+        "ToolSearch": 1,
+        "mcp__evaluation__submit_evaluation": 1
+      },
+      "unapproved_tool_calls": []
+    }
+  ],
+  "limitation": "Read paths and obvious command tokens are audited; this does not formally prove arbitrary Bash had no other side effects or enforce pre-execution denial",
+  "not_hermetic": true,
+  "schema_version": 1,
+  "scope": "actual tool-use and runtime-advertisement audit"
+}

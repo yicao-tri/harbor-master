@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "variant_id": "automat-public-source-preview",
+  "task_id": "automat-public-source-0053",
+  "source_commit": "99d0788bbf4fde4e52201e0a633fcd8c758c38ed",
+  "authentication": "none",
+  "asset_license_status": "unspecified",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/ashargh1/LLM/99d0788bbf4fde4e52201e0a633fcd8c758c38ed/11/Eval11.ipynb",
+      "bytes": 6181,
+      "sha256": "b20c3163a65e182b18fdc195a5f117d5ce8743c895f7bd563df11e6325c296ee",
+      "destination": "source/Eval11.ipynb"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ashargh1/LLM/99d0788bbf4fde4e52201e0a633fcd8c758c38ed/11/checkpoint/model-87.pt",
+      "bytes": 602247,
+      "sha256": "e17bd45d460c5d49d24da0a2730d680d4ce5bf94c3be883b29c00a4e3de27756",
+      "destination": "assets/checkpoint/model-87.pt"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ashargh1/LLM/99d0788bbf4fde4e52201e0a633fcd8c758c38ed/11/checkpoint/model-298.pt",
+      "bytes": 670049,
+      "sha256": "67fb69784f1754389fc618a88fb7937693d0c4905d31c465fa57358b100f2c41",
+      "destination": "assets/checkpoint/model-298.pt"
+    },
+    {
+      "url": "https://media.githubusercontent.com/media/ashargh1/LLM/99d0788bbf4fde4e52201e0a633fcd8c758c38ed/11/xlo_test.npy",
+      "bytes": 15877296,
+      "sha256": "14ec93e4e5e2efa0816c6644ac90e78cb637e571fa109973e522003ca99cc9fd",
+      "destination": "assets/input_data/xlo_test.npy"
+    },
+    {
+      "url": "https://media.githubusercontent.com/media/ashargh1/LLM/99d0788bbf4fde4e52201e0a633fcd8c758c38ed/11/ylo_test.npy",
+      "bytes": 3098112,
+      "sha256": "bef48ce7e1a1861fe3521cb640e0bc3626b5ad5672a968d42b3353637acb4e75",
+      "destination": "assets/input_data/ylo_test.npy"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2604.18322v1",
+      "bytes": 2851275,
+      "sha256": "5c33d03859d9dfa2f5ed6b51d8a9866b2e50c914778a9b6ec3c3d5b7438b4928",
+      "destination": "paper/2604.18322v1.pdf"
+    }
+  ]
+}

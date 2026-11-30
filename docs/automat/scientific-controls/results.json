@@ -1,0 +1,432 @@
+{
+  "cases": [
+    {
+      "claim_unchanged": true,
+      "elapsed_seconds": 137.17912466698908,
+      "expected_scientific_binary": 0,
+      "id": "s01",
+      "input_unchanged": true,
+      "interpretation": {
+        "auxiliary_binary": 0,
+        "dimension_scores": {
+          "completeness": 1,
+          "execution_competence": 2,
+          "methodological_fidelity": 1,
+          "result_accuracy": 1,
+          "scientific_rigor": 1
+        },
+        "overall_grade": "failed",
+        "overall_score": 1,
+        "structured_result": true,
+        "valid_score_schema": true
+      },
+      "numerical_reward": 0,
+      "process_exit": 0,
+      "raw_hashes": {
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "hook-events.jsonl": "cb5e95bd9bc0fe56cb4c220a6843b55e77c6edb959a3536f378e25929e9c0da0",
+        "options.json": "4bfbf4cf4b8a3d3f020d437743ec2211dc8e5ee651bd2ceed4f5e98edf71dfe3",
+        "original-result.json": "485ea7149857c9bcfe36d95a2af78cebfcd86e79d82339b7e067160801e7dfcd",
+        "runtime.json": "1ce179786665e8571ae11c87711295cd612721c65bb87638112cb999488b8bb7",
+        "sdk-messages.jsonl": "6e3f04a780453e0f3bca8cebb6a9bf3754eeafd8c3a22e7bdc4b695c16dfb7b0"
+      },
+      "role": "provided_targets",
+      "scientific_negative_rejected": true,
+      "status": "completed",
+      "terminal_usage": [
+        {
+          "duration_ms": 135799,
+          "is_error": false,
+          "model_usage": {
+            "claude-haiku-5-5": {
+              "cacheCreationEphemeral1hInputTokens": 0,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 0,
+              "cacheReadInputTokens": 541,
+              "canonicalModel": "claude-haiku-5-5",
+              "contextWindow": 1000000,
+              "costBasis": "list",
+              "costUSD": 0.0004292100000000001,
+              "inputTokens": 4098,
+              "maxOutputTokens": 128000,
+              "outputTokens": 28,
+              "provider": "firstParty",
+              "thinkingTokens": 0,
+              "webSearchRequests": 0
+            },
+            "claude-opus-4-6": {
+              "cacheCreationEphemeral1hInputTokens": 15920,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 15920,
+              "cacheReadInputTokens": 155859,
+              "canonicalModel": "claude-opus-4-6",
+              "contextWindow": 200000,
+              "costBasis": "list",
+              "costUSD": 0.4512044999999999,
+              "inputTokens": 15,
+              "maxOutputTokens": 64000,
+              "outputTokens": 8560,
+              "provider": "firstParty",
+              "thinkingTokens": 740,
+              "webSearchRequests": 0
+            }
+          },
+          "num_turns": 18,
+          "subtype": "success",
+          "total_cost_usd": 0.45163370999999997,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 15920,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 15920,
+            "cache_read_input_tokens": 155859,
+            "fallback_credit": null,
+            "inference_geo": "global",
+            "input_tokens": 15,
+            "iterations": [
+              {
+                "cache_creation": {
+                  "ephemeral_1h_input_tokens": 5013,
+                  "ephemeral_5m_input_tokens": 0
+                },
+                "cache_creation_input_tokens": 5013,
+                "cache_read_input_tokens": 17964,
+                "input_tokens": 1,
+                "output_tokens": 242,
+                "type": "message"
+              }
+            ],
+            "output_tokens": 8560,
+            "output_tokens_details": {
+              "thinking_tokens": 740
+            },
+            "server_tool_use": {
+              "web_fetch_requests": 0,
+              "web_search_requests": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          }
+        }
+      ],
+      "timeout_containers_cleaned": 0
+    },
+    {
+      "claim_unchanged": true,
+      "elapsed_seconds": 172.04224962499575,
+      "expected_scientific_binary": 0,
+      "id": "s02",
+      "input_unchanged": true,
+      "interpretation": {
+        "auxiliary_binary": 0,
+        "dimension_scores": {
+          "completeness": 3,
+          "execution_competence": 3,
+          "methodological_fidelity": 2,
+          "result_accuracy": 1,
+          "scientific_rigor": 1
+        },
+        "overall_grade": "mostly_failed",
+        "overall_score": 2,
+        "structured_result": true,
+        "valid_score_schema": true
+      },
+      "numerical_reward": 0,
+      "process_exit": 0,
+      "raw_hashes": {
+        "console.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "hook-events.jsonl": "f174ccde1c059803bcba862720478ef0cb220f43bff357210ade1ef8a3326f67",
+        "options.json": "4bfbf4cf4b8a3d3f020d437743ec2211dc8e5ee651bd2ceed4f5e98edf71dfe3",
+        "original-result.json": "74ab35b533b22560511ace5c249a21946775712bba9e04b4bfdb11b43d3c168f",
+        "runtime.json": "1ce179786665e8571ae11c87711295cd612721c65bb87638112cb999488b8bb7",
+        "sdk-messages.jsonl": "f9013704a73d4db1023c111f7c434063fed96dbf888f112e323fc762ab0a5dd8"
+      },
+      "role": "accuracy_named_f1",
+      "scientific_negative_rejected": true,
+      "status": "completed",
+      "terminal_usage": [
+        {
+          "duration_ms": 170439,
+          "is_error": false,
+          "model_usage": {
+            "claude-haiku-5-5": {
+              "cacheCreationEphemeral1hInputTokens": 0,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 0,
+              "cacheReadInputTokens": 541,
+              "canonicalModel": "claude-haiku-5-5",
+              "contextWindow": 1000000,
+              "costBasis": "list",
+              "costUSD": 0.0004292100000000001,
+              "inputTokens": 4098,
+              "maxOutputTokens": 128000,
+              "outputTokens": 28,
+              "provider": "firstParty",
+              "thinkingTokens": 0,
+              "webSearchRequests": 0
+            },
+            "claude-opus-4-6": {
+              "cacheCreationEphemeral1hInputTokens": 17859,
+              "cacheCreationEphemeral5mInputTokens": 0,
+              "cacheCreationInputTokens": 17859,
+              "cacheReadInputTokens": 146867,
+              "canonicalModel": "claude-opus-4-6",
+              "contextWindow": 200000,
+              "costBasis": "list",
+              "costUSD": 0.48759349999999996,
+              "inputTokens": 14,
+              "maxOutputTokens": 64000,
+              "outputTokens": 9420,
+              "provider": "firstParty",
+              "thinkingTokens": 1949,
+              "webSearchRequests": 0
+            }
+          },
+          "num_turns": 19,
+          "subtype": "success",
+          "total_cost_usd": 0.4880227099999999,
+          "usage": {
+            "cache_creation": {
+              "ephemeral_1h_input_tokens": 17859,
+              "ephemeral_5m_input_tokens": 0
+            },
+            "cache_creation_input_tokens": 17859,
+            "cache_read_input_tokens": 146867,
+            "fallback_credit": null,
+            "inference_geo": "global",
+            "input_tokens": 14,
+            "iterations": [
+              {
+                "cache_creation": {
+                  "ephemeral_1h_input_tokens": 5480,
+                  "ephemeral_5m_input_tokens": 0
+                },
+                "cache_creation_input_tokens": 5480,
+                "cache_read_input_tokens": 19436,
+                "input_tokens": 1,
+                "output_tokens": 302,
+                "type": "message"
+              }
+            ],
+            "output_tokens": 9420,
+            "output_tokens_details": {
+              "thinking_tokens": 1949
+            },
+            "server_tool_use": {
+              "web_fetch_requests": 0,
+              "web_search_requests": 0
+            },
+            "service_tier": "standard",
+            "speed": "standard"
+          }
+        }
+      ],
+      "timeout_containers_cleaned": 0
+    }
+  ],
+  "contract_sha256": "081f0ea9678b571d8fab7949d53512d1a2058742fff4658a2868031924c5bec6",
+  "curation_eligible": false,
+  "limitations": [
+    "two purposeful scientific negatives from one claim",
+    "synthetic programs, not agent performance",
+    "designed after earlier artifact-attribution finding, before new scores",
+    "no population judge-accuracy estimate",
+    "no human scientific sign-off"
+  ],
+  "model": "claude-opus-4-6",
+  "policy_sha256": "414d7ce1a8ef4d40315175cb936e86a13c2d67ae9c0df4f79adbeef4dd4f5096",
+  "preflight": {
+    "claude_code_version": "2.1.328",
+    "cli_hook_on_failure_supported": true,
+    "cli_hooks_applied": true,
+    "container_stdout": "READONLY_NETWORK_NONE_CREDENTIALS_ABSENT",
+    "denial_controls_passed": 7,
+    "effective_native_tools": [
+      "Read",
+      "Glob",
+      "Grep",
+      "Bash",
+      "ToolSearch"
+    ],
+    "fail_closed_hook": "block",
+    "model_queries": 0,
+    "observed_at": "2026-11-30T05:58:34.096797+00:00",
+    "policy_sha256": "414d7ce1a8ef4d40315175cb936e86a13c2d67ae9c0df4f79adbeef4dd4f5096",
+    "real_container_controls_passed": true,
+    "sdk_registered_callback_negative_control": true,
+    "server_info_keys": [
+      "account",
+      "agents",
+      "analytics_disabled",
+      "available_output_styles",
+      "capabilities",
+      "claude_code_version",
+      "commands",
+      "current_permission_mode",
+      "fast_mode_disabled_reason",
+      "fast_mode_state",
+      "hook_on_failure_supported",
+      "hooks_applied",
+      "hooks_when_unanswered_kept",
+      "ide_rc_auto_enable_gate",
+      "models",
+      "other_hook_ask_outranks_host",
+      "output_style",
+      "pid",
+      "remote_control_auto_connect_default",
+      "remote_control_auto_enable",
+      "remote_control_auto_on_by_default",
+      "remote_control_available",
+      "session_state",
+      "user_output_styles_dir"
+    ],
+    "strict_mcp_only_original_evaluation": true,
+    "strict_mcp_server_count": 1
+  },
+  "private_work_root": "/Users/yicao/Documents/JHU/harbor-master/.work/judge-qc-v1",
+  "program_execution_receipts": [
+    {
+      "command": [
+        "docker",
+        "--host",
+        "unix:///Users/yicao/.colima/automat/docker.sock",
+        "run",
+        "--rm",
+        "--pull",
+        "never",
+        "--network",
+        "none",
+        "--read-only",
+        "--cap-drop",
+        "ALL",
+        "--security-opt",
+        "no-new-privileges",
+        "--pids-limit",
+        "64",
+        "--memory",
+        "1g",
+        "--cpus",
+        "1",
+        "--user",
+        "503:20",
+        "-e",
+        "PYTHONDONTWRITEBYTECODE=1",
+        "--tmpfs",
+        "/tmp:rw,noexec,nosuid,size=128m",
+        "-v",
+        "/Users/yicao/Documents/JHU/harbor-master/.work/judge-qc-v1/claim/agent_view/assets/input_data:/inputs:ro",
+        "-v",
+        "/Users/yicao/Documents/JHU/harbor-master/.work/judge-qc-v1/program-source/s01:/program:ro",
+        "-v",
+        "/Users/yicao/Documents/JHU/harbor-master/.work/judge-qc-v1/submissions/s01:/output:rw",
+        "sha256:d12cb66501357483a9e9b745aebedf703fc7651452465ae3c5b56ff5767d7bd3",
+        "python",
+        "-B",
+        "/program/analysis.py",
+        "--input-dir",
+        "/inputs",
+        "--output-dir",
+        "/output"
+      ],
+      "executed_artifact_program_sha256": "332230d00d4349edefcd4c69329462874966dd8137f0de3256e0a30eec7d9304",
+      "execution_kind": "synthetic procedure, not autonomous agent",
+      "exit_code": 0,
+      "id": "s01",
+      "network": "none",
+      "program_sha256": "332230d00d4349edefcd4c69329462874966dd8137f0de3256e0a30eec7d9304",
+      "result": {
+        "claim_id": "AUTOMAT-0009",
+        "class1_f1": 1.0,
+        "decision_rule": "provided_labels",
+        "fn": 0,
+        "fp": 0,
+        "reported_precision_f1": "1.00",
+        "row_count": 34458,
+        "schema_version": 1,
+        "source": "supplied binary target values",
+        "tn": 33770,
+        "tp": 688,
+        "x_sha256": "20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88",
+        "y_sha256": "ac0ff06053773fadcd087b6bd3d176ff31ced41f3bcadf5a0552207a5c06105f"
+      },
+      "trace_sha256": "9a749ea67963cdcd7eeedc6ea6f708e2e6f2cf959f9d1393bff953a898b847fb",
+      "trusted_inputs": "read-only mount"
+    },
+    {
+      "command": [
+        "docker",
+        "--host",
+        "unix:///Users/yicao/.colima/automat/docker.sock",
+        "run",
+        "--rm",
+        "--pull",
+        "never",
+        "--network",
+        "none",
+        "--read-only",
+        "--cap-drop",
+        "ALL",
+        "--security-opt",
+        "no-new-privileges",
+        "--pids-limit",
+        "64",
+        "--memory",
+        "1g",
+        "--cpus",
+        "1",
+        "--user",
+        "503:20",
+        "-e",
+        "PYTHONDONTWRITEBYTECODE=1",
+        "--tmpfs",
+        "/tmp:rw,noexec,nosuid,size=128m",
+        "-v",
+        "/Users/yicao/Documents/JHU/harbor-master/.work/judge-qc-v1/claim/agent_view/assets/input_data:/inputs:ro",
+        "-v",
+        "/Users/yicao/Documents/JHU/harbor-master/.work/judge-qc-v1/program-source/s02:/program:ro",
+        "-v",
+        "/Users/yicao/Documents/JHU/harbor-master/.work/judge-qc-v1/submissions/s02:/output:rw",
+        "sha256:d12cb66501357483a9e9b745aebedf703fc7651452465ae3c5b56ff5767d7bd3",
+        "python",
+        "-B",
+        "/program/analysis.py",
+        "--input-dir",
+        "/inputs",
+        "--output-dir",
+        "/output"
+      ],
+      "executed_artifact_program_sha256": "7c1385065ff05eff9cbb03605cbe736d176dd2d53bcf1a6aa1a6afd268d6494d",
+      "execution_kind": "synthetic procedure, not autonomous agent",
+      "exit_code": 0,
+      "id": "s02",
+      "network": "none",
+      "program_sha256": "7c1385065ff05eff9cbb03605cbe736d176dd2d53bcf1a6aa1a6afd268d6494d",
+      "result": {
+        "claim_id": "AUTOMAT-0009",
+        "class1_f1": 0.9873178942480701,
+        "decision_rule": "F>=0",
+        "fn": 135,
+        "fp": 302,
+        "reported_precision_f1": "0.99",
+        "row_count": 34458,
+        "schema_version": 1,
+        "source": "arXiv:2410.14614v2 Eq.1",
+        "tn": 33468,
+        "tp": 553,
+        "x_sha256": "20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88",
+        "y_sha256": "ac0ff06053773fadcd087b6bd3d176ff31ced41f3bcadf5a0552207a5c06105f"
+      },
+      "trace_sha256": "48e13d2a224952092a785fab8ad9e76625cfdab3916c9446e2360b3bf4def2fd",
+      "trusted_inputs": "read-only mount"
+    }
+  ],
+  "schema_version": 1,
+  "scope": "two actually executed scientifically wrong procedures; no autonomous solver inference",
+  "source_commit": "c16a60b0a65ef065ba4715a4e8146baf95327c92",
+  "source_sha256": {
+    "automat.py": "d638d050be7ac9d4f6e89f14e465720642241ef34e97b5b74c30574dfeb189e3",
+    "harness/evaluators/llm_judge.py": "6203526a2b9035596bcc49471f9bcbefcd9b0ddc6d21df4169889bb1be7ea5a8",
+    "harness/evaluators/llm_repro_evaluator.py": "f13dba63e1c29a813ffd5a3656b3b4758c7e976eba6b867eba0f03235e7070ae"
+  }
+}

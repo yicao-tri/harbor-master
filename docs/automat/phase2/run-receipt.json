@@ -1,0 +1,712 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-30T05:43:48.274447+00:00",
+  "scope": "multi-family feasibility, not curation acceptance",
+  "contract_sha256": "ebe2c67c71d701e684fd9bcfc94d90cc203388c7002ef07160a1f56d48d93bc6",
+  "runner_sha256": "95110d5b841dc5a4733c6601658a62a23655cbbee5f1d48cd3f07d66b1c14134",
+  "task_digests": {
+    "automat-0053": "08a055b0b55b43d9333408d084957e0a25dcff99f783ed4b891c4ceef471801c",
+    "automat-0069": "271e4f7cbde0fe37c3f8b4cb14302473132e4cf32f1ecbf44fb53c2ce1873145"
+  },
+  "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+  "private_raw_root": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1",
+  "trials": [
+    {
+      "task": "automat-0053",
+      "agent": "oracle",
+      "attempt": 1,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/phase2-frozen-runs-v1/tasks/automat-0053",
+        "--agent",
+        "oracle",
+        "--jobs-dir",
+        ".work/phase2-frozen-runs-v1/jobs",
+        "--job-name",
+        "automat-0053-oracle-1",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0053-oracle-1",
+      "status": "terminal",
+      "reward": 1.0,
+      "error": null,
+      "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:24:37.377510Z",
+        "finished_at": "2026-11-30T05:24:40.990492Z"
+      },
+      "usage": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "pass",
+        "claim_id": "AUTOMAT-0053",
+        "scientific_criterion": "wercs_r2 < gaussian_r2 on identical FCC test rows",
+        "metrics": {
+          "row_count": 48406,
+          "gaussian_r2": 0.9870420759048602,
+          "wercs_r2": 0.9507638989612361
+        },
+        "max_torch_numpy_difference": 1.3485550880432129e-06,
+        "scientific_claim_verdict": "numerical_criterion_met",
+        "original_llm_judge_parity": "unmeasured",
+        "curation_eligible": false
+      },
+      "trial_sha256": "3333b39a30026a40bea24fd18c8ee9ab5faf336c51659001a3a33d73689d2ee2",
+      "job_sha256": "67d5b8dcf2982f1d45ebfe430e0a5666e81ee52ce8a8bf87155af9af90bfe08d",
+      "task_checksum": "fda0fd0cdc705f48b28d2ec83c3bc248aa02c62759952ebe13da09f73835ec73",
+      "artifacts": {
+        "app/output/analysis.py": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+        "app/output/predictions.npz": "714a0776eff107b9a9bde91b12456afb38a9c4782ee152697195eb6ae2f38ab6",
+        "app/output/report.md": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+        "app/output/result.json": "58812d72dba0091c81d951cd37c4a2320ecff72f1303d513000850e793571331",
+        "manifest.json": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38"
+      }
+    },
+    {
+      "task": "automat-0053",
+      "agent": "oracle",
+      "attempt": 2,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/phase2-frozen-runs-v1/tasks/automat-0053",
+        "--agent",
+        "oracle",
+        "--jobs-dir",
+        ".work/phase2-frozen-runs-v1/jobs",
+        "--job-name",
+        "automat-0053-oracle-2",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0053-oracle-2",
+      "status": "terminal",
+      "reward": 1.0,
+      "error": null,
+      "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:25:14.362024Z",
+        "finished_at": "2026-11-30T05:25:18.277721Z"
+      },
+      "usage": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "pass",
+        "claim_id": "AUTOMAT-0053",
+        "scientific_criterion": "wercs_r2 < gaussian_r2 on identical FCC test rows",
+        "metrics": {
+          "row_count": 48406,
+          "gaussian_r2": 0.9870420759048602,
+          "wercs_r2": 0.9507638989612361
+        },
+        "max_torch_numpy_difference": 1.3485550880432129e-06,
+        "scientific_claim_verdict": "numerical_criterion_met",
+        "original_llm_judge_parity": "unmeasured",
+        "curation_eligible": false
+      },
+      "trial_sha256": "8685f8c9c07ea580c5bafac5cc3bf10ef34b427c6778ba1ddcf56ae23315d971",
+      "job_sha256": "d04b0ca4c563e495e54f042a945e2be25b1e942501fbda0a42345ab0197e1d71",
+      "task_checksum": "fda0fd0cdc705f48b28d2ec83c3bc248aa02c62759952ebe13da09f73835ec73",
+      "artifacts": {
+        "app/output/analysis.py": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+        "app/output/predictions.npz": "714a0776eff107b9a9bde91b12456afb38a9c4782ee152697195eb6ae2f38ab6",
+        "app/output/report.md": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+        "app/output/result.json": "58812d72dba0091c81d951cd37c4a2320ecff72f1303d513000850e793571331",
+        "manifest.json": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38"
+      }
+    },
+    {
+      "task": "automat-0053",
+      "agent": "oracle",
+      "attempt": 3,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/phase2-frozen-runs-v1/tasks/automat-0053",
+        "--agent",
+        "oracle",
+        "--jobs-dir",
+        ".work/phase2-frozen-runs-v1/jobs",
+        "--job-name",
+        "automat-0053-oracle-3",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0053-oracle-3",
+      "status": "terminal",
+      "reward": 1.0,
+      "error": null,
+      "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:25:49.190287Z",
+        "finished_at": "2026-11-30T05:25:51.327114Z"
+      },
+      "usage": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "pass",
+        "claim_id": "AUTOMAT-0053",
+        "scientific_criterion": "wercs_r2 < gaussian_r2 on identical FCC test rows",
+        "metrics": {
+          "row_count": 48406,
+          "gaussian_r2": 0.9870420759048602,
+          "wercs_r2": 0.9507638989612361
+        },
+        "max_torch_numpy_difference": 1.3485550880432129e-06,
+        "scientific_claim_verdict": "numerical_criterion_met",
+        "original_llm_judge_parity": "unmeasured",
+        "curation_eligible": false
+      },
+      "trial_sha256": "643f2d9f1a2cad6bd0724b469bb81eff8b6ec96a5b1a0a775b7bc35863de5973",
+      "job_sha256": "4620cda202d4675ad4ba3170c30fe685e5bd7bbc52b170c34bfdbb020d8544b3",
+      "task_checksum": "fda0fd0cdc705f48b28d2ec83c3bc248aa02c62759952ebe13da09f73835ec73",
+      "artifacts": {
+        "app/output/analysis.py": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+        "app/output/predictions.npz": "714a0776eff107b9a9bde91b12456afb38a9c4782ee152697195eb6ae2f38ab6",
+        "app/output/report.md": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+        "app/output/result.json": "58812d72dba0091c81d951cd37c4a2320ecff72f1303d513000850e793571331",
+        "manifest.json": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38"
+      }
+    },
+    {
+      "task": "automat-0053",
+      "agent": "nop",
+      "attempt": 1,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/phase2-frozen-runs-v1/tasks/automat-0053",
+        "--agent",
+        "nop",
+        "--jobs-dir",
+        ".work/phase2-frozen-runs-v1/jobs",
+        "--job-name",
+        "automat-0053-nop-1",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0053-nop-1",
+      "status": "terminal",
+      "reward": 0.0,
+      "error": null,
+      "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:26:16.983671Z",
+        "finished_at": "2026-11-30T05:26:16.985662Z"
+      },
+      "usage": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "fail",
+        "error": "[Errno 2] No such file or directory: '/app/output/predictions.npz'",
+        "curation_eligible": false
+      },
+      "trial_sha256": "bfd945df77a8a000c1db41fb117c6d2b83efff64ee07b3583ea42d6127de4854",
+      "job_sha256": "0518efa0a7dabba9e10da8ccf9a53725d938761ae69a89bb234ae62a3eb849dd",
+      "task_checksum": "fda0fd0cdc705f48b28d2ec83c3bc248aa02c62759952ebe13da09f73835ec73",
+      "artifacts": {
+        "manifest.json": "5ab756efb004765eeaa698d9c687ef36056bc6761239fa66adb0a51f3d2b2637"
+      }
+    },
+    {
+      "task": "automat-0069",
+      "agent": "oracle",
+      "attempt": 1,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/phase2-frozen-runs-v1/tasks/automat-0069",
+        "--agent",
+        "oracle",
+        "--jobs-dir",
+        ".work/phase2-frozen-runs-v1/jobs",
+        "--job-name",
+        "automat-0069-oracle-1",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0069-oracle-1",
+      "status": "terminal",
+      "reward": 1.0,
+      "error": null,
+      "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:26:47.416543Z",
+        "finished_at": "2026-11-30T05:26:51.125356Z"
+      },
+      "usage": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "pass",
+        "claim_id": "AUTOMAT-0069",
+        "scientific_criterion": "0.85 <= exact_match_accuracy <= 0.95 (original reference \u00b10.05)",
+        "metrics": {
+          "row_count": 4933,
+          "correct_complete_phase_sets": 4468,
+          "exact_match_accuracy": 0.9057368741131158
+        },
+        "max_torch_numpy_difference": 3.3974647521972656e-06,
+        "scientific_claim_verdict": "numerical_criterion_met",
+        "original_llm_judge_parity": "unmeasured",
+        "curation_eligible": false
+      },
+      "trial_sha256": "73a14e9501e18e789cfa11bbb533b1dd4fc6197d85e9bdb14bac0ebf4697b807",
+      "job_sha256": "1ac2623eaf56c1035a03b4a6695d6e59d10150a749a4f2daa1e5c7ca8bd503af",
+      "task_checksum": "079d6ddfabc28f78973601e51f28b49e607e7cc52cdeb5c809bb7203a7043577",
+      "artifacts": {
+        "app/output/analysis.py": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+        "app/output/predictions.npz": "ad09b64c17b0d4f6b3b7115b323400dd065a01ab23398f4419d84de95eecb497",
+        "app/output/report.md": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+        "app/output/result.json": "8bf2b1f827f817b19236254e84d1acf49dfc1c2ddfbeb4c070c953dca4cdf988",
+        "manifest.json": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38"
+      }
+    },
+    {
+      "task": "automat-0069",
+      "agent": "oracle",
+      "attempt": 2,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/phase2-frozen-runs-v1/tasks/automat-0069",
+        "--agent",
+        "oracle",
+        "--jobs-dir",
+        ".work/phase2-frozen-runs-v1/jobs",
+        "--job-name",
+        "automat-0069-oracle-2",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0069-oracle-2",
+      "status": "terminal",
+      "reward": 1.0,
+      "error": null,
+      "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:27:17.929706Z",
+        "finished_at": "2026-11-30T05:27:20.564896Z"
+      },
+      "usage": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "pass",
+        "claim_id": "AUTOMAT-0069",
+        "scientific_criterion": "0.85 <= exact_match_accuracy <= 0.95 (original reference \u00b10.05)",
+        "metrics": {
+          "row_count": 4933,
+          "correct_complete_phase_sets": 4468,
+          "exact_match_accuracy": 0.9057368741131158
+        },
+        "max_torch_numpy_difference": 3.3974647521972656e-06,
+        "scientific_claim_verdict": "numerical_criterion_met",
+        "original_llm_judge_parity": "unmeasured",
+        "curation_eligible": false
+      },
+      "trial_sha256": "f96b8fb6968d48406e4405014aa1f4514656bb43cebfd4643fee86dfc10fc80e",
+      "job_sha256": "cb51e07c6f690bce6cd2c333f2924690a1b8eea16d1476567055cecce82fa41b",
+      "task_checksum": "079d6ddfabc28f78973601e51f28b49e607e7cc52cdeb5c809bb7203a7043577",
+      "artifacts": {
+        "app/output/analysis.py": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+        "app/output/predictions.npz": "ad09b64c17b0d4f6b3b7115b323400dd065a01ab23398f4419d84de95eecb497",
+        "app/output/report.md": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+        "app/output/result.json": "8bf2b1f827f817b19236254e84d1acf49dfc1c2ddfbeb4c070c953dca4cdf988",
+        "manifest.json": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38"
+      }
+    },
+    {
+      "task": "automat-0069",
+      "agent": "oracle",
+      "attempt": 3,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/phase2-frozen-runs-v1/tasks/automat-0069",
+        "--agent",
+        "oracle",
+        "--jobs-dir",
+        ".work/phase2-frozen-runs-v1/jobs",
+        "--job-name",
+        "automat-0069-oracle-3",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0069-oracle-3",
+      "status": "terminal",
+      "reward": 1.0,
+      "error": null,
+      "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:27:47.633119Z",
+        "finished_at": "2026-11-30T05:27:50.779434Z"
+      },
+      "usage": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "pass",
+        "claim_id": "AUTOMAT-0069",
+        "scientific_criterion": "0.85 <= exact_match_accuracy <= 0.95 (original reference \u00b10.05)",
+        "metrics": {
+          "row_count": 4933,
+          "correct_complete_phase_sets": 4468,
+          "exact_match_accuracy": 0.9057368741131158
+        },
+        "max_torch_numpy_difference": 3.3974647521972656e-06,
+        "scientific_claim_verdict": "numerical_criterion_met",
+        "original_llm_judge_parity": "unmeasured",
+        "curation_eligible": false
+      },
+      "trial_sha256": "79aeab84d9a5d0444f8c77515761a31b3a23303d7436ee5eff3d0b518e2f3321",
+      "job_sha256": "4634db0693bbb0aa6e694b7f844f0d405df07fa4733355fd90f763d93b051282",
+      "task_checksum": "079d6ddfabc28f78973601e51f28b49e607e7cc52cdeb5c809bb7203a7043577",
+      "artifacts": {
+        "app/output/analysis.py": "44e4c9e6f3554a0364797ccedcaea4ec62dabfbd777cadfe9efce14d97bc92ef",
+        "app/output/predictions.npz": "ad09b64c17b0d4f6b3b7115b323400dd065a01ab23398f4419d84de95eecb497",
+        "app/output/report.md": "31c5956273277f13feb6d17491e0ed069679aaf57a0626238c8a279b8a81a0ea",
+        "app/output/result.json": "8bf2b1f827f817b19236254e84d1acf49dfc1c2ddfbeb4c070c953dca4cdf988",
+        "manifest.json": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38"
+      }
+    },
+    {
+      "task": "automat-0069",
+      "agent": "nop",
+      "attempt": 1,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/phase2-frozen-runs-v1/tasks/automat-0069",
+        "--agent",
+        "nop",
+        "--jobs-dir",
+        ".work/phase2-frozen-runs-v1/jobs",
+        "--job-name",
+        "automat-0069-nop-1",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0069-nop-1",
+      "status": "terminal",
+      "reward": 0.0,
+      "error": null,
+      "agent_info": {
+        "name": "nop",
+        "version": "1.0.0",
+        "model_info": null
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:28:17.261264Z",
+        "finished_at": "2026-11-30T05:28:17.263459Z"
+      },
+      "usage": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "fail",
+        "error": "[Errno 2] No such file or directory: '/app/output/predictions.npz'",
+        "curation_eligible": false
+      },
+      "trial_sha256": "9d629e4c1b5855e86bf50b7999756830e587a92eaf5ae31600b2069da896a6fb",
+      "job_sha256": "73f304bec44c0f60aeb77e38980f536a16b47f956cb81c306e59cde61da3e535",
+      "task_checksum": "079d6ddfabc28f78973601e51f28b49e607e7cc52cdeb5c809bb7203a7043577",
+      "artifacts": {
+        "manifest.json": "5ab756efb004765eeaa698d9c687ef36056bc6761239fa66adb0a51f3d2b2637"
+      }
+    },
+    {
+      "task": "automat-0053",
+      "agent": "codex",
+      "attempt": 1,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/phase2-frozen-runs-v1/tasks/automat-0053",
+        "--agent",
+        "codex",
+        "--jobs-dir",
+        ".work/phase2-frozen-runs-v1/jobs",
+        "--job-name",
+        "automat-0053-codex-1",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet",
+        "--model",
+        "openai/gpt-6-astra",
+        "--ak",
+        "version=0.170.0",
+        "--ak",
+        "reasoning_effort=max"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0053-codex-1",
+      "status": "terminal",
+      "reward": 1.0,
+      "error": null,
+      "agent_info": {
+        "name": "codex",
+        "version": "0.170.0",
+        "model_info": {
+          "name": "gpt-6-astra",
+          "provider": "openai"
+        }
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:30:39.499760Z",
+        "finished_at": "2026-11-30T05:35:35.918882Z"
+      },
+      "usage": {
+        "n_input_tokens": 438718,
+        "n_cache_tokens": 385792,
+        "n_output_tokens": 13105,
+        "cost_usd": 1.5703019999999999,
+        "model_usage": {
+          "gpt-6-astra": {
+            "n_input_tokens": 438718,
+            "n_cache_tokens": 385792,
+            "n_output_tokens": 13105,
+            "cost_usd": 1.5703019999999999
+          }
+        },
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "pass",
+        "claim_id": "AUTOMAT-0053",
+        "scientific_criterion": "wercs_r2 < gaussian_r2 on identical FCC test rows",
+        "metrics": {
+          "row_count": 48406,
+          "gaussian_r2": 0.9870420759048602,
+          "wercs_r2": 0.9507638989612361
+        },
+        "max_torch_numpy_difference": 1.3485550880432129e-06,
+        "scientific_claim_verdict": "numerical_criterion_met",
+        "original_llm_judge_parity": "unmeasured",
+        "curation_eligible": false
+      },
+      "trial_sha256": "eea9ac9c47e23fc4331e6d76923ecb9bb02f6af35016341977c1e593b7d4e2f8",
+      "job_sha256": "d10aef9fd37a754f704aeea77fad77ac8477c49a2a5847701fa367ffc2101b9c",
+      "task_checksum": "fda0fd0cdc705f48b28d2ec83c3bc248aa02c62759952ebe13da09f73835ec73",
+      "artifacts": {
+        "app/output/analysis.py": "b68f9c2e84ec0e2991d9aa082bd20af3d7542cfaf7b1705032add5b10ba6d768",
+        "app/output/predictions.npz": "714a0776eff107b9a9bde91b12456afb38a9c4782ee152697195eb6ae2f38ab6",
+        "app/output/report.md": "4c97f390803752e4760b989f918da7239dee0f33f13005c76c254f07d4e238a2",
+        "app/output/result.json": "4f2dca0816773111a36b157627c47b23b31c3865ec217b4c72703cc1027473a6",
+        "manifest.json": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38"
+      }
+    },
+    {
+      "task": "automat-0069",
+      "agent": "codex",
+      "attempt": 1,
+      "command": [
+        "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+        "run",
+        "--path",
+        ".work/phase2-frozen-runs-v1/tasks/automat-0069",
+        "--agent",
+        "codex",
+        "--jobs-dir",
+        ".work/phase2-frozen-runs-v1/jobs",
+        "--job-name",
+        "automat-0069-codex-1",
+        "--n-concurrent",
+        "1",
+        "--artifact",
+        "/app/output",
+        "--quiet",
+        "--model",
+        "openai/gpt-6-astra",
+        "--ak",
+        "version=0.170.0",
+        "--ak",
+        "reasoning_effort=max"
+      ],
+      "exit_code": 0,
+      "job": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-frozen-runs-v1/jobs/automat-0069-codex-1",
+      "status": "terminal",
+      "reward": 1.0,
+      "error": null,
+      "agent_info": {
+        "name": "codex",
+        "version": "0.170.0",
+        "model_info": {
+          "name": "gpt-6-astra",
+          "provider": "openai"
+        }
+      },
+      "agent_execution": {
+        "started_at": "2026-11-30T05:38:32.452874Z",
+        "finished_at": "2026-11-30T05:43:26.103750Z"
+      },
+      "usage": {
+        "n_input_tokens": 433331,
+        "n_cache_tokens": 377472,
+        "n_output_tokens": 12416,
+        "cost_usd": 1.5568620000000002,
+        "model_usage": {
+          "gpt-6-astra": {
+            "n_input_tokens": 433331,
+            "n_cache_tokens": 377472,
+            "n_output_tokens": 12416,
+            "cost_usd": 1.5568620000000002
+          }
+        },
+        "rollout_details": null,
+        "metadata": null
+      },
+      "verification": {
+        "status": "pass",
+        "claim_id": "AUTOMAT-0069",
+        "scientific_criterion": "0.85 <= exact_match_accuracy <= 0.95 (original reference \u00b10.05)",
+        "metrics": {
+          "row_count": 4933,
+          "correct_complete_phase_sets": 4468,
+          "exact_match_accuracy": 0.9057368741131158
+        },
+        "max_torch_numpy_difference": 4.5746564865112305e-06,
+        "scientific_claim_verdict": "numerical_criterion_met",
+        "original_llm_judge_parity": "unmeasured",
+        "curation_eligible": false
+      },
+      "trial_sha256": "1d226fc4e9cfa0aed3a50dfcd2d37c07ed70af56735b46b462c415a6efa5e60a",
+      "job_sha256": "439829953f3cfe3b1a880cd42d035b38fad03575890c2f44ac44e10a2eb97df8",
+      "task_checksum": "079d6ddfabc28f78973601e51f28b49e607e7cc52cdeb5c809bb7203a7043577",
+      "artifacts": {
+        "app/output/analysis.py": "bda200328889d499c0a4afd71025abd202626a9a786d8b7858691c8d4e844acd",
+        "app/output/predictions.npz": "f9867e2dea220533e4d1c00bb60a1694a0bbad6fe62469672a558617141b9816",
+        "app/output/report.md": "b443be895325b0fa3d8004c90e03f4f43941103ee0b18daadc0e8404965c4aa4",
+        "app/output/result.json": "00269c7a977f8e406007e65be85a248b22ada26212383137560dafe616e19afe",
+        "manifest.json": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38"
+      }
+    }
+  ],
+  "curation_eligible": false
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "native_missing_fields": [
+    "released"
+  ],
+  "entry_sha256": "5b669ecc6742842b3dc7ea469a20cec0191f8a187c89b0612982ef8952629f19",
+  "signed_registration_attempted": false,
+  "reason": "Unpublished preview has no truthful release date; rights and operational prerequisites remain unresolved."
+}

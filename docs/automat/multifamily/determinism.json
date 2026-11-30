@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "scope": "fresh second generation from same authorized local source snapshot; not Docker or scientific execution",
+  "frozen_root": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-staged-v2/tasks",
+  "repeat_root": "/Users/yicao/Documents/JHU/harbor-master/.work/phase2-determinism-repeat/tasks",
+  "rows": [
+    {
+      "task_name": "automat-0053",
+      "frozen_digest": "08a055b0b55b43d9333408d084957e0a25dcff99f783ed4b891c4ceef471801c",
+      "regenerated_digest": "08a055b0b55b43d9333408d084957e0a25dcff99f783ed4b891c4ceef471801c",
+      "identical": true
+    },
+    {
+      "task_name": "automat-0069",
+      "frozen_digest": "271e4f7cbde0fe37c3f8b4cb14302473132e4cf32f1ecbf44fb53c2ce1873145",
+      "regenerated_digest": "271e4f7cbde0fe37c3f8b4cb14302473132e4cf32f1ecbf44fb53c2ce1873145",
+      "identical": true
+    }
+  ],
+  "all_identical": true,
+  "network_used_by_adapter": false,
+  "command": "uv run python tools/automat_multifamily.py stage --source-dir .work/AutoMat-data --output-dir .work/phase2-determinism-repeat"
+}

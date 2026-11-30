@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "claim_id": "AUTOMAT-0069",
+  "scientific_criterion": "0.85 <= exact_match_accuracy <= 0.95 (original reference \u00b10.05)",
+  "metrics": {
+    "row_count": 4933,
+    "correct_complete_phase_sets": 4468,
+    "exact_match_accuracy": 0.9057368741131158
+  },
+  "max_torch_numpy_difference": 5.543231964111328e-06,
+  "scientific_claim_verdict": "numerical_criterion_met",
+  "original_llm_judge_parity": "unmeasured",
+  "curation_eligible": false
+}

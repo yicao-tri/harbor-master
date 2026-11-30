@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "checks": [
+    "native actual-training watchdog and unchanged inputs",
+    "checkpoint learning/update/load and byte readback",
+    "anonymous four-file source byte parity",
+    "recovered source-method/evaluator identity",
+    "full-run scientific HOLD enforced"
+  ],
+  "harbor_longrun_qualified": false,
+  "scientific_claim_accepted": false
+}

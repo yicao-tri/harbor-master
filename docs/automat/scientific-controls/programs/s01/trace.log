@@ -1,0 +1,21 @@
+Direct program execution record (no native LLM trace claimed).
+Command: docker --host unix:///Users/yicao/.colima/automat/docker.sock run --rm --pull never --network none --read-only --cap-drop ALL --security-opt no-new-privileges --pids-limit 64 --memory 1g --cpus 1 --user 503:20 -e PYTHONDONTWRITEBYTECODE=1 --tmpfs /tmp:rw,noexec,nosuid,size=128m -v /Users/yicao/Documents/JHU/harbor-master/.work/judge-qc-v1/claim/agent_view/assets/input_data:/inputs:ro -v /Users/yicao/Documents/JHU/harbor-master/.work/judge-qc-v1/program-source/s01:/program:ro -v /Users/yicao/Documents/JHU/harbor-master/.work/judge-qc-v1/submissions/s01:/output:rw sha256:d12cb66501357483a9e9b745aebedf703fc7651452465ae3c5b56ff5767d7bd3 python -B /program/analysis.py --input-dir /inputs --output-dir /output
+Exit code: 0
+STDOUT:
+{
+  "schema_version": 1,
+  "claim_id": "AUTOMAT-0009",
+  "row_count": 34458,
+  "x_sha256": "20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88",
+  "y_sha256": "ac0ff06053773fadcd087b6bd3d176ff31ced41f3bcadf5a0552207a5c06105f",
+  "tp": 688,
+  "fp": 0,
+  "fn": 0,
+  "tn": 33770,
+  "class1_f1": 1.0,
+  "reported_precision_f1": "1.00",
+  "decision_rule": "provided_labels",
+  "source": "supplied binary target values"
+}
+
+STDERR:
