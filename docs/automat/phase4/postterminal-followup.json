@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "started_at_utc": "2026-11-30T21:07:10.461079+00:00",
+  "pid": 29334,
+  "source_job_id": "2392017",
+  "terminal_job_id": "2392018",
+  "checkpoint_audit_job_id": "2395520",
+  "plan_sha256": "1fc760231d4fd978a9f971f750d48b1691ceed33217f586698e3e0db6fad07f0",
+  "driver_sha256": "f66ffbc539869f83d6d1b82f48d803f5a104a16c7006c6763932367aa19411db",
+  "plan_path": "/Users/yicao/Documents/JHU/harbor-master/.work/phase4-runtime-v1/plan.json",
+  "output_root": "/Users/yicao/Documents/JHU/harbor-master/.work/phase4-postterminal-results-v1",
+  "bounded_seconds": 259200,
+  "poll_seconds": 60,
+  "frozen_local_files": {
+    "/Users/yicao/Documents/JHU/harbor-master/.work/phase4-runtime-v1/evaluator.py": "6a085d334020562503d6a19446b9a3906fea589e7824064563b4b5dfa7178921",
+    "/Users/yicao/Documents/JHU/harbor-master/.work/phase4-runtime-v1/Eval.ipynb": "ab8d54118f3cbff7845dfabcd516ac9187b0556d0ec05e55b0087929edaec02a",
+    "/Users/yicao/Documents/JHU/harbor-master/.work/phase4-runtime-v1/source-submission.json": "c1d87384435d4f83b70b9f2700018c0583c6fbf543fab9610fcf599b69156a55",
+    "/Users/yicao/Documents/JHU/harbor-master/.work/phase4-runtime-v1/source-contract.json": "3a5f573b4b54a76f91d257acb4dd3cda58bb8e0c6f44a1ff73c01532129fb153",
+    "/Users/yicao/Documents/JHU/harbor-master/.work/phase4-runtime-v1/checkpoint-contract.json": "7e1f09465d7403fe6774aa2accfadfcc240122cff4d259047a54b89646f1f37b",
+    "/Users/yicao/Documents/JHU/harbor-master/.work/phase4-runtime-v1/checkpoint-submission.json": "566429ed977ebbc4d5e18c011531f5a4af5944969d5e1e639fec63d4cabc5441"
+  },
+  "mode": "One bounded postterminal independent evaluator/checkpoint audit chain, no training and no automatic Git/PR publication",
+  "original_rmse_claim_status": "HOLD",
+  "source_training_complete": false
+}

@@ -1,0 +1,21 @@
+# Phase4: current full-run check and independent terminal audits
+
+**2392017 is still RUNNING;2392018 is PENDING on its dependency. There is no completed full-run scientific result.** The [read-only accounting snapshot](live-accounting.txt) observed03:24:40 source elapsed time. [Live status](live-status.json) distinguishes the written snapshot from future terminal outcomes. No training retry, source modification, cancellation or memory increase was performed.
+
+## What is established now
+
+[The completeness audit](completeness-audit.md) binds source/contract/script hashes and the active local collector. The buffered source log exposes3662epoch records: two full folds and third-fold0–661. The1500checkpoint names are **first-fold only**, not proof of all ten folds. Full final loss/post-analysis arrays and final receipts do not yet exist. A constant1505-file/1.78GB output inventory after fold0 is expected from the original source's write policy, while CPU use continues.
+
+[The checkpoint/resource report](checkpoint-report.md) records MaxRSS8,344,928KiB (~7.96GiB,99.48% of8GiB). It is a risk, not an observed OOM. Non-detached prediction graphs are a plausible contributor, not a proved cause. The short pilot did not establish a multi-fold peak bound. The pending terminal request1CPU/4GiB is normalized to2CPUs consistently with med's4000MiB/CPU ceiling; actual terminal accounting must supersede the initial requested-resource estimate. Neither resource issue is a scientific RMSE verdict.
+
+## Independent verification scheduled after terminal
+
+The [new read-only audit submission](checkpoint-audit-submission.json) queues **2395520** with `afterany:2392018`:2CPU/4GiB, at most10minutes, no requeue, no training. Its [actual frozen contract](checkpoint-run-contract.json) is separate from the prepared design. It reads an unchanged copy of the real pre-release submission record in a new audit root; it does not invent a historical producer launch receipt or write into active science outputs. After both original jobs are terminal, it checks receipt/job/hash lineage and, only for a successful complete source gate, rehashes and weights-only loads first-fold checkpoints0,1499and the author-selected epoch. Finite tensors and nonzero learned-parameter change establish load/readback, not resumed-training or all-fold trajectory equivalence. Failed/censored/incomplete runs remain unavailable or require review.
+
+[The independent evaluator](evaluator-audit.md) will consume only the atomic frozen collection, replay the unchanged scientific NumPy AST prefix (plots/prints explicitly excluded), compare all six Avg/SD values and the exact first validation-minimum epoch, and independently check square-root/display diagnostics. It is not a new training run or an independent human scientific review. The original RMSE claim remains **HOLD** even if numerical checks later pass.
+
+[The bounded post-terminal chain](postterminal-followup.json) is running locally in addition to the existing collector. It freezes validator/notebook/submission/contracts and NumPy2.4.2 interpreter provenance, waits for actual terminal files, invokes the independent evaluator and retrieves the independent checkpoint receipt. It writes a combined summary under `.work/phase4-postterminal-results-v1/`; no Git/PR update or scientific retry runs automatically. The frozen plan SHA is logged in startup and terminal summaries. Both local collection stages require this Mac to be online before their bounded deadlines; remote terminal/audit jobs retain their receipts independently.
+
+## Validation and remaining result boundary
+
+[Twenty targeted tests](test-verification.json) passed with pinned NumPy2.4.2. Synthetic fixtures test lineage/hash rejection, statistics, success/review/timeout orchestration and scientific HOLD; they are not results from2392017. Until actual terminal artifacts exist, evaluator consistency and independent checkpoint recovery remain **PENDING**. Once available, inspect the combined summary and raw bound receipts before updating completed conclusions in PR1. Source-author metric/rights clarification, signed curation membership, provider/store access and human selection remain separate admission gates.

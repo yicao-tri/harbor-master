@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "submitted_at_utc": "2026-11-30T21:06:24.163224+00:00",
+  "host": "skipjack",
+  "remote_audit_root": "/home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261130-0005-independent-audit-v1",
+  "source_job_id": "2392017",
+  "terminal_job_id": "2392018",
+  "dependency": "afterany:2392018",
+  "contract_sha256": "7e1f09465d7403fe6774aa2accfadfcc240122cff4d259047a54b89646f1f37b",
+  "script_sha256": "04ae03a8f6bbb2a76a5a04708fac065cfa5844bea4bd15cd8f7475a3e2f6d3b5",
+  "producer_commit": "b659d016041649911190d134dea2cdd899ed9075",
+  "request": {
+    "account": "pclancy3_dualx",
+    "allocated_cpu_hours_max": 0.3333333333333333,
+    "cpus": 2,
+    "gpu_count": 0,
+    "memory_gib": 4,
+    "partition": "med",
+    "requeue": false,
+    "seconds_max": 600
+  },
+  "source_mutations_performed": false,
+  "training_submitted": false,
+  "original_rmse_claim_status": "HOLD",
+  "scheduler_stdout": "2395520\n",
+  "audit_job_id": "2395520",
+  "state": "submitted_waiting_dependency"
+}

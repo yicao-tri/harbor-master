@@ -1,5 +1,14 @@
 # Current AutoMat → Harbor-Master state
 
+## Phase4 update — 2026-11-30
+
+Project identity remains **yicao-elina**, branch `yicao`. Source job **2392017 remains RUNNING** (observed03:24:40), terminal validator **2392018 PENDING**; no full loss matrix/evaluator result yet. The visible log contains3662epochs, and1500checkpoint names cover only the first fold. MaxRSS~7.96GiB is near the8GiB allocation; no OOM observed. Requested-versus-normalized terminal CPU accounting is documented for final reconciliation.
+
+Independent read-only checkpoint job **2395520** is now queued after2392018. A frozen local post-terminal chain will run the independent NumPy evaluator and collect the checkpoint audit after actual completion. **Actual independent numerical/checkpoint verification is still PENDING**, not a completed result. [Phase4 report, status and receipts](phase4/README.md) include20targeted synthetic tests, provenance checks and the failure/unavailable boundaries. No science resubmission or active-source change was made. Original scientific RMSE claim and formal curation remain **HOLD / not admitted**.
+
+## Earlier phase milestones (retained history)
+
+
 Date: **2026-11-30** (America/Los_Angeles). Branch: `yicao`. Project GitHub identity: **yicao-elina**.
 
 ## Phase3 current milestone
