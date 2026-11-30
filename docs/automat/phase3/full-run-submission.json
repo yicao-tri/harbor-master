@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "host": "skipjack",
+  "remote_root": "/home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261130-0005-code-mse-v1",
+  "scope": "explicit_code_reported_mse_variant",
+  "original_rmse_claim_status": "HOLD",
+  "formal_curation_eligible": false,
+  "source_producer_commit": "3dab1bd205b98d244b622c1d434328cb426248ad",
+  "contract_sha256": "3a5f573b4b54a76f91d257acb4dd3cda58bb8e0c6f44a1ff73c01532129fb153",
+  "submitted_at_utc": "2026-11-30T17:42:31.063926+00:00",
+  "phase": "released_to_scheduler",
+  "source_job_id": "2392017",
+  "terminal_job_id": "2392018",
+  "released_at_utc": "2026-11-30T17:42:36.882748+00:00",
+  "initial_scheduler_snapshot": "2392018|PENDING|(Dependency)|N/A\n2392017|PENDING|(None)|N/A\n"
+}

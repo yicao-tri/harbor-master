@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "storage_admission": {
+    "remote_root": "/home/jhu/ycao73/scratch_pclancy3/yi/automat-harbor/20261130-0005-code-mse-v1",
+    "available_bytes": 6262364839936,
+    "total_bytes": 10000000000000,
+    "reserve_fraction": 0.6262364839936,
+    "source_symlink_target": "/weka/scratch/jhu/pclancy3/yi/automat-harbor/20261129-0005-longrun-v1/source",
+    "new_root_created": true,
+    "science_submitted": false
+  },
+  "local_full_preflight": "passed",
+  "remote_code_and_runtime_preflight": "passed",
+  "scheduler_test_only_exit": 0,
+  "runtime_versions": "matched qualified pilot versions",
+  "private_command_snapshot": ".work/phase3-fullrun-launch/preflight-executed.sh",
+  "stdout_sha256": "d7afe0e8179dee398c6f8892a65387415cd74f07b033303e5d1c33a2f6627cf0",
+  "stderr_sha256": "4a7b8a3428fbb407c7086543e8f2c94a90110f5804a42f80f3530e23af502697",
+  "operational_note": "Initial remote login preflight read/hash checked ~118.5MB scientific input arrays; no training or data mutation ran on login. Before release, only code/contract metadata were checked on login. Main train and all further bulk verification/postprocessing run inside bounded Slurm allocations. The Yi-prefix AGENTS storage rule explicitly scopes canonical RSI checkouts; this AutoMat sibling adopts its conservative placement/execution practice without claiming it was an AutoMat-specific policy.",
+  "source_reclamation_performed": false,
+  "source_or_array_redistribution": false
+}

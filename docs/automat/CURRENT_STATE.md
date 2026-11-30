@@ -1,5 +1,20 @@
 # Current AutoMat → Harbor-Master state
 
+Date: **2026-11-30** (America/Los_Angeles). Branch: `yicao`. Project GitHub identity: **yicao-elina**.
+
+## Phase3 current milestone
+
+The0005 conflict has been traced to source code: its reported quantity is **MSE**, with training measured on the final train-mode minibatch; it is not full-training eval-mode RMSE. The original scientific RMSE claim remains **HOLD**. A distinct code-reported-MSE experiment preserves the unchanged1,500epoch×10fold source schedule and treats author-NumPy parity, lifecycle completion and displayed-number diagnostics separately.
+
+Full native Slurm source job **2392017 is RUNNING**, with durable `afterany` terminal validator **2392018** and one bounded local collector. The source run is capped at4CPU/8GiB/24hours, not yet complete. [Phase3 evidence and current receipts](phase3/README.md) include the metric decision, audited source/producer hashes, tests and actual submission. The source-method snapshot is commit `3dab1bd205b98d244b622c1d434328cb426248ad`; later local commits record operational handoff only.
+
+A real anonymous **full native author archive** now passes sandbox adapter generation twice with the same three task digests as the earlier sparse checkout. Formal native curation remains blocked by contributor membership, explicit runtime provider/store credentials and permission, an actually released/rights-reviewed task version, and human selection/scientific review. See [the responsibility/command checklist](phase3/CURATION_ACTIONS.md). Original gated/LLM AutoMat and the distinct public-source preview retain their truthful identities. The24-hour source qualification does not waive the index's30-minute oracle/four-hour agent limits.
+
+The latest implementation verification is287full-suite passes plus23final targeted passes after a transport-only fix/new regression, with agent-assisted cross-review. No author clarification, collaborator personal review, formal index acceptance or completed conference study is inferred. Raw source data, checkpoints and native traces remain outside Git. [Private index PR #1](https://github.com/Open-SSI/index/pull/1) is the intake review candidate; phase-specific Git/source manifests are snapshots of their recorded commits, not promises that CURRENT_STATE never changes.
+
+## Retained Phase2 handoff (historical state as of2026-11-29)
+
+
 Date: 2026-11-29 (America/Los_Angeles). Branch: `yicao`. Owner: Yi Cao. **Phase2 selected-task checks, bounded lifecycle qualification and the real target-index preflight are recorded; formal curation admission and publication readiness are not achieved.** Phase1 references are source `5784c60` and evidence `4d97171`; phase2 records exact per-run code, data, image and output hashes in its contracts/receipts.
 
 ## Completed evidence

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-11-30T17:44:20.007905+00:00",
+  "host": "skipjack",
+  "source_job_id": "2392017",
+  "source_state": "RUNNING",
+  "source_node": "csr059",
+  "scheduler_start_raw": "2026-11-30T12:43:02",
+  "scheduler_timezone": "cluster raw time; not presented as client local time",
+  "terminal_job_id": "2392018",
+  "terminal_state": "PENDING(Dependency)",
+  "scientific_result_available": false,
+  "original_rmse_claim_status": "HOLD",
+  "collector_pid": 31239
+}
