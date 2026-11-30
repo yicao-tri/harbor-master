@@ -26,3 +26,8 @@ The frozen [full-run contract](full-run-contract.json) binds committed producer 
 [Preflight](full-run-preflight.json) records runtime/source/resource checks and the login-hash operational note. The scratch mount reported6,262,364,839,936available bytes of10,000,000,000,000 (62.62%), above the20% reserve. Quota information remains unreported; no retention/reclamation or S3 migration is performed.
 
 [The collector receipt](full-run-watch.json) records PID31239 and a single72-hour bounded quiet watcher, including queue allowance. The prototype design's25-hour watch default was extended **before submission** after the scheduler test predicted a later queue start; scientific limits and metrics are unchanged. Remote afterany validation operates independently if this Mac is offline. On terminal completion, the watcher collects compact receipts and the loss matrix into `.work/phase3-fullrun-watch-v1/collected`, verifies hashes and preserves all negative/censored states. Collection is not an automatic PR publication or an original RMSE verdict. A later final-status readback must precede reporting completed numerical outcomes.
+
+
+## Verified private intake update
+
+[Open-SSI/index PR #1](https://github.com/Open-SSI/index/pull/1) was updated as `yicao-elina`, head `yicao` → `main`, verified commit `50f8939e1181ad974facdf4a7fdae9e9d6a70491`. The complete paginated257-file response matches the local review diff and changes only the two adapters and the proposal subtree. [The update receipt](index-pr-update.json) records the actual remote identity/head/body/file verification. It remains a draft intake proposal; no owner/contributor/protocol/accepted ledger path changes.
