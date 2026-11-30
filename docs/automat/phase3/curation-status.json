@@ -1,0 +1,211 @@
+{
+  "audited_at": "2026-11-30T17:21:40.492834+00:00",
+  "github_login": "yicao-elina",
+  "files": {
+    "protocol.toml": {
+      "git_blob": "1f1bd233035471482a285b2ceae7bd7957c53513",
+      "sha256": "d35ad389a266440abe0f9131bfb30a670fe55f4add9e992db0719b1d99c88056",
+      "matches_local": true
+    },
+    "contributors.toml": {
+      "git_blob": "1fc03416589cb72c6facf37b0f06c0a71eaca078",
+      "sha256": "ff5341f4d1c7349b16d51e186e5bf886c10b7bd40fb325dd1e6892987157fc97",
+      "matches_local": true
+    },
+    "about.toml": {
+      "git_blob": "8dbb18eebc17254a32ce17346e6ef7e2c2630e57",
+      "sha256": "983faa6989bb7e833a47f9d9277da8ac46da64080929ba3dc1b0dd27c7fdc56e",
+      "matches_local": true
+    }
+  },
+  "credential_presence": {
+    "OPENROUTER_API_KEY": false,
+    "ANTHROPIC_API_KEY": false,
+    "CLAUDE_CODE_OAUTH_TOKEN": false,
+    "OPENAI_API_KEY": false,
+    "HF_TOKEN": false
+  },
+  "codex_signin_file_exists": true,
+  "doctor_rows": [
+    [
+      "decision tier",
+      "OPENROUTER_API_KEY",
+      false,
+      "openrouter: typesafe/jev-1.14"
+    ],
+    [
+      "worker tier",
+      "ANTHROPIC_API_KEY or CLAUDE_CODE_OAUTH_TOKEN",
+      false,
+      "claude-agent-sdk: claude-sonnet-5-5"
+    ],
+    [
+      "frontier tier",
+      "ANTHROPIC_API_KEY or CLAUDE_CODE_OAUTH_TOKEN",
+      false,
+      "claude-agent-sdk: claude-opus-5-5"
+    ],
+    [
+      "difficulty suite",
+      "ANTHROPIC_API_KEY or CLAUDE_CODE_OAUTH_TOKEN",
+      false,
+      "claude-code: claude-fable-5-1"
+    ],
+    [
+      "difficulty suite",
+      "OPENAI_API_KEY or CODEX_AUTH_JSON_PATH",
+      true,
+      "codex: gpt-6-astra"
+    ],
+    [
+      "task store",
+      "HF_TOKEN",
+      false,
+      "Open-SSI/index-store"
+    ]
+  ],
+  "identity": {
+    "exists": true,
+    "github": "yicao-elina",
+    "public_key_sha256": "579257d6a9a4530b2e4b7793a996a9beb5ef640e62045daa55aa0e469bd68dbe"
+  },
+  "may_add": {
+    "ok": false,
+    "error_class": "AddError",
+    "http_status": null
+  },
+  "cached_hf_whoami": {
+    "ok": true
+  },
+  "cached_hf_store_read": {
+    "ok": false,
+    "error_class": "RepositoryNotFoundError",
+    "http_status": 404
+  },
+  "cached_hf_store_write_auth_check": {
+    "ok": false,
+    "error_class": "RepositoryNotFoundError",
+    "http_status": 404
+  },
+  "runtime_hf_store_write_auth_check": {
+    "executed": false,
+    "reason": "HF_TOKEN absent; native writable store construction refuses cached-only credential"
+  },
+  "openrouter_readonly_key_probe": {
+    "executed": false,
+    "reason": "credential absent"
+  },
+  "pr": {
+    "html_url": "https://github.com/Open-SSI/index/pull/1",
+    "title": "Propose AutoMat adapters and scientific qualification evidence for curation",
+    "state": "open",
+    "draft": true,
+    "updated_at": "2026-11-30T06:15:27Z",
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "head": "9df9cf997fb6bb539bface86b5e7195c7d19af69",
+    "base": "48ad66c980411305e6163dc699b9a970239df574"
+  },
+  "live_main": "48ad66c980411305e6163dc699b9a970239df574",
+  "comments": {
+    "issues/1/comments": 0,
+    "pulls/1/reviews": 0,
+    "pulls/1/comments": 0
+  },
+  "check_runs": 0,
+  "status": {
+    "state": "pending",
+    "statuses": [],
+    "total_count": 0
+  },
+  "schema_version": 1,
+  "scope": "Agent-assisted read-only admission/workflow audit; not human scientific sign-off or formal curation",
+  "formal_curation_ready": false,
+  "remote_mutations_performed": false,
+  "remote_refs_changed_during_audit": false,
+  "contributors": [
+    {
+      "github": "Yibo-Wen",
+      "role": "owner"
+    },
+    {
+      "github": "a10v",
+      "role": "lead"
+    }
+  ],
+  "yi_registered": false,
+  "checks_interpretation": "No check runs, status contexts, workflow runs or reviews observed. pending with zero contexts is not a failing CI verdict, nor acceptance.",
+  "native_policy": {
+    "upstream_reported_pass_rate_triage_max": 0.4,
+    "native_difficulty_max_pass_rate": 0.5,
+    "native_difficulty_trials_per_agent": 3,
+    "native_difficulty_suite_agents": 2,
+    "native_difficulty_max_valid_slots": 6,
+    "early_stop": true,
+    "cheap_solve_separate": true,
+    "allow_llm_judge_verifier": false,
+    "max_build_seconds": 600,
+    "max_verifier_seconds": 300,
+    "released_after": "2025-06-01",
+    "selection": {
+      "top_k": 24,
+      "max_fraction": 0.33,
+      "preview_task_count": 3,
+      "default_cap": 1,
+      "rounding": "min(n,max(1,min(top_k,ceil(max_fraction*n))))",
+      "require_brief": true,
+      "require_human_signoff": true,
+      "brief_role": "any contributor; owner/lead review recommended",
+      "explicit_task_list_behavior": "fraction becomes 1.0 for person-selected tasks; disclose targeted selection"
+    }
+  },
+  "variants": {
+    "original_automat": {
+      "access": "gated",
+      "grading": "llm_judge",
+      "target_policy_compatible": false,
+      "blockers": [
+        "public-only source rule",
+        "LLM-judge verifier prohibited"
+      ]
+    },
+    "public_source_preview": {
+      "scope": "new public-source reconstruction, not original benchmark",
+      "source_repository": "https://github.com/ashargh1/LLM",
+      "source_commit": "99d0788bbf4fde4e52201e0a633fcd8c758c38ed",
+      "anonymous_source_available": true,
+      "released": "",
+      "paper": "none",
+      "license": "unspecified-author-assets",
+      "asset_redistribution_rights": "not_established",
+      "production_ready": false,
+      "curation_eligible": false,
+      "native_registration_complete": false,
+      "blockers": [
+        "unpublished preview: required released field empty",
+        "source-author rights/reuse clarification",
+        "human scientific task review and new approved version",
+        "contributor registration",
+        "decision/Claude/store credentials and store permission",
+        "native checks, difficulty and selection/signoff not completed"
+      ]
+    }
+  },
+  "adapter": {
+    "structure_problems": [],
+    "existing_sandbox_receipt": "docs/automat/public-source/adapter-check.json",
+    "existing_sandbox_receipt_sha256": "bcf9ff61ca431aa17ac4c093b2e36e0c27fcf60423300788627a617ea5daf23c",
+    "evidence_scope": "Actual native sandbox check against pinned sparse author checkout; not full source-archive execution",
+    "source_archive_compatibility": "Native fetch writes .hm-pinned. Adapter validates that pin plus required notebook/checkpoint full SHA256 or LFS OID/size; no Git subprocess/network in adapter. Full archive not executed in this audit.",
+    "bundled_author_assets": false,
+    "generated_task_assets": "Docker downloads anonymous pinned public URLs during build; copying code-only tasks does not establish asset redistribution rights"
+  },
+  "audit_limits": [
+    "Credential presence does not establish valid provider/model access; no paid inference performed.",
+    "Store HTTP404 cannot distinguish nonexistent repository from missing visibility.",
+    "Cached HF credential accepted by whoami is not native runtime HF_TOKEN.",
+    "No native hm command run inside real index: need_workspace can initialize files and synchronize/publish.",
+    "No complete archive fetch or new Docker/science/model run.",
+    "No acceptance, release date, human signoff or ownership change inferred from draft PR."
+  ]
+}

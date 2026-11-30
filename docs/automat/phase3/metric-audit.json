@@ -1,0 +1,117 @@
+{
+  "archive_search": {
+    "CNN_Accuracy_fold1_npy_history": [],
+    "CNN_Accuracy_npy_history": [],
+    "path_2_files": [
+      "2/Eval.ipynb",
+      "2/MLP.ipynb",
+      "2/xlo.npy",
+      "2/xlo_test.npy",
+      "2/ylo.npy",
+      "2/ylo_test.npy"
+    ],
+    "receipts": {
+      "author-branches.json": "71822dc125fe6295ece7e078769e61d76f0489bcbc58512230774e04db110699",
+      "author-tree.json": "c961438d54aeea4b90f85e1e0cee05b91c8d600084924c46a60c96fb4a2ec0f7",
+      "history-CNN_Accuracy.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "history-CNN_Accuracy_fold1.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    "scope": "pinned main recursive tree and targeted main path histories only; not all author storage",
+    "tree_entries": 71,
+    "tree_truncated": false
+  },
+  "audit_type": "source_forensics_no_training_or_model_inference",
+  "author_execution": {
+    "aggregation": "numpy.mean and numpy.std(ddof=0) across ten folds at same epoch",
+    "batch_size": 1000,
+    "column_order_per_fold": [
+      "training_final_minibatch_pre_update_train_mode",
+      "validation_full_fold_post_update_eval_mode",
+      "test_full_fixed_set_post_update_eval_mode"
+    ],
+    "epochs": 1500,
+    "features": 35,
+    "final_training_minibatch_rows": [
+      1112,
+      1113
+    ],
+    "fixed_test_rows": 34458,
+    "folds": 10,
+    "loss": "torch.nn.MSELoss default mean; no square root",
+    "numpy_seed": 123456,
+    "optimizer": "torch.optim.AdamW",
+    "selection": "first numpy.argmin of mean ten validation MSE values",
+    "split_seed": 1,
+    "stored_shape": [
+      1500,
+      30
+    ],
+    "targets": 8,
+    "torch_seed": 123456,
+    "training_pool_rows": 310125
+  },
+  "canonical_training_claim": {
+    "label": "RMSE",
+    "mean": 0.00044,
+    "sd": 5.4e-05
+  },
+  "date": "2026-11-30",
+  "paper_v2_page12": {
+    "epoch_printed": 1406,
+    "label": "RMSE",
+    "test_mean": 0.00089,
+    "test_sd": 5.86e-05,
+    "training_mean": 0.00044,
+    "training_sd": 5.36e-05,
+    "validation_mean": 0.00084,
+    "validation_sd": 7.18e-05
+  },
+  "parent_cross_review": {
+    "decision": "scientifically coherent two-track design",
+    "metric_producer": "correct independently implemented statistic and nonlinear-aggregation labels; actual author NumPy parity must be separate mandatory gate",
+    "numeric_only_parity_atol": 1e-15,
+    "numeric_only_parity_rtol": 1e-12,
+    "remaining_condition": "No original RMSE verdict or author confirmation may be inferred from source completion or displayed-number agreement.",
+    "require_exact_selected_epoch": true,
+    "tests_reviewed": 8
+  },
+  "recommendation": {
+    "admit": "one prespecified full unchanged source schedule for execution and code-evaluation qualification only",
+    "display_comparison": "secondary newly defined exact formatted precision diagnostic, never original reward/tolerance",
+    "formal_curation_eligible": false,
+    "new_scope": "explicit_code_reported_mse_variant",
+    "original_rmse_claim": "HOLD; author/domain clarification required"
+  },
+  "schema_version": 1,
+  "source_commit": "8c7dbb5ffcf986cc7db088f86fd840c755ad4f56",
+  "source_files": {
+    ".work/AutoMat-data/claims/AUTOMAT-0005/agent_view/claim.txt": {
+      "sha256": "94fbf1b08a5dc10a2a473830ac2822f8a5e14e650ecdd38f147c68583dbc8908"
+    },
+    ".work/AutoMat-data/claims/AUTOMAT-0005/reference/reproduction.txt": {
+      "sha256": "1cf9af0c2c993a3a3e6d919fb89c88a9b48d2e5accab7a3512ffb95ce6205b74"
+    },
+    ".work/automat-0005-upstream/Eval.ipynb": {
+      "saved_output_count": 0,
+      "sha256": "ab8d54118f3cbff7845dfabcd516ac9187b0556d0ec05e55b0087929edaec02a",
+      "sqrt_call_count": 0
+    },
+    ".work/automat-0005-upstream/MLP.ipynb": {
+      "saved_output_count": 0,
+      "sha256": "397bdbad6a445626a48dac914dc2a538dd11caeef8411d17f9568fef52a6e5d5",
+      "sqrt_call_count": 0
+    },
+    ".work/papers/2410.14614v2.pdf": {
+      "sha256": "324a7d835f78ebb066ae5a8fad55966e8769797d9a8f147651d9a02432c2a4b7"
+    }
+  },
+  "visual_qa": {
+    "inspected_physical_pdf_pages": [
+      11,
+      12,
+      14,
+      41
+    ],
+    "page_41_matches_final_Table_S2_row": true
+  }
+}

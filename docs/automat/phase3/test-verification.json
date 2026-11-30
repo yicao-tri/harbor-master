@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-11-30T17:38:50.958549+00:00",
+  "full_suite": {
+    "command": "uv run --with numpy==2.2.6 pytest -q --basetemp=/tmp/hm-phase3-final --junitxml=.work/phase3-final-tests.xml",
+    "note": "Full suite before final transport-only SSH255 fix and its one additional regression test",
+    "tests": 287,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "junit_sha256": "e879e5a06d2c135159d85cbc6c37ceca08684ea4ef7db70f7253fbed9deed89a",
+    "log_sha256": "39f7ed4dda8be7b14039a6b69b6086fa6b7678fc925b97bda18b50b70b61cbbc"
+  },
+  "final_targeted": {
+    "command": "uv run pytest -q tests/test_automat_phase3_longrun.py tests/test_automat_phase3_metrics.py --junitxml=.work/phase3-final-targeted.xml",
+    "tests": 23,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "junit_sha256": "80b6efbef66b073be9c88d5c39d69b075b3abc6378757fc4c9ebd294deaccd9e",
+    "log_sha256": "3932da0a2e0d110b41aae3d27cd2b3032142f03e2520262df9f1664c40d49b2f"
+  },
+  "frozen_producer_sha256": {
+    "tools/automat_phase3_longrun.py": "7d720924214ce6686e89bcfe858b69b8069267f679f96ae75773700a1908864a",
+    "tools/automat_phase3_metrics.py": "87842f9ab54fd965d9b5db44e50bd71d394c1a5b7bc04e6344ddbdd7cc77054d",
+    "tools/automat_longrun.py": "b4512f24d2b86c29677a1a61538d6aff16d6966c61945f99bd4642fcb27d0d2a",
+    "tools/automat_longrun_full.py": "d2769c6392984bfbe1eea72dbac6f9ed4658f0a52e77707dc7e93bb72b1c2e9d"
+  },
+  "scientific_acceptance": false
+}
