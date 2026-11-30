@@ -1,0 +1,76 @@
+{
+  "agent_execution": {
+    "finished_at": "2026-11-30T04:58:24.117657Z",
+    "started_at": "2026-11-30T04:54:25.632858Z"
+  },
+  "agent_execution_seconds": 238.484799,
+  "agent_info": {
+    "model_info": {
+      "name": "gpt-6-astra",
+      "provider": "openai"
+    },
+    "name": "codex",
+    "version": "0.170.0"
+  },
+  "artifact_sha256": {
+    "app/output/analysis.py": "eaa02da7fb3a1be65b1740e166e351a9d57b9ead8ceff5c331942d072024c428",
+    "app/output/model.json": "a3775dcc080e2ee9ab9a3a3a60577713ae6024990f189a84a0548054ee1f98b5",
+    "app/output/predictions.csv": "73bb82101cb3cc21985e67ddc46e13cffcc0a8de6a3097ebc4b56494a02990f2",
+    "app/output/report.md": "0bcf6d34e1cfca1ebdf5549c5729cf91539b757bdd29b2964e3ffadfd8cb793b",
+    "app/output/result.json": "d896abf3a848e3e421cd90e81ecc9c6651f244234e18fff5cd43d811109fa32c",
+    "manifest.json": "5b03a79d2f9885034f73a5dece31cc25ece6800dddbe5f70978545fa7e820a38"
+  },
+  "configuration_sha256": "224b718c2f66cbad6f822552d76bc0c00d0399ffdfd4b8b14f0bafff96987d1c",
+  "contract_sha256": "f965717a872d822314e14c6d7bb17510f36ffe56c8a48a6b326a113f72eb96d3",
+  "cost_interpretation": "Harbor-reported price estimate, not a verified subscription charge",
+  "curation_eligible": false,
+  "exception": null,
+  "inference_boundary": "Not an estimate of model success rate or original AutoMat difficulty",
+  "job_result_sha256": "08204f1e9330112c91ab6389ee9282bf7729b85bc5d6a6bf5586bb976d5ffa36",
+  "launch_receipt_sha256": "064c23516f7c15e304c2124639dc7764325588d3592118fee3d1897ce17cb29e",
+  "private_raw_root": "/Users/yicao/Documents/JHU/harbor-master/.work/agent-jobs/automat-0009-codex-pilot-v1",
+  "reward": 1.0,
+  "schema_version": 1,
+  "scope": "single task single attempt feasibility",
+  "task_checksum": "d74b36a6750c3049821c1220b20ee805b26b11dba4b67cae2be7cfd7285956fb",
+  "trace_sha256": {
+    "agent/codex.txt": "196623390dc1713a22e21ee5bc0ebcde964124532ab13a11a9429d8f11099b0a",
+    "agent/images/codex_8f35aa2ab897a28f.png": "8f35aa2ab897a28f8daa1dc6c8a6b344e5a55efb9a8f6dc21b40bbedfe1f3ec8",
+    "agent/sessions/2026/11/30/rollout-2026-11-30T04-54-28-01a22acd-ec3e-7392-bd25-89dc19144c1b.jsonl": "82b7cf011ee3feade49baf58f7ed40995e20034754aedea6a93953f0a8cf5e68",
+    "agent/trajectory.json": "af266d5c7cdc83a04b97603f5e3e5fea29cfaef7459625278180206843b6f5e8"
+  },
+  "trial_result_sha256": "14a64253c24c6fb8530dd9ae8091a56281dab00d5e3f7746378a03d39e60c235",
+  "usage": {
+    "cost_usd": 1.214508,
+    "metadata": null,
+    "model_usage": {
+      "gpt-6-astra": {
+        "cost_usd": 1.214508,
+        "n_cache_tokens": 276608,
+        "n_input_tokens": 319648,
+        "n_output_tokens": 10150
+      }
+    },
+    "n_cache_tokens": 276608,
+    "n_input_tokens": 319648,
+    "n_output_tokens": 10150,
+    "rollout_details": null
+  },
+  "verification": {
+    "class1_f1": 0.7167854828256643,
+    "curation_eligible": false,
+    "fn": 135,
+    "fp": 302,
+    "minimum_absolute_margin": 0.00041529152405672676,
+    "original_llm_judge_parity": "unmeasured",
+    "reward_semantics": "released_equation_test_set_reproduction",
+    "row_count": 34458,
+    "scientific_claim_verdict": "numerical_criterion_met",
+    "scientific_criterion": "class1_f1_rounded_to_two_decimals_equals_0.72",
+    "status": "pass",
+    "tn": 33468,
+    "tp": 553,
+    "x_sha256": "20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88",
+    "y_sha256": "ac0ff06053773fadcd087b6bd3d176ff31ced41f3bcadf5a0552207a5c06105f"
+  }
+}

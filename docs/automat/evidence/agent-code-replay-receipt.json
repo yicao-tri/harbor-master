@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "scope": "post-hoc isolated replay of actual agent-submitted executable; not a second agent trial",
+  "network": "none",
+  "fresh_container": true,
+  "credentials_mounted": false,
+  "numpy": "2.5.5",
+  "dockerfile": "FROM python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016\nRUN python -m pip install --no-cache-dir numpy==2.5.5\n",
+  "analysis_sha256": "eaa02da7fb3a1be65b1740e166e351a9d57b9ead8ceff5c331942d072024c428",
+  "byte_identical_outputs": {
+    "analysis.py": true,
+    "model.json": true,
+    "predictions.csv": true,
+    "result.json": true,
+    "report.md": true
+  },
+  "verification": {
+    "status": "pass",
+    "reward_semantics": "released_equation_test_set_reproduction",
+    "curation_eligible": false,
+    "scientific_claim_verdict": "numerical_criterion_met",
+    "scientific_criterion": "class1_f1_rounded_to_two_decimals_equals_0.72",
+    "class1_f1": 0.7167854828256643,
+    "tp": 553,
+    "fp": 302,
+    "fn": 135,
+    "tn": 33468,
+    "row_count": 34458,
+    "minimum_absolute_margin": 0.00041529152405672676,
+    "original_llm_judge_parity": "unmeasured",
+    "x_sha256": "20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88",
+    "y_sha256": "ac0ff06053773fadcd087b6bd3d176ff31ced41f3bcadf5a0552207a5c06105f"
+  },
+  "verification_sha256": "f8877a2bfa6eb32d862385d4ca251af523012cc543ad63fc03dea78f5f575596",
+  "private_raw_root": "/Users/yicao/Documents/JHU/harbor-master/.work/agent-code-replay",
+  "limitations": [
+    "One submitted program on the same supplied test arrays",
+    "Does not establish counterfactual method validity, independent labels, or holistic judge parity"
+  ],
+  "analysis_is_reused_input": true,
+  "regenerated_files": [
+    "model.json",
+    "predictions.csv",
+    "result.json",
+    "report.md"
+  ]
+}

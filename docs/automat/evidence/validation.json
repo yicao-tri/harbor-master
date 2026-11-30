@@ -1,0 +1,26 @@
+{
+  "checks": [
+    {
+      "check": "0009_pilot_receipt_and_raw_hashes",
+      "passed": true
+    },
+    {
+      "check": "0067_pilot_receipt_and_raw_hashes",
+      "passed": true
+    },
+    {
+      "check": "original_numerical_reference_parity_only",
+      "passed": true
+    },
+    {
+      "check": "source_denominator_74_complete_not_82_folders",
+      "passed": true
+    },
+    {
+      "check": "single_agent_trial_and_submitted_executable_replay",
+      "passed": true
+    }
+  ],
+  "schema_version": 1,
+  "scope": "receipt and artifact integrity; not scientific acceptance or human sign-off"
+}

@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "scope": "published_manifest_family_census_not_model_difficulty",
+  "dataset": "jhu-clsp/AutoMat",
+  "dataset_revision": "58d2fe48b90bde4ba05678881e68681302af959f",
+  "manifest_sha256": "e6207023a8d2de13a2ac5c7a231f2b6ebe2f9ac25d2e35b3e575cf83a4d94feb",
+  "denominator": 74,
+  "paper_families": 7,
+  "claim_statement_folders_in_remote_tree": 82,
+  "statement_only_excluded_ids": [
+    "AUTOMAT-0074",
+    "AUTOMAT-0075",
+    "AUTOMAT-0076",
+    "AUTOMAT-0077",
+    "AUTOMAT-0078",
+    "AUTOMAT-0079",
+    "AUTOMAT-0080",
+    "AUTOMAT-0081"
+  ],
+  "selection_policy": "Use problem_id rows of the pinned 74-row manifest; do not infer inclusion from claim.txt or directory presence.",
+  "verification": "Manifest problem_id set matches all74 downloaded provenance records; title and identifier agree per record.",
+  "limitations": [
+    "Family grouping preserves upstream identifiers including known source-pointer mismatch.",
+    "No new scientific reproduction, model success rate or difficulty claim.",
+    "Source availability and original artifact presence do not establish executability."
+  ],
+  "families": [
+    {
+      "paper_title": "Deep learning accelerated phase prediction of refractory multi-principal element alloys",
+      "recorded_identifier": "https://doi.org/10.1016/j.actamat.2024.120558",
+      "recorded_paper_urls": [
+        "https://arxiv.org/pdf/2408.06237"
+      ],
+      "source_identity_status": "not_revalidated_in_this_family_census",
+      "source_identity_note": null,
+      "task_count": 5,
+      "task_ids": [
+        "AUTOMAT-0069",
+        "AUTOMAT-0070",
+        "AUTOMAT-0071",
+        "AUTOMAT-0072",
+        "AUTOMAT-0073"
+      ],
+      "reproduction_types": {
+        "From-artifact reproduction": 5
+      },
+      "verification_categories": {
+        "Comparative/ordering": 2,
+        "Scalar metric match": 3
+      },
+      "with_reference_impl_manifest_count": 5
+    },
+    {
+      "paper_title": "Disordered layers and dimerization in the crystal structure of TaOCl2",
+      "recorded_identifier": "https://doi.org/10.1016/j.jssc.2024.124771",
+      "recorded_paper_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0022459624002251"
+      ],
+      "source_identity_status": "not_revalidated_in_this_family_census",
+      "source_identity_note": null,
+      "task_count": 2,
+      "task_ids": [
+        "AUTOMAT-0003",
+        "AUTOMAT-0082"
+      ],
+      "reproduction_types": {
+        "From-paper reproduction": 2
+      },
+      "verification_categories": {
+        "Comparative/ordering": 1,
+        "Scalar metric match": 1
+      },
+      "with_reference_impl_manifest_count": 0
+    },
+    {
+      "paper_title": "Effect of ice nucleating proteins on the structure-property relationships of ice: A molecular dynamics study",
+      "recorded_identifier": "https://doi.org/10.1063/5.0304550",
+      "recorded_paper_urls": [
+        "https://arxiv.org/pdf/2510.04892"
+      ],
+      "source_identity_status": "not_revalidated_in_this_family_census",
+      "source_identity_note": null,
+      "task_count": 5,
+      "task_ids": [
+        "AUTOMAT-0064",
+        "AUTOMAT-0065",
+        "AUTOMAT-0066",
+        "AUTOMAT-0067",
+        "AUTOMAT-0068"
+      ],
+      "reproduction_types": {
+        "From-artifact interpretation": 5
+      },
+      "verification_categories": {
+        "Comparative/ordering": 4,
+        "Scalar metric match": 1
+      },
+      "with_reference_impl_manifest_count": 3
+    },
+    {
+      "paper_title": "Learning nonlinear operators in latent spaces for real-time predictions of complex dynamics in physical systems",
+      "recorded_identifier": "https://doi.org/10.1038/s41467-024-49411-w",
+      "recorded_paper_urls": [
+        "https://www.nature.com/articles/s41467-024-49411-w"
+      ],
+      "source_identity_status": "not_revalidated_in_this_family_census",
+      "source_identity_note": null,
+      "task_count": 11,
+      "task_ids": [
+        "AUTOMAT-0083",
+        "AUTOMAT-0084",
+        "AUTOMAT-0085",
+        "AUTOMAT-0086",
+        "AUTOMAT-0087",
+        "AUTOMAT-0088",
+        "AUTOMAT-0089",
+        "AUTOMAT-0090",
+        "AUTOMAT-0091",
+        "AUTOMAT-0092",
+        "AUTOMAT-0093"
+      ],
+      "reproduction_types": {
+        "From-artifact reproduction": 11
+      },
+      "verification_categories": {
+        "Comparative/ordering": 6,
+        "Scalar metric match": 1,
+        "Structural/qualitative": 4
+      },
+      "with_reference_impl_manifest_count": 11
+    },
+    {
+      "paper_title": "Low-energy pathways lead to self-healing defects in CsPbBr3",
+      "recorded_identifier": "https://doi.org/10.1039/d5cp01641j",
+      "recorded_paper_urls": [
+        "https://pubs.rsc.org/en/content/articlepdf/2025/cp/d5cp01641j"
+      ],
+      "source_identity_status": "not_revalidated_in_this_family_census",
+      "source_identity_note": null,
+      "task_count": 31,
+      "task_ids": [
+        "AUTOMAT-0014",
+        "AUTOMAT-0015",
+        "AUTOMAT-0016",
+        "AUTOMAT-0017",
+        "AUTOMAT-0018",
+        "AUTOMAT-0019",
+        "AUTOMAT-0020",
+        "AUTOMAT-0021",
+        "AUTOMAT-0022",
+        "AUTOMAT-0023",
+        "AUTOMAT-0024",
+        "AUTOMAT-0025",
+        "AUTOMAT-0026",
+        "AUTOMAT-0027",
+        "AUTOMAT-0028",
+        "AUTOMAT-0029",
+        "AUTOMAT-0030",
+        "AUTOMAT-0031",
+        "AUTOMAT-0032",
+        "AUTOMAT-0033",
+        "AUTOMAT-0034",
+        "AUTOMAT-0035",
+        "AUTOMAT-0036",
+        "AUTOMAT-0037",
+        "AUTOMAT-0038",
+        "AUTOMAT-0039",
+        "AUTOMAT-0040",
+        "AUTOMAT-0041",
+        "AUTOMAT-0042",
+        "AUTOMAT-0044",
+        "AUTOMAT-0045"
+      ],
+      "reproduction_types": {
+        "From-paper reproduction": 31
+      },
+      "verification_categories": {
+        "Comparative/ordering": 11,
+        "Range/bound verification": 6,
+        "Scalar metric match": 5,
+        "Structural/qualitative": 9
+      },
+      "with_reference_impl_manifest_count": 0
+    },
+    {
+      "paper_title": "Temperature-dependent discovery of BCC refractory multi-principal element alloys: Integrating deep learning and CALPHAD calculations",
+      "recorded_identifier": "https://doi.org/10.1016/j.commatsci.2025.114186",
+      "recorded_paper_urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0927025625005294"
+      ],
+      "source_identity_status": "not_revalidated_in_this_family_census",
+      "source_identity_note": null,
+      "task_count": 10,
+      "task_ids": [
+        "AUTOMAT-0004",
+        "AUTOMAT-0005",
+        "AUTOMAT-0006",
+        "AUTOMAT-0007",
+        "AUTOMAT-0008",
+        "AUTOMAT-0009",
+        "AUTOMAT-0010",
+        "AUTOMAT-0012",
+        "AUTOMAT-0013",
+        "AUTOMAT-0063"
+      ],
+      "reproduction_types": {
+        "From-artifact interpretation": 1,
+        "From-artifact reproduction": 9
+      },
+      "verification_categories": {
+        "Comparative/ordering": 1,
+        "Scalar metric match": 9
+      },
+      "with_reference_impl_manifest_count": 9
+    },
+    {
+      "paper_title": "Uncertainty-aware phase prediction of RMPEAs via mixture density networks",
+      "recorded_identifier": "https://arxiv.org/abs/2510.04892",
+      "recorded_paper_urls": [
+        "https://arxiv.org/abs/2510.04892"
+      ],
+      "source_identity_status": "recorded_identifier_resolves_to_other_paper",
+      "source_identity_note": "Recorded arXiv:2510.04892 is the ice paper; do not use this ID as the RMPEA paper source. Repair requires independently finding correct source.",
+      "task_count": 10,
+      "task_ids": [
+        "AUTOMAT-0053",
+        "AUTOMAT-0054",
+        "AUTOMAT-0055",
+        "AUTOMAT-0056",
+        "AUTOMAT-0057",
+        "AUTOMAT-0058",
+        "AUTOMAT-0059",
+        "AUTOMAT-0060",
+        "AUTOMAT-0061",
+        "AUTOMAT-0062"
+      ],
+      "reproduction_types": {
+        "From-artifact interpretation": 1,
+        "From-artifact reproduction": 9
+      },
+      "verification_categories": {
+        "Comparative/ordering": 3,
+        "Scalar metric match": 5,
+        "Structural/qualitative": 2
+      },
+      "with_reference_impl_manifest_count": 10
+    }
+  ]
+}

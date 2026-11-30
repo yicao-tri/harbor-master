@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "claim_id": "AUTOMAT-0009",
+  "row_count": 34458,
+  "x_sha256": "20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88",
+  "y_sha256": "ac0ff06053773fadcd087b6bd3d176ff31ced41f3bcadf5a0552207a5c06105f",
+  "tp": 553,
+  "fp": 302,
+  "fn": 135,
+  "tn": 33468,
+  "class1_f1": 0.7167854828256643,
+  "reported_precision_f1": "0.72",
+  "decision_rule": "F>=0",
+  "source": "arXiv:2410.14614v2 Eq.1"
+}

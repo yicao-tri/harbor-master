@@ -1,0 +1,9 @@
+claim_id,agent,run,reward,exception,wall_seconds,scientific_verdict,curation_eligible
+AUTOMAT-0009,oracle,automat-0009-oracle-1,1.0,,24.386,numerical_criterion_met,False
+AUTOMAT-0009,oracle,automat-0009-oracle-2,1.0,,21.346,numerical_criterion_met,False
+AUTOMAT-0009,oracle,automat-0009-oracle-3,1.0,,22.404,numerical_criterion_met,False
+AUTOMAT-0009,nop,automat-0009-nop-1,0.0,,20.396,not_met,False
+AUTOMAT-0067,oracle,automat-0067-oracle-1,1.0,,22.976,uncalibrated,False
+AUTOMAT-0067,oracle,automat-0067-oracle-2,1.0,,20.445,uncalibrated,False
+AUTOMAT-0067,oracle,automat-0067-oracle-3,1.0,,21.004,uncalibrated,False
+AUTOMAT-0067,nop,automat-0067-nop-1,0.0,,19.239,no_submission,False

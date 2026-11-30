@@ -1,0 +1,44 @@
+{
+  "adapted_predictions_sha256": "0e85d8841c35e02aaadf02ba0ef2a97eebecf39deda43dece625d60aa6b14075",
+  "curation_eligible": false,
+  "input_sha256": {
+    "xlo_test.npy": "20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88",
+    "ylo_test1.npy": "ac0ff06053773fadcd087b6bd3d176ff31ced41f3bcadf5a0552207a5c06105f"
+  },
+  "limitations": [
+    "Same supplied data and reference equation",
+    "No independent labels",
+    "No holistic methodological or scientific-rigor judgement"
+  ],
+  "numpy": "2.2.6",
+  "original_judge_parity": "unmeasured",
+  "original_reference_sha256": "812692aeb41afdcd728bc72732d4d7ed0c3ffffe40e81250f3fe321135c026e5",
+  "python": "3.12.14 (main, Sep  1 2026, 14:09:38) [Clang 22.1.3 ]",
+  "schema_version": 1,
+  "scikit_learn": "1.6.1",
+  "scope": "original_vs_adapted_numerical_reference",
+  "trials": [
+    {
+      "all_predictions_equal": true,
+      "class1_f1": 0.7167854828256643,
+      "original_stdout": "Class 0 F1 Score for testing data: 0.9935\nClass 1 F1 Score for testing data:0.7168\n",
+      "prediction_count": 34458,
+      "repetition": 1
+    },
+    {
+      "all_predictions_equal": true,
+      "class1_f1": 0.7167854828256643,
+      "original_stdout": "Class 0 F1 Score for testing data: 0.9935\nClass 1 F1 Score for testing data:0.7168\n",
+      "prediction_count": 34458,
+      "repetition": 2
+    },
+    {
+      "all_predictions_equal": true,
+      "class1_f1": 0.7167854828256643,
+      "original_stdout": "Class 0 F1 Score for testing data: 0.9935\nClass 1 F1 Score for testing data:0.7168\n",
+      "prediction_count": 34458,
+      "repetition": 3
+    }
+  ],
+  "wrapper_sha256": "e6829c111ddc042627d022b99cf9a822b58b6d68c774e54ab9458e46941857a3"
+}

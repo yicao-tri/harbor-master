@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "command": "uv run pytest -q --basetemp=<fresh short /tmp/hm.XXXXXX> --junitxml=.work/final-tests.xml",
+  "tests": 137,
+  "failures": 0,
+  "errors": 0,
+  "junit_sha256": "e877b6c4fa2b74db4ad12c658555baa77be3a51a780e9050b8536a16007c0d4c",
+  "stdout_sha256": "034329e9f953f74b4babcae419059c740fdf9b23528d750926cb75bf01bef42d",
+  "note": "Long macOS temp paths reproduce two pre-existing relay/formatting failures; short path suite passed."
+}

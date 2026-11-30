@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "scope": "launch provenance recorded during ongoing trial; no outcomes used",
+  "job_started_at": "2026-11-29T20:52:36.251759",
+  "contract_sha256": "f965717a872d822314e14c6d7bb17510f36ffe56c8a48a6b326a113f72eb96d3",
+  "task_digest": "c55e431b640f142b893c542c372b717d4dd4384fe4b1d7da11b2f7941694f55a",
+  "config_sha256": "224b718c2f66cbad6f822552d76bc0c00d0399ffdfd4b8b14f0bafff96987d1c",
+  "source_commit": "5784c60",
+  "task_source": "frozen 0009 pilot task whose three oracles and no-op completed before agent launch",
+  "base_image": "python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+  "agent_auth": "existing local Codex subscription via Harbor auth.json support; credentials excluded",
+  "command": "CODEX_FORCE_AUTH_JSON=true DOCKER_HOST=unix://$HOME/.colima/automat/docker.sock DOCKER_CONFIG=$PWD/.work/docker-config uv run harbor run --path .work/frozen-pilot-0009-v1/adapter-check/tasks/automat-0009 --agent codex --model openai/gpt-6-astra --ak version=0.170.0 --ak reasoning_effort=max --jobs-dir .work/agent-jobs --job-name automat-0009-codex-pilot-v1 --n-concurrent 1 --artifact /app/output --quiet",
+  "container_image_id": "sha256:b3ac330a8ea49ca4674272c4ba1a2d0f61c1dbb6024d539332c2c30b98df6a6b",
+  "container_architecture": "arm64",
+  "resource_observation": {
+    "scope": "one point sample during agent execution, not peak or total",
+    "container_memory_mib": 581.4,
+    "container_memory_limit_mib": 1024,
+    "container_cpu_percent": 0.15
+  }
+}

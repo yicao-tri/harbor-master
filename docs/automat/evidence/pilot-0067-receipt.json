@@ -1,0 +1,209 @@
+{
+  "adapter_digest": "4fcd070950b31a1b032ce6ee829652f4c06010792f82f671955a5a17c1578b36",
+  "adapter_notes": [],
+  "adapter_sandbox": true,
+  "commands": [
+    [
+      "docker",
+      "info",
+      "--format",
+      "{{.ServerVersion}}"
+    ],
+    [
+      "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+      "run",
+      "--path",
+      ".work/frozen-pilot-0067-v1/adapter-check/tasks/automat-0067",
+      "--agent",
+      "oracle",
+      "--jobs-dir",
+      ".work/frozen-pilot-0067-v1/jobs",
+      "--job-name",
+      "automat-0067-oracle-1",
+      "--n-concurrent",
+      "1",
+      "--quiet",
+      "--artifact",
+      "/app/output"
+    ],
+    [
+      "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+      "run",
+      "--path",
+      ".work/frozen-pilot-0067-v1/adapter-check/tasks/automat-0067",
+      "--agent",
+      "oracle",
+      "--jobs-dir",
+      ".work/frozen-pilot-0067-v1/jobs",
+      "--job-name",
+      "automat-0067-oracle-2",
+      "--n-concurrent",
+      "1",
+      "--quiet",
+      "--artifact",
+      "/app/output"
+    ],
+    [
+      "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+      "run",
+      "--path",
+      ".work/frozen-pilot-0067-v1/adapter-check/tasks/automat-0067",
+      "--agent",
+      "oracle",
+      "--jobs-dir",
+      ".work/frozen-pilot-0067-v1/jobs",
+      "--job-name",
+      "automat-0067-oracle-3",
+      "--n-concurrent",
+      "1",
+      "--quiet",
+      "--artifact",
+      "/app/output"
+    ],
+    [
+      "/Users/yicao/Documents/JHU/harbor-master/.venv/bin/harbor",
+      "run",
+      "--path",
+      ".work/frozen-pilot-0067-v1/adapter-check/tasks/automat-0067",
+      "--agent",
+      "nop",
+      "--jobs-dir",
+      ".work/frozen-pilot-0067-v1/jobs",
+      "--job-name",
+      "automat-0067-nop-1",
+      "--n-concurrent",
+      "1",
+      "--quiet",
+      "--artifact",
+      "/app/output"
+    ],
+    [
+      "git",
+      "-C",
+      "/Users/yicao/Documents/JHU/harbor-master",
+      "rev-parse",
+      "HEAD"
+    ],
+    [
+      "git",
+      "-C",
+      "/Users/yicao/Documents/JHU/harbor-master",
+      "status",
+      "--porcelain"
+    ]
+  ],
+  "curation_eligible": false,
+  "dataset_revision": "58d2fe48b90bde4ba05678881e68681302af959f",
+  "deterministic_generation": true,
+  "docker_host": "unix:///Users/yicao/.colima/automat/docker.sock",
+  "generated_task_digests": {
+    "automat-0067": "13c393b5de3e390185a9eb6dafcd76c76f32ba6dc7e4111d5275d8e625aca63c"
+  },
+  "git_status_at_receipt": [
+    "?? docs/automat/evidence/original-reference-parity.json",
+    "?? tools/automat_original_reference.py"
+  ],
+  "harbor_version": "0.26.0",
+  "input_sha256": {
+    "W-32.dat": "6280681657b00ec06f6273b795702e41521df6a61cb11cfabd137a0961c61fa4"
+  },
+  "limitations": [
+    "No scientific tolerance calibrated",
+    "No LLM judge parity",
+    "No autonomous model trial",
+    "No fresh MD simulation",
+    "Diagnostic does not prove submitted code produced the evidence"
+  ],
+  "overlay_digest": "cbd25e6094411c256a78981d59306fdac109e92dc2bc1b165af7e2ea69e39097",
+  "paper": null,
+  "pilot_script_sha256": "74cde299bf6a12f6b29f82a258eb8d8e927478bb1d3a381a9df0a4cdba8e5a2c",
+  "private_raw_root": "/Users/yicao/Documents/JHU/harbor-master/.work/frozen-pilot-0067-v1",
+  "python_version": "3.14.7 (main, Sep  1 2026, 14:05:28) [Clang 22.1.3 ]",
+  "revision_scope": "declared upstream revision; pinned per-file bytes checked, not a full snapshot attestation",
+  "schema_valid": true,
+  "schema_version": 1,
+  "scientific_claim_verdict": "uncalibrated",
+  "scope": "0067_evidence_consistency_diagnostic",
+  "source_commit": "5784c60eb5c1f656f1b123802bd35605634bfd69",
+  "trials": [
+    {
+      "agent": "oracle",
+      "artifacts_digest": "1aeed0c3f5baf613f5d76d344b60912777d1b8ad9fcc9bbd4a02e0807fba5578",
+      "exception": null,
+      "job_result_sha256": "42a9638686bbb3082827f9216217dfe155a2a18779da7a57e7d1296e87a7f45f",
+      "name": "automat-0067-oracle-1",
+      "reward": 1.0,
+      "trial_result_sha256": "96f0ef364a1971cee0f0696bbb3e5e930fb70d92caef0f7019e0ff013923f5f4",
+      "verification": {
+        "claim_target_gpa": 0.3,
+        "curation_eligible": false,
+        "difference_from_claim_gpa": 0.055587751907476,
+        "reward_semantics": "evidence_consistency_diagnostic_only",
+        "scientific_claim_verdict": "uncalibrated",
+        "source_sha256": "6280681657b00ec06f6273b795702e41521df6a61cb11cfabd137a0961c61fa4",
+        "status": "pass",
+        "yield_stress_gpa": 0.355587751907476
+      },
+      "verification_sha256": "3007a3646e19155963d984686fa7b63113c3e31c4bb76ae55d8e3b2ac0ce0a79",
+      "wall_seconds": 22.976
+    },
+    {
+      "agent": "oracle",
+      "artifacts_digest": "1aeed0c3f5baf613f5d76d344b60912777d1b8ad9fcc9bbd4a02e0807fba5578",
+      "exception": null,
+      "job_result_sha256": "61526828f24ada6a6d4f955010937de15ec6eb2e5f80d60b3113b06942e4eaa7",
+      "name": "automat-0067-oracle-2",
+      "reward": 1.0,
+      "trial_result_sha256": "4ac83c7368e09c45845b091e40a85f216455d262adf9bef851279c0c7b6daf2c",
+      "verification": {
+        "claim_target_gpa": 0.3,
+        "curation_eligible": false,
+        "difference_from_claim_gpa": 0.055587751907476,
+        "reward_semantics": "evidence_consistency_diagnostic_only",
+        "scientific_claim_verdict": "uncalibrated",
+        "source_sha256": "6280681657b00ec06f6273b795702e41521df6a61cb11cfabd137a0961c61fa4",
+        "status": "pass",
+        "yield_stress_gpa": 0.355587751907476
+      },
+      "verification_sha256": "3007a3646e19155963d984686fa7b63113c3e31c4bb76ae55d8e3b2ac0ce0a79",
+      "wall_seconds": 20.445
+    },
+    {
+      "agent": "oracle",
+      "artifacts_digest": "1aeed0c3f5baf613f5d76d344b60912777d1b8ad9fcc9bbd4a02e0807fba5578",
+      "exception": null,
+      "job_result_sha256": "c20436128d253474e2a1ad9fa7d7813be7ff06a9fed41bf63c12a58387783e9a",
+      "name": "automat-0067-oracle-3",
+      "reward": 1.0,
+      "trial_result_sha256": "f4fd5a57317dcc68e8efe9fe3f518dd9901a86cd3c7e6f6d68f91ceae568bd05",
+      "verification": {
+        "claim_target_gpa": 0.3,
+        "curation_eligible": false,
+        "difference_from_claim_gpa": 0.055587751907476,
+        "reward_semantics": "evidence_consistency_diagnostic_only",
+        "scientific_claim_verdict": "uncalibrated",
+        "source_sha256": "6280681657b00ec06f6273b795702e41521df6a61cb11cfabd137a0961c61fa4",
+        "status": "pass",
+        "yield_stress_gpa": 0.355587751907476
+      },
+      "verification_sha256": "3007a3646e19155963d984686fa7b63113c3e31c4bb76ae55d8e3b2ac0ce0a79",
+      "wall_seconds": 21.004
+    },
+    {
+      "agent": "nop",
+      "artifacts_digest": "06df32e40033446702663a1124db230d02be2d9cc0369a282e72acd3ed2d8e8f",
+      "exception": null,
+      "job_result_sha256": "5765368ba03eae3dee74ffb2c1a7556950ef61a1eb25c1ce6f3ed995febb618d",
+      "name": "automat-0067-nop-1",
+      "reward": 0.0,
+      "trial_result_sha256": "71454d2f7835d624703ba9f0cfd0b5366b6aaab9f99c82edad1995d1928c474b",
+      "verification": {
+        "curation_eligible": false,
+        "error": "[Errno 2] No such file or directory: '/app/output/result.json'",
+        "status": "fail"
+      },
+      "verification_sha256": "99a58217c26e534bfbbdbbccad184429b21247e9ad021967016ab2c7cd6f09f5",
+      "wall_seconds": 19.239
+    }
+  ]
+}

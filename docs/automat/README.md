@@ -10,7 +10,7 @@ This work targets a reproducible adaptation and an evidence-backed research cont
 2. [Harbor contract](harbor-contract.md): concrete task and adapter interface, budgets and failure semantics.
 3. [Research protocol](research-protocol.md): questions, comparison arms, leakage controls and experiment gates.
 4. [Source roster](evidence/source-roster.json): pinned remote file inventory. There are 82 claim folders, of which 74 contain provenance; placeholder-only folders must not inflate the task denominator.
-5. [Current state](CURRENT_STATE.md): executed checks and remaining work.
+5. [Results](RESULTS.md) and [current state](CURRENT_STATE.md): executed checks, autonomous trial, reproducible evidence and remaining work.
 
 ## Frozen upstream references
 
@@ -36,3 +36,30 @@ This produces a deterministic file-hash inventory, missing-paper/provenance warn
 ## Execution policy for this branch
 
 The initial CPU diagnostic uses an isolated Colima profile (`automat`, 2 CPUs, 4 GiB memory, 20 GiB maximum disk). Commands select its Docker context explicitly; no login service is installed. Definitive long science runs require a frozen task-specific resource profile; JHU compute belongs in Slurm jobs, not the login node. Model trials and scientific acceptance are recorded separately from no-key oracle/no-op infrastructure checks.
+
+## Reproduce the frozen CPU checks
+
+Download authorized source claims at the pinned HF revision into `.work/AutoMat-data`. For 0009 also place the verified author PDF (`https://arxiv.org/pdf/2410.14614v2`, SHA256 `324a7d835f78ebb066ae5a8fad55966e8769797d9a8f147651d9a02432c2a4b7`) under `claims/AUTOMAT-0009/agent_view/paper/2410.14614v2.pdf`.
+
+```bash
+uv run hf download jhu-clsp/AutoMat --repo-type dataset \
+  --revision 58d2fe48b90bde4ba05678881e68681302af959f \
+  --include 'claims/AUTOMAT-0009/*' 'claims/AUTOMAT-0067/*' \
+  --local-dir .work/AutoMat-data
+
+colima start --profile automat --cpu 2 --memory 4 --disk 20 --activate=false
+# With Docker CLI + Compose installed (on macOS: brew install colima docker docker-compose).
+mkdir -p .work/docker-config
+uv run python -c 'import json,pathlib; pathlib.Path(".work/docker-config/config.json").write_text(json.dumps({"cliPluginsExtraDirs":["/opt/homebrew/lib/docker/cli-plugins"]}))'
+export DOCKER_HOST="unix://$HOME/.colima/automat/docker.sock"
+export DOCKER_CONFIG="$PWD/.work/docker-config"
+uv run python tools/automat_pilot.py --claim-id 0009 \
+  --source-dir .work/AutoMat-data --work-dir .work/reproduction-0009-new \
+  --receipt .work/reproduction-0009-new-receipt.json
+```
+
+Use `--claim-id 0067` and fresh work/receipt paths for the diagnostic. Existing evidence paths are refused. The driver freezes the adapter, overlay and producing script before execution, verifies pinned input/PDF hashes, runs the adapter twice in network-disabled containers, validates Harbor's schema, then requires three oracle passes and one no-op rejection without trial exceptions. Generated source data and outputs remain private. [Results and limitations](RESULTS.md) distinguish numerical reproduction, diagnostic consistency and original-judge parity.
+
+The original reference comparison uses `tools/automat_original_reference.py` under `uv run --no-project --python 3.12 --with numpy==2.2.6 --with scikit-learn==1.6.1 python ...`; pass the authorized claim directory, one adapted `predictions.csv`, a fresh work directory and a receipt path. Full commands and hashes are retained in the execution receipts.
+
+The verified autonomous submission is available as [analysis.py](evidence/agent-0009/analysis.py) and [report.md](evidence/agent-0009/report.md). Its 238-second execution and isolated replay are documented in the result and replay receipts; the full row-wise predictions remain private.
