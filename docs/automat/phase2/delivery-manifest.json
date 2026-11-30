@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "scope": "Final phase2 delivery snapshot of changed files; not a launch-time attestation or scientific acceptance",
-  "file_count": 201,
+  "file_count": 203,
   "files": {
     "adapters/automat-phase2/AUTOMAT-0053/environment/Dockerfile": {
       "sha256": "958fb41c6aaa3b62e8bf797d4dab0a37e0bbea48f2fa43ff7ad9efc20f968229",
@@ -272,8 +272,8 @@
       "bytes": 669
     },
     "docs/automat/CURRENT_STATE.md": {
-      "sha256": "21b73c05844e419cd64bf3ec75d05aa7943d33d36466e55a0c4cee2b0ac0c3aa",
-      "bytes": 6019
+      "sha256": "1dd2a5ed9f3aee19fa39e46eeae44507810589aca4bbe026decd2c6269408dc5",
+      "bytes": 7044
     },
     "docs/automat/README.md": {
       "sha256": "a41e84d2696a3f54ed5a6e2afae6e40bbb114174145f4aa36f3f422112b8a3ca",
@@ -806,6 +806,14 @@
     "tools/automat_scientific_controls.py": {
       "sha256": "c6c1f83c5cdf1ededcbee6df1757e9ae3c65c2bd05eb0fa491e471e70edeb109",
       "bytes": 13408
+    },
+    "docs/automat/phase2/INDEX_REVIEW.md": {
+      "sha256": "bada034e241091da1213e9c25bcaf4df52eb254d24193a8d06a43b3217837042",
+      "bytes": 1379
+    },
+    "docs/automat/phase2/index-pr-receipt.json": {
+      "sha256": "75a84c2687109bec7d37297ec66b557aa4da2491ab6b21709616b83b5615a613",
+      "bytes": 842
     }
   },
   "excluded": [
@@ -815,5 +823,6 @@
     "private signing key/credentials"
   ],
   "own_review_pdf_included": true,
-  "normalization": "Two compact Slurm accounting excerpts omit trailing blank lines; all accounting rows are preserved."
+  "normalization": "Two compact Slurm accounting excerpts omit trailing blank lines; all accounting rows are preserved.",
+  "publication_metadata_note": "Implementation/evidence archived at0ffdda9; final local metadata additionally records verified private-index PR1."
 }

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "url": "https://github.com/Open-SSI/index/pull/1",
+  "repository": "Open-SSI/index",
+  "identity_verified": "yicao-elina",
+  "author": "yicao-elina",
+  "is_draft": true,
+  "state": "OPEN",
+  "base_branch": "main",
+  "base_commit_at_publication": "48ad66c980411305e6163dc699b9a970239df574",
+  "head_branch": "yicao",
+  "head_commit": "9df9cf997fb6bb539bface86b5e7195c7d19af69",
+  "full_changed_file_count": 234,
+  "github_files_paginated": true,
+  "changed_file_list_matches_local": true,
+  "source_archive_commit": "0ffdda9e6180319f2f31c05cf361f4cb4ead963a",
+  "body_sha256": "afbab0326a7500d5f73126c1eaa186fee239a532d7937fc4fe310df6bf496a61",
+  "protected_index_paths_modified": false,
+  "formal_curation_admission": false,
+  "source_public_push_performed": false,
+  "review_links_verified_in_pushed_tree": true
+}
