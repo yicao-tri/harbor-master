@@ -16,6 +16,7 @@ from ..backends import NotImplementedBackend
 from ..backends.base import Decision
 from ..curation import gates, ranking
 from ..tasks import Task, load_benchmark
+from ..tasks.intake import CurationIneligible
 from . import claims, prepare
 from .state import BENCH, STAGE, BenchState
 
@@ -99,6 +100,10 @@ async def _run_shared(s: Session, bench: BenchState) -> None:
     STAGE.set("triage")
     try:
         bench.tasks = load_benchmark(bench.path, bench.id)
+    except CurationIneligible as err:
+        bench.phase, bench.detail, bench.skip = "skipped", str(err), "curation_ineligible"
+        await rejected(s, bench)
+        return
     except ValueError as err:
         bench.phase, bench.detail, bench.skip = "skipped", str(err), "not_harbor_format"
         await rejected(s, bench)

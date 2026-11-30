@@ -1,0 +1,8 @@
+[
+  {
+    "adapter_name": "automat",
+    "adapter_builders": ["Yi Cao (agent-assisted development)"],
+    "original_benchmark": [{"split": "published", "size": null, "harness": "AutoMat", "adaptable": false, "notes": "Dataset access is gated; upstream uses a holistic LLM evaluator. Source-specific runtime and evaluation parity are unestablished."}],
+    "harbor_adapter": [{"split": "development", "adapted_benchmark_size": null, "parity_benchmark_size": 0, "registry_benchmark_size": 0, "added_agents": [], "parity_matching_agents": [], "notes": "Workspace bridge only. Explicit curated diagnostic overlays change evaluator scope and do not establish upstream parity."}]
+  }
+]

@@ -7,6 +7,7 @@ from typing import TYPE_CHECKING
 from .. import ledger
 from ..engine.state import STAGES
 from ..tasks import Task
+from ..tasks.intake import CurationIneligible
 from . import answers
 from .registry import command, help_text
 
@@ -303,7 +304,10 @@ def _verdict(session, args, name: str, value: str, need_reason: bool) -> str:
                                  for e in session.ledger.by_task.get(task.task_id, [])):
         return (f"{task.task_id} cannot be accepted: some of its results were assumed, not run. "
                 "Run those stages for real first.")
-    session.sign_verdict(task, value, reason)
+    try:
+        session.sign_verdict(task, value, reason)
+    except CurationIneligible as err:
+        return str(err)
     word = {"accept": "Accepted", "drop": "Rejected"}[value]
     session.note_recent("verdict", task.task_id, f"{word.lower()} by @{session.ident.github}" + (f": {reason}" if reason else ""))
     return f"{word} {task.task_id}, signed by @{session.ident.github}. {len(session.ready)} left to review."

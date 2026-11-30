@@ -142,6 +142,13 @@ uv tool install --editable .     # hm from this checkout
 
 [DESIGN.md](DESIGN.md) has the design, the costs, and what is built.
 
+## AutoMat integration (development)
+
+The `yicao` branch includes a deterministic AutoMat adapter, CPU reproduction pilots,
+and safeguards that keep incomplete scientific evaluators out of formal curation.
+See [the integration guide](docs/automat/README.md) for source pins, execution evidence,
+research protocol and remaining acceptance work.
+
 ## Citation
 
 ```bibtex

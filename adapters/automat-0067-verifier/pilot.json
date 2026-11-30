@@ -1,0 +1,14 @@
+{
+  "claim_id": "AUTOMAT-0067",
+  "dataset_revision": "58d2fe48b90bde4ba05678881e68681302af959f",
+  "trusted_files": {
+    "W-32.dat": "6280681657b00ec06f6273b795702e41521df6a61cb11cfabd137a0961c61fa4"
+  },
+  "expected": {
+    "oracle_reward": 1,
+    "noop_reward": 0,
+    "curation_eligible": false,
+    "scientific_claim_verdict": "uncalibrated",
+    "yield_stress_gpa": 0.35558775190747605
+  }
+}

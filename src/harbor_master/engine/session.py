@@ -312,6 +312,9 @@ class Session:
         self._verdict_request()
 
     def sign_verdict(self, task: Task, value: str, reason: str, digest: str | None = None) -> dict:
+        if value == "accept":
+            from ..tasks.intake import require_curation_eligible
+            require_curation_eligible(task.path)
         event = self.record(task.benchmark, "verdict", task, value=value, reason=reason, reason_code=value,
                             reviewer=self.ident.github, tier="human", digest_override=digest)
         if task in self.ready:

@@ -1,0 +1,25 @@
+{
+  "claim_id": "AUTOMAT-0009",
+  "dataset_revision": "58d2fe48b90bde4ba05678881e68681302af959f",
+  "trusted_files": {
+    "xlo_test.npy": "20976f49a033f39601aadc382bee81c262bbb9843f81491ab19189a126b06f88",
+    "ylo_test1.npy": "ac0ff06053773fadcd087b6bd3d176ff31ced41f3bcadf5a0552207a5c06105f"
+  },
+  "paper": {
+    "url": "https://arxiv.org/pdf/2410.14614v2",
+    "filename": "2410.14614v2.pdf",
+    "sha256": "324a7d835f78ebb066ae5a8fad55966e8769797d9a8f147651d9a02432c2a4b7",
+    "verified_equation_pdf_page": 25
+  },
+  "expected": {
+    "oracle_reward": 1,
+    "noop_reward": 0,
+    "curation_eligible": false,
+    "scientific_claim_verdict": "numerical_criterion_met",
+    "class1_f1": 0.7167854828256643,
+    "tp": 553,
+    "fp": 302,
+    "fn": 135,
+    "tn": 33468
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "dataset": "jhu-clsp/AutoMat",
+  "revision": "58d2fe48b90bde4ba05678881e68681302af959f",
+  "claim_folders": 82,
+  "with_provenance": 74,
+  "rows": [
+    {
+      "task_id": "AUTOMAT-0003",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0004",
+      "remote_files": 13,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0005",
+      "remote_files": 15,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0006",
+      "remote_files": 14,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0007",
+      "remote_files": 14,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0008",
+      "remote_files": 14,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0009",
+      "remote_files": 12,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0010",
+      "remote_files": 15,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0012",
+      "remote_files": 17,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0013",
+      "remote_files": 14,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0014",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0015",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0016",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0017",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0018",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0019",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0020",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0021",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0022",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0023",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0024",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0025",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0026",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0027",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0028",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0029",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0030",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0031",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0032",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0033",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0034",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0035",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0036",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0037",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0038",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0039",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0040",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0041",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0042",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0044",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0045",
+      "remote_files": 20,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0053",
+      "remote_files": 11,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0054",
+      "remote_files": 10,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0055",
+      "remote_files": 11,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0056",
+      "remote_files": 11,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0057",
+      "remote_files": 12,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0058",
+      "remote_files": 11,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0059",
+      "remote_files": 11,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0060",
+      "remote_files": 11,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0061",
+      "remote_files": 11,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0062",
+      "remote_files": 11,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0063",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0064",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0065",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0066",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0067",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0068",
+      "remote_files": 11,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0069",
+      "remote_files": 11,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0070",
+      "remote_files": 11,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0071",
+      "remote_files": 11,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0072",
+      "remote_files": 13,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0073",
+      "remote_files": 13,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0074",
+      "remote_files": 1,
+      "has_provenance": false,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0075",
+      "remote_files": 1,
+      "has_provenance": false,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0076",
+      "remote_files": 1,
+      "has_provenance": false,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0077",
+      "remote_files": 1,
+      "has_provenance": false,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0078",
+      "remote_files": 1,
+      "has_provenance": false,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0079",
+      "remote_files": 1,
+      "has_provenance": false,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0080",
+      "remote_files": 1,
+      "has_provenance": false,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0081",
+      "remote_files": 1,
+      "has_provenance": false,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0082",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0083",
+      "remote_files": 8,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0084",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0085",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0086",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0087",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0088",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0089",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0090",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0091",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0092",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    },
+    {
+      "task_id": "AUTOMAT-0093",
+      "remote_files": 9,
+      "has_provenance": true,
+      "has_claim": true
+    }
+  ]
+}

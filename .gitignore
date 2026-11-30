@@ -34,3 +34,6 @@ htmlcov/
 
 # Agent tooling
 .claude/
+
+# Private upstream claims, generated tasks, and local container logs.
+.work/
