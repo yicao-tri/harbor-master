@@ -1,17 +1,17 @@
 # Current AutoMat → Harbor-Master state
 
-## Phase4 update — 2026-11-30
+## Latest result — 2026-12-01
 
-Project identity remains **yicao-elina**, branch `yicao`. Source job **2392017 remains RUNNING** (observed03:24:40), terminal validator **2392018 PENDING**; no full loss matrix/evaluator result yet. The visible log contains3662epochs, and1500checkpoint names cover only the first fold. MaxRSS~7.96GiB is near the8GiB allocation; no OOM observed. Requested-versus-normalized terminal CPU accounting is documented for final reconciliation.
+Project identity remains **yicao-elina**, branch `yicao`. Source job **2392017 ended `TIMEOUT`** at the24-hour wall limit; it did not complete the1,500×10 schedule. Slurm did not record an OOM, but MaxRSS was **8,386,412KiB**, only2,196KiB below the8GiB request. Source stdout contains8,745 of15,000 scheduled epoch lines (five folds plus fold6 through epoch1244), and final full-matrix arrays are absent. The bounded diagnosis and preserved raw-log hashes are in [the terminal outcome](phase4/terminal-outcome.md).
 
-Independent read-only checkpoint job **2395520** is now queued after2392018. A frozen local post-terminal chain will run the independent NumPy evaluator and collect the checkpoint audit after actual completion. **Actual independent numerical/checkpoint verification is still PENDING**, not a completed result. [Phase4 report, status and receipts](phase4/README.md) include20targeted synthetic tests, provenance checks and the failure/unavailable boundaries. No science resubmission or active-source change was made. Original scientific RMSE claim and formal curation remain **HOLD / not admitted**.
+Terminal validator **2392018 completed** and rehashed retained outputs. Full checkpoint audit **2395520 completed but returned `unavailable`** because the source training-state file was absent; it did not load checkpoints. Author evaluator parity is **not evaluated** because no full matrix exists, not a disagreement. A separate audit **2419674 verified partial first-fold checkpoint readability** for epochs0 and1499 only. It does not establish training-state or trajectory recovery. Original paper RMSE remains **HOLD**, and formal curation remains **not admitted**. See [phase4 evidence](phase4/README.md).
 
 ## Earlier phase milestones (retained history)
 
 
 Date: **2026-11-30** (America/Los_Angeles). Branch: `yicao`. Project GitHub identity: **yicao-elina**.
 
-## Phase3 current milestone
+## Phase3 milestone (snapshot as of 2026-11-30)
 
 The0005 conflict has been traced to source code: its reported quantity is **MSE**, with training measured on the final train-mode minibatch; it is not full-training eval-mode RMSE. The original scientific RMSE claim remains **HOLD**. A distinct code-reported-MSE experiment preserves the unchanged1,500epoch×10fold source schedule and treats author-NumPy parity, lifecycle completion and displayed-number diagnostics separately.
 

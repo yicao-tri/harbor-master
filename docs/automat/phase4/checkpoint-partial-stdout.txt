@@ -1,0 +1,1 @@
+{"state": "partial_first_fold_checkpoint_readability_verified", "receipt": "/weka/scratch/jhu/pclancy3/yi/automat-harbor/20261201-0005-partial-checkpoint-v1/result/receipt.json"}

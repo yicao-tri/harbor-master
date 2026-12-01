@@ -1,5 +1,7 @@
 # Independent long-run health and checkpoint verification
 
+**Terminal update:** source job2392017 later ended `TIMEOUT`, without `training-state.json`. Full independent audit2395520 completed but returned `unavailable` before checkpoint loading. The separate partial-readability forensic audit is documented in [checkpoint-partial-report.md](checkpoint-partial-report.md); the preparation notes below are a historical snapshot.
+
 At 2026-11-30 20:57 UTC, scientific source job **2392017 remained RUNNING**
 (03:14:30 elapsed, csr059), and durable terminal job **2392018 was PENDING**
 on its `afterany:2392017` dependency. No terminal, training-state or followup

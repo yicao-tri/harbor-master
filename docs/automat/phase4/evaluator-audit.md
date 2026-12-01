@@ -1,4 +1,8 @@
-# Independent evaluator audit: ready, results PENDING
+# Independent evaluator audit: protocol and terminal result
+
+**Terminal update:** source job2392017 has no full `CNN_Accuracy.npy`, no selected metric paths, and `analysis={}`. The guarded evaluator returned `terminal_not_eligible_for_successful_matrix_replay`; it did not replay author metrics. Author/independent parity is **not evaluated**, not a parity failure. See [terminal outcome](terminal-outcome.md) and the bound private receipt `.work/phase4-postterminal-results-v1/evaluator-state.json`.
+
+The readiness description below records the protocol prepared before the scheduler reached a terminal state.
 
 No final matrix was available in the atomic local collection when this readiness audit was prepared. Source job **2392017** and dependent terminal job **2392018** describe one training attempt and its finalizer, not two scientific replicates. No original scientific result, numerical parity or printed-number agreement is inferred. The original RMSE claim remains **HOLD**, and formal curation eligibility remains false.
 

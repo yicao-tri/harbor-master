@@ -1,0 +1,51 @@
+{
+  "collected_at_utc": "2026-12-01T17:58:02.864919+00:00",
+  "files": {
+    "checkpoint-partial-accounting.txt": {
+      "bytes": 370,
+      "sha256": "7d75804e65ccf9bed0e74ca875ee9a2f68399ea83a81c5ccf84e6b413764788e"
+    },
+    "checkpoint-partial-audit.py": {
+      "bytes": 8504,
+      "sha256": "c8f8b1efb567c0224f63d25456ed78281758b3d4674d959a78aee2a8bc71ce78"
+    },
+    "checkpoint-partial-contract.json": {
+      "bytes": 2876,
+      "sha256": "89509aa011b7241d125e3a51bac3bfb4e8a27045785e2567ad1d0bc425a5ab62"
+    },
+    "checkpoint-partial-receipt.json": {
+      "bytes": 43615,
+      "sha256": "8ac61c18ea1f81556182d54e2b85e8680a9a97e0aafe85ca8ff61ec76334bf9b"
+    },
+    "checkpoint-partial-report.md": {
+      "bytes": 3664,
+      "sha256": "f0e593d4d068742b4da330ce30bb99e3e10ae9b5b9c81925193f67f697a8b259"
+    },
+    "checkpoint-partial-stderr.txt": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "checkpoint-partial-stdout.txt": {
+      "bytes": 179,
+      "sha256": "1305750678229899a9f93240a5d75b4a815288406798ea4e3996e748813cf4eb"
+    },
+    "checkpoint-partial-submission.json": {
+      "bytes": 696,
+      "sha256": "19c7378ebc2fb56e95ef073a30d2190a59a228990f85268d6012606f4dc1e61c"
+    },
+    "checkpoint-partial-test.py": {
+      "bytes": 3230,
+      "sha256": "7751e7324a72093561418f273944f1971b48e856334aa5185e51b9be3e1d854b"
+    },
+    "checkpoint-partial.slurm": {
+      "bytes": 1140,
+      "sha256": "1e6df3427ccd506d474be02b99caf2ac858e9cb7176c3547a45608c0b2922fa1"
+    }
+  },
+  "job_id": "2419674",
+  "receipt_bindings_verified": true,
+  "remote_and_local_hashes_match": true,
+  "remote_receipt_sha256": "8ac61c18ea1f81556182d54e2b85e8680a9a97e0aafe85ca8ff61ec76334bf9b",
+  "schema_version": 1,
+  "scientific_pass_imputed": false
+}
