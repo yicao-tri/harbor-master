@@ -10,6 +10,8 @@ Look for two failures:
 - inputs_missing: the benchmark gives the solver data, files, a notebook, a repository or tools, and the tasks' environments do not. An environment that is only a base image, with a reference solution that writes a fixed answer, is the usual sign: such a task can be answered only from memory or by guessing.
 - setting_changed: the tasks ask something other than the benchmark's main setting. Examples: a zero-shot, multiple-choice or answer-only variant in place of an agentic one, options the original does not show, or a different answer format or grading.
 
+First establish what the benchmark scores. Harbor-Master scores agents' task-solving outcomes. If the source instead scores ML interatomic potentials, simulators or another scientific model, treating its simulation/property runs as agent tasks changes the evaluated system; report setting_changed. Do not call a wrapper around the source workflow faithful merely because it produces the same scientific output.
+
 A benchmark whose own setting is a question with no files, graded on the answer, is faithful when the tasks keep that setting. Judge the benchmark's main setting, the one its paper and leaderboard report, not a side variant the repository also ships.
 
 ## Prompt
