@@ -151,9 +151,9 @@ research protocol and remaining acceptance work.
 
 For future benchmark ports, follow the reusable [benchmark adaptation SOP](docs/benchmark-adaptation-sop.md). It separates source and rights checks, scientific specification, adapter fidelity, evaluator parity, resource planning and curation review.
 
-## Scientific benchmark source-fit audits (development)
+## Scientific benchmark workflow variants (development)
 
-Independent audits found that [CHIPS-FF](docs/chipsff/REPORT.md) and [MLIP Arena](docs/mlip-arena/REPORT.md) score scientific models, not agent submissions. Both therefore stop at the source-fit gate with zero Harbor tasks and no adapter or evaluator-parity claim. Their [CHIPS-FF friction log](docs/chipsff/FRICTION_LOG.md) and [MLIP Arena friction log](docs/mlip-arena/friction-log.md) record the source-specific issues and resolutions.
+Pinned-source audits found that [CHIPS-FF](docs/chipsff/REPORT.md) and [MLIP Arena](docs/mlip-arena/REPORT.md) score scientific models, not agent submissions, so each has zero native Harbor agent tasks. Under the user's explicit request, this branch also packages one bounded, clearly labeled derived workflow task for each source. These derived tasks have their own changed estimands and do not claim source or leaderboard parity, full benchmark coverage, production readiness, or curation acceptance. See the [CHIPS-FF friction log](docs/chipsff/FRICTION_LOG.md), [MLIP Arena friction log](docs/mlip-arena/friction-log.md), and shared [derived workflow authoring guide](src/harbor_master/skills/guides/adapt/derive-scientific-workflow.md) for the adaptation decisions and reusable fixes.
 
 ## Citation
 
