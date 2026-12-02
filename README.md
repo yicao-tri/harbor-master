@@ -151,6 +151,10 @@ research protocol and remaining acceptance work.
 
 For future benchmark ports, follow the reusable [benchmark adaptation SOP](docs/benchmark-adaptation-sop.md). It separates source and rights checks, scientific specification, adapter fidelity, evaluator parity, resource planning and curation review.
 
+## Scientific benchmark source-fit audits (development)
+
+Independent audits found that [CHIPS-FF](docs/chipsff/REPORT.md) and [MLIP Arena](docs/mlip-arena/REPORT.md) score scientific models, not agent submissions. Both therefore stop at the source-fit gate with zero Harbor tasks and no adapter or evaluator-parity claim. Their [CHIPS-FF friction log](docs/chipsff/FRICTION_LOG.md) and [MLIP Arena friction log](docs/mlip-arena/friction-log.md) record the source-specific issues and resolutions.
+
 ## Citation
 
 ```bibtex
