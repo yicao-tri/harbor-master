@@ -149,6 +149,8 @@ and safeguards that keep incomplete scientific evaluators out of formal curation
 See [the integration guide](docs/automat/README.md) for source pins, execution evidence,
 research protocol and remaining acceptance work.
 
+For future benchmark ports, follow the reusable [benchmark adaptation SOP](docs/benchmark-adaptation-sop.md). It separates source and rights checks, scientific specification, adapter fidelity, evaluator parity, resource planning and curation review.
+
 ## Citation
 
 ```bibtex

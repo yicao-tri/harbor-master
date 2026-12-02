@@ -8,6 +8,8 @@ This work targets a reproducible adaptation and an evidence-backed research cont
 
 ## Read in this order
 
+Start with the reusable [benchmark adaptation SOP](../benchmark-adaptation-sop.md); this AutoMat branch is a case study, not a template for its task-specific scientific criteria.
+
 1. [Source audit](source-audit.md): canonical source, task inventory, assets and feasibility.
 2. [Harbor contract](harbor-contract.md): concrete task and adapter interface, budgets and failure semantics.
 3. [Research protocol](research-protocol.md): questions, comparison arms, leakage controls and experiment gates.
